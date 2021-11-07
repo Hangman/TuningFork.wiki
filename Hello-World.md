@@ -1,4 +1,4 @@
-Alright, what we want to do now, is to let TuningFork say "Hello World" to verify everythings properly set up.
+Alright, what we want to do now, is to let TuningFork say "Hello World" to verify everything's properly set up.
 By now you should look at an empty libGDX project in your IDE or are ready to modify your existing project with the following code.
 
 ### Setup libGDX to use TuningFork for audio
