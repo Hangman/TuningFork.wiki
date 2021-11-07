@@ -1,0 +1,13 @@
+TuningFork tries to be a thin wrapper around OpenAL Soft while providing some high-level and convenience features that reduce developer effort. Here is a rough overview of the core components.
+
+| TuningFork Class    |          Description          |
+|      :----:         | :---                          |
+| Audio               | The main class needed for initialization. It provides general settings like setting the Attenuation Model, Master Volume and provides access to the used Audio Device and the SoundListener. Additionally there are all methods for playing fire & forget sounds. |
+| AudioDevice         | Provides access to hardware specific settings like HRTF. |
+| SoundListener       | Represents the listener in the audio world (there's only one at a time). You can set the position, orientation and some more attributes to adjust the audio output. |
+| SoundBuffer         | Holds a buffer with audio data that can be used by BufferedSoundSource to play a sound. |
+| BufferedSoundSource | An audio source that can play fully loaded audio (not streaming). |
+| StreamedSound       | An audio source that uses audio data that is streamed from disk. |
+| OggLoader           | Used to load ogg files. |
+| WaveLoader          | Used to load wav files. |
+| SoundEffect         | Can be attached to a SoundSource (either BufferedSoundSource or StreamedSound) to change the sound output of the source based on one of the various effects available. |
