@@ -9,7 +9,7 @@ A quick word to the Wiki structure: No Matter your experience level, you might w
 ## Beginner Topics
 * [[An Introduction]]
 * [[A "Hello World" Example]]
-* [[A Complete Example Of The Basics]]
+* [[A Rundown Of The Basics]]
 * [[Loading Sounds Via AssetManager]]
 * [[Brief Intro To Spatial Sounds]]
 * [[Troubleshooting]]
