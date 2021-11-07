@@ -1,0 +1,20 @@
+The listener determines the sound output by his position, orientation and speed.
+### Get The Listener
+```java
+SoundListener listener = audio.getListener();
+```
+### Update The Listener
+These values can, but do not have to be set.\
+In a 3D game in first person view, the listener should always contain the values of the camera, so there are separate convenience methods for this.
+```java
+listener.setPosition(position);
+listener.setOrientation(at, up);
+listener.setSpeed(speed);
+
+// you can also method-chain it:
+listener.setPosition(position).setOrientation(at, up).setSpeed(speed);
+
+// convenience methods when using a libGDX Camera
+listener.setPosition(camera);
+listener.setOrientation(camera);
+```
