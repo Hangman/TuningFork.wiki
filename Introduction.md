@@ -7,7 +7,7 @@ TuningFork tries to be a thin wrapper around OpenAL Soft while providing some hi
 | SoundListener       | Represents the listener in the audio world (there's only one at a time). You can set the position, orientation and some more attributes to adjust the audio output. |
 | SoundBuffer         | Holds a buffer with audio data that can be used by BufferedSoundSource to play a sound. |
 | BufferedSoundSource | An audio source that can play fully loaded audio (not streaming). |
-| StreamedSound       | An audio source that uses audio data that is streamed from disk. |
+| StreamedSoundSource | An audio source that uses audio data that is streamed from disk. |
 | OggLoader           | Used to load ogg files. |
 | WaveLoader          | Used to load wav files. |
 | SoundEffect         | Can be attached to a SoundSource (either BufferedSoundSource or StreamedSound) to change the sound output of the source based on one of the various effects available. |
