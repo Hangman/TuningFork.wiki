@@ -48,7 +48,7 @@ try {
 # Attenuation
 Acoustic attenuation is a measure of the energy loss of sound propagation in media. The farther the listener is from the sound source, the quieter it appears. How attenuation is calculated can be changed.
 ### Changing The Attenuation Model
-Changing the attenuation model will take effect immediately, it also overwrites the current default values for the attenuation factor as well as the min and max attenuation distance. However, obtained audio sources and existing StreamedSounds stay unaffected by these new default values.
+Changing the attenuation model will take effect immediately, it also overwrites the current default values for the attenuation factor as well as the min and max attenuation distance. However, obtained audio sources and existing StreamedSoundSources stay unaffected by these new default values.
 ```java
 audio.setDistanceAttenuationModel(DistanceAttenuationModel.INVERSE_DISTANCE)
 ```
@@ -131,12 +131,12 @@ audio.play3D(sound, volume, position, effect);
 audio.play3D(sound, volume, pitch, position);
 audio.play3D(sound, volume, pitch, position, effect);
 ```
-# Create StreamedSounds
-StreamedSounds behave the same like their buffered counterparts but stream audio data from disk.
+# Create StreamedSoundSources
+StreamedSoundSources behave the same like their buffered counterparts but stream audio data from disk.
 ```java
-StreamedSound sound = audio.createStreamedSound(Gdx.files.internal("mySound.wav"));
+StreamedSoundSource sound = audio.createStreamedSoundSource(Gdx.files.internal("mySound.wav"));
 ```
-When done using the StreamedSound, don't forget to dispose it.
+When done with using the StreamedSoundSource, don't forget to dispose it.
 ```java
 sound.dispose();
 ```
@@ -144,8 +144,8 @@ sound.dispose();
 If you want to shutdown TuningFork, you have to call dispose() on Audio. Note that you should have all sound resources disposed before calling dispose in audio.
 ```java
 // clean up resources first
-mySound.dispose();
-myStreamedSound.dispose();
+mySoundBuffer.dispose();
+myStreamedSoundSource.dispose();
 ...
 
 // finally close TuningFork
