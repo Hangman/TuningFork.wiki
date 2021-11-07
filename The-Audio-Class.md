@@ -111,7 +111,8 @@ audio.resumeAllStreamedSources();
 audio.resumeAllBufferedSources();
 ```
 # Fire & Forget
-Fire & Forget sounds are sounds you want to play but not modify while they play. Audio offers a wide range of methods to play those sounds.
+Fire & Forget sounds are sounds you want to play but not modify while they play. Audio offers a wide range of methods to play those sounds.\
+Reminder: Stereo sounds ignore spatiality. Use Mono sounds to call play3D methods.
 ```java
 // available 2D sound playback methods
 audio.play(sound);
