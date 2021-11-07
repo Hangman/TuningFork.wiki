@@ -10,13 +10,12 @@ A quick word to the Wiki structure: No Matter your experience level, you might w
 * [[Introduction]]
 * [[Hello World]]
 * [[The Basics]]
-* [[Loading Sounds Via AssetManager]]
 * [[Troubleshooting]]
 
 ## API REFERENCE
 * [[The Audio Class]]
 * [[Sound Listener]]
-* [[Loading And Streaming Sounds]]
+* [[Loading Sounds]]
 * [[Sound Sources]]
 * [[Sound Effects]]
 * [[The Distance Attenuation Model]]
