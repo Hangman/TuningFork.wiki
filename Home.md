@@ -12,7 +12,7 @@ A quick word to the Wiki structure: No matter your experience level, you might w
 * [[The Basics]]
 * [[Troubleshooting]]
 
-## API REFERENCE
+## API Reference
 * [[The Audio Class]]
 * [[Sound Listener]]
 * [[Loading/Unloading Sounds]]
