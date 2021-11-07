@@ -1,6 +1,6 @@
 The main entry point and utility class.
 # Initialization
-Before any function of TuningFork can be called, the audio class must be initialized. Only one audio instance may exist at any time.
+Before any function of TuningFork can be called, the Audio class must be initialized. Only one Audio instance may exist at any time.
 ## Unsafe Inits
 These initialization methods won't throw any exception, you'll need to take care of error handling yourself. The returned Audio instance is null in case of initialization failure.
 ### Default Configuration
