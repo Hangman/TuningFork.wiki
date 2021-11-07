@@ -2,7 +2,7 @@ TuningFork tries to be a thin wrapper around OpenAL Soft while providing some hi
 
 | TuningFork Class    |          Description          |
 |      :----:         | :---                          |
-| Audio               | The main class needed for initialization. It provides general settings like setting the Attenuation Model, Master Volume and provides access to the used Audio Device and the SoundListener. Additionally there are all methods for playing fire & forget sounds. |
+| Audio               | The main class needed for initialization. It provides general settings like setting the attenuation model, master volume and provides access to the used AudioDevice and the SoundListener. Additionally there are all methods for playing fire & forget sounds. |
 | AudioDevice         | Provides access to hardware specific settings like HRTF. |
 | SoundListener       | Represents the listener in the audio world (there's only one at a time). You can set the position, orientation and some more attributes to adjust the audio output. |
 | SoundBuffer         | Holds a buffer with audio data that can be used by BufferedSoundSource to play a sound. |
