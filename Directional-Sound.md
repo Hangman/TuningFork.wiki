@@ -5,7 +5,7 @@ To illustrate, here's a video:\
 ```java
 source.makeDirectional(direction, coneInnerAngle, coneOuterAngle, outOfConeVolume);
 ```
-Sound is emitted from a directional source in a cone shape.
+Sound is emitted from a directional source in a cone shape:
 * Within coneInnerAngle the full volume of the source can be heard.
 * Outside coneOuterAngle the volume set with outOfConeVolume is heard.
 * Between coneInnerAngle (full volume) and coneOuterAngle (coneOutOfVolume) the volume is interpolated.
