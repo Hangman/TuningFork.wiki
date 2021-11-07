@@ -15,7 +15,7 @@ A quick word to the Wiki structure: No Matter your experience level, you might w
 ## API REFERENCE
 * [[The Audio Class]]
 * [[Sound Listener]]
-* [[Loading Sounds]]
+* [[Loading/Unloading Sounds]]
 * [[Sound Sources]]
 * [[Sound Effects]]
 * [[The Distance Attenuation Model]]
