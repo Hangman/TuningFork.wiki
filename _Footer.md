@@ -1,1 +1,1 @@
-Continue with [[Hello World]]
+Happy Coding!
