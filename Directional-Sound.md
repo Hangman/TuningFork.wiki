@@ -1,6 +1,6 @@
 Directional sound is a spatial sound that extends in a specified direction. Directionality works on all types of sound sources (BufferedSoundSource, StreamedSound).\
 To illustrate, here's a video:\
-[![Youtube Video](http://img.youtube.com/vi/jA2BBG8_QNk/0.jpg)](https://youtu.be/jA2BBG8_QNk "TuningFork - Directional Sound Sources")\
+[![Youtube Video](https://github.com/Hangman/TuningFork/blob/master/pageBin/directional_video_thumbnail_github.png)](https://youtu.be/jA2BBG8_QNk "Link to Youtube")
 ## Make It Directional
 ```java
 source.makeDirectional(direction, coneInnerAngle, coneOuterAngle, outOfConeVolume);
