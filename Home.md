@@ -22,7 +22,6 @@ A quick word to the Wiki structure: No Matter your experience level, you might w
 * [[Using Other Sound Devices]]
 * [[Logging]]
 * [[Using Sound Effects]]
-* [[Behind The Scenes]]
 
 # API Reference
 * [[An API Overview]]
@@ -36,7 +35,6 @@ A quick word to the Wiki structure: No Matter your experience level, you might w
 * [[Sound Effects]]
 
 # Runnable Examples
-* Coming Soon
-* Coming Soon
-* Coming Soon
-* Coming Soon
+* [Async Load Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/AsyncLoadTest.java)
+* [Device Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/DeviceTest.java)
+* [HRTF Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/HrtfTest.java)
