@@ -7,7 +7,7 @@ In case someone uses gdx-liftoff for project generation, here's a guide on how t
 A quick word to the Wiki structure: No Matter your experience level, you might want to begin with the introduction and the hello world example. If everything's clear afterwards, experienced developers can probably jump right into development, only using the API reference.
 
 ## Beginner Topics
-* [[An Introduction]]
+* [[Introduction]]
 * [[A "Hello World" Example]]
 * [[A Rundown Of The Basics]]
 * [[Loading Sounds Via AssetManager]]
