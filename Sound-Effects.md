@@ -33,13 +33,13 @@ reverb.roomRolloffFactor = 2f;
 SoundEffect effect = new SoundEffect(reverb);
 soundSource.attachEffect(effect);
 ```
+The different parameters and their ranges are documented in javadoc, so just let your IDE help you.
 ### Environmental
 There's one setting you might want to set when using reverberation.
 ```java
 effect.setEnvironmental(true);
 ```
 This is set to false by default. Enabling this leads to a more realistic impression of the environment by dynamical adjustment of effect properties. Usually this is only used for reverb effects that should simulate the environment surrounding the listener or a source. It makes a difference, you should definitely check it out.
-The different parameters and their ranges are documented in javadoc, so just let your IDE help you.
 ## Using Effect Presets
 There are static factory methods to create effects based on a preset. At the time of writing, there are only presets for EaxReverb.
 ```java
