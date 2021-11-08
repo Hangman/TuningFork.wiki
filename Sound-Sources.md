@@ -30,18 +30,18 @@ This is just to provide an overview. All methods are well documented in javadoc.
 * set/get attenuation factor
 * set/get attenuation min distance, set/get attenuation max distance
 * set looping
-* get duration
 * attachEffect, detachEffect, detachAllEffects
+* set/get playback position
 
 <!-- end of the list -->
 
 **BufferedSoundSources only:**
+* get duration
 * free
 
 <!-- end of the list -->
 
 **StreamedSoundSources only:**
-* set/get playback position (coming soon for BufferedSoundSources)
 * dispose
 
 <!-- end of the list -->
