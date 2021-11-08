@@ -8,7 +8,7 @@ You can then attach it to a source (this works on both BufferedSoundSources and 
 ```java
 soundSource.attachEffect(effect);
 ```
-**Note:** You can only attach 2 effects in total. If you attach more than 2 effects, the oldest attached effect will be kicked out. Attaching an effect that is already attached to a source is a legal NOP. Though you can attach an effect to as many sound sources as you want.
+**Note:** You can only attach 2 effects to a sound source in total. If you attach more than 2 effects, the oldest attached effect will be kicked out. Attaching an effect that is already attached to a source does nothing. Though you can attach an effect to as many sound sources as you want.
 ### Detaching Effects
 ```java
 soundSource.detachEffect(effect);
