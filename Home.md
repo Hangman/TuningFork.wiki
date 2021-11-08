@@ -19,7 +19,6 @@ A quick word to the Wiki structure: No matter your experience level, you might w
 * [[Sound Sources]]
 * [[Sound Effects]]
 * [[The Distance Attenuation Model]]
-* [[Spatial Sound]]
 * [[Directional Sound]]
 * [[HRTF]]
 * [[Logging]]
