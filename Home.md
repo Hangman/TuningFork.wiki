@@ -28,3 +28,4 @@ A quick word to the Wiki structure: No matter your experience level, you might w
 * [Async Load Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/AsyncLoadTest.java)
 * [Device Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/DeviceTest.java)
 * [HRTF Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/HrtfTest.java)
+* [Effect Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/EffectTest.java)
