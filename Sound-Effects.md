@@ -35,7 +35,7 @@ soundSource.attachEffect(effect);
 ```
 The different parameters and their ranges are documented in javadoc, so just let your IDE help you.
 ### Environmental
-There's one setting you might want to set when using reverberation.
+There's one setting you might want to activate when using reverberation.
 ```java
 effect.setEnvironmental(true);
 ```
