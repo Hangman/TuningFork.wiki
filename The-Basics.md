@@ -101,7 +101,7 @@ More information here: [[Sound Effects]]
 ## Unloading Sounds And Shutdown
 Like other resources in libGDX, TuningFork resources need to be disposed when no longer needed.
 You need to dispose these classes manually:
-* BufferedSoundSource
+* SoundBuffer
 * StreamedSoundSource
 * SoundEffect
 * Audio
@@ -109,7 +109,7 @@ Example code:
 ```java
 effect1.dispose();
 effect2.dispose();
-bufferedSound1.dispose();
+soundBuffer1.dispose();
 streamedSound1.dispose();
 
 // make sure to always dispose Audio last
