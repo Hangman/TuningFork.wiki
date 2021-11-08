@@ -11,7 +11,6 @@
 * [[Sound Sources]]
 * [[Sound Effects]]
 * [[The Distance Attenuation Model]]
-* [[Spatial Sound]]
 * [[Directional Sound]]
 * [[HRTF]]
 * [[Logging]]
