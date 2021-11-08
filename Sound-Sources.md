@@ -9,11 +9,11 @@ soundSource.free();
 ## Create StreamedSoundSources
 StreamedSoundSources behave the same like their buffered counterparts but stream audio data from disk.
 ```java
-StreamedSoundSource soundSource = audio.createStreamedSoundSource(Gdx.files.internal("sound.wav"));
+StreamedSoundSource streamedSoundSource = audio.createStreamedSoundSource(Gdx.files.internal("sound.wav"));
 ```
 When done with using the StreamedSoundSource, don't forget to dispose it.
 ```java
-sound.dispose();
+streamedSoundSource.dispose();
 ```
 ## What Can I Do With A Sound Source?
 Here's a full list:
