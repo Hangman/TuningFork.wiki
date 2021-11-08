@@ -18,7 +18,7 @@ public class DesktopLauncher {
 ```
 
 ### The Hello World Example
-Now you're ready to initialize TuningFork in the core project, load a sound, play it and dispose our resources when the program ends.
+Now you're ready to initialize TuningFork in the core project, load a sound, play it and dispose the resources when the program ends.
 ```java
 public class MyGdxGame extends ApplicationAdapter {
     private Audio       audio;
