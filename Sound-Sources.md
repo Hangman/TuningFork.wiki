@@ -24,8 +24,11 @@ This is just to provide an overview. All methods are well documented in javadoc.
 * set relative
 * set/get position
 * set speed
-* make directional, set direction, make omni directional, is directional
-* enable attenuation, disable attenuation, set/get attenuation factor, set/get attenuation min distance, set/get attenuation max distance
+* make directional, make omni directional, is directional
+* set direction
+* enable attenuation, disable attenuation
+* set/get attenuation factor
+* set/get attenuation min distance, set/get attenuation max distance
 * set looping
 * get duration
 * attachEffect, detachEffect, detachAllEffects
