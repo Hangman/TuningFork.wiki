@@ -16,7 +16,8 @@ When done with using the StreamedSoundSource, don't forget to dispose it.
 streamedSoundSource.dispose();
 ```
 ## What Can I Do With A Sound Source?
-Here's a full list:
+**Here's a full list:**\
+This is just to provide an overview. All methods are well documented in javadoc.
 * set volume
 * set pitch
 * play, stop, pause, is paused, is playing
@@ -35,9 +36,16 @@ Here's a full list:
 * set looping
 * get duration
 * attachEffect, detachEffect, detachAllEffects
-BufferedSoundSources only:
+
+<!-- end of the list -->
+
+**BufferedSoundSources only:**
 * free
-StreamedSoundSources only:
+
+<!-- end of the list -->
+
+**StreamedSoundSources only:**
 * set/get playback position (coming soon for BufferedSoundSources)
 * dispose
-This is just to provide an overview. All methods are well documented in javadoc.
+
+<!-- end of the list -->
