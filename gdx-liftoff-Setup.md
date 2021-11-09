@@ -1,6 +1,6 @@
 For projects created by Liftoff, you only need to do three things.\
 \
-**Step 1:** Add the version number of TuningFork to your gradle.properties file. It's located in the project's root folder.\
+**Step 1:** Add the version number of TuningFork to your gradle.properties file. It's located in the project's root folder.
 ```groovy
 tfVersion=master-SNAPSHOT
 ```
