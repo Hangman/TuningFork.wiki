@@ -105,6 +105,9 @@ You need to dispose these classes manually:
 * StreamedSoundSource
 * SoundEffect
 * Audio
+
+<!-- end of the list -->
+
 Example code:
 ```java
 effect1.dispose();
