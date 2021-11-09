@@ -32,7 +32,7 @@ For sounds that should be loaded completely into memory, there's two loaders you
 SoundBuffer wavSound = WaveLoader.load(Gdx.files.internal("sound.wav"));
 SoundBuffer oggSound = OggLoader.load(Gdx.files.internal("sound.ogg"));
 ```
-We won't cover sound streaming in this article. More information here: [[Loading/Unloading Sounds]]
+We won't cover sound streaming and asynchronous loading in this article. More information here: [[Loading/Unloading Sounds]]
 ## Playing Via Fire & Forget
 Fire & Forget sounds are sounds you want to play but not modify while they play. Audio offers a wide range of methods to play those sounds.\
 **Reminder:** Stereo sounds ignore spatiality. Use Mono sounds to call play3D methods.
