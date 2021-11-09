@@ -16,3 +16,6 @@ source.setDirection(direction);
 ```
 ## Make It Omni-Directional
 It's the opposite of directional, so it simply turns off the directionality again.
+```java
+source.makeOmniDirectional();
+```
