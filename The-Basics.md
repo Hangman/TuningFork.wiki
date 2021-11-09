@@ -67,6 +67,9 @@ Here is a small excerpt from the methods that sound sources provide:
 * isPlaying
 * getDuration
 * attachEffect
+
+<!-- end of the list -->
+
 After you're done using the sound source, you must call "free" on it, in order to release it back to the pool of available sound sources.
 ```java
 mySource.free();
