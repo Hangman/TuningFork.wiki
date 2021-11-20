@@ -25,7 +25,7 @@ In case you don't know how to use the libGDX AssetManager, please read this wiki
 Asynchronous loading is supported only for SoundBuffer.\
 First, you need to tell the AssetManager about the loader:
 ```java
-this.assetManager.setLoader(SoundBuffer.class, new SoundBufferLoader(new InternalFileHandleResolver()));
+assetManager.setLoader(SoundBuffer.class, new SoundBufferLoader(new InternalFileHandleResolver()));
 ```
 Afterwards, you can queue sound files for loading and retrieve SoundBuffers when the AssetManager is done loading:
 ```java
