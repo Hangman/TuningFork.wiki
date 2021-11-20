@@ -1,4 +1,3 @@
-# Documentation
 In case someone uses gdx-liftoff for project generation, here's a guide on how to add TuningFork to a liftoff-project: [[gdx-liftoff Setup]]
 
 ## Beginner Topics
