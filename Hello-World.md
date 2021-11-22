@@ -28,13 +28,13 @@ public class MyGdxGame extends ApplicationAdapter {
     @Override
     public void create() {
         // before we can do anything, we need to initialize our Audio instance
-        this.audio = Audio.init();
+        audio = Audio.init();
 
         // load a sound
-        this.sound = WaveLoader.load(Gdx.files.internal("src/test/resources/numbers.wav"));
+        sound = WaveLoader.load(Gdx.files.internal("src/test/resources/numbers.wav"));
 
         // play the sound
-        this.audio.play(this.sound);
+        audio.play(sound);
     }
 
 
@@ -46,10 +46,10 @@ public class MyGdxGame extends ApplicationAdapter {
 
     @Override
     public void dispose() {
-        this.sound.dispose();
+        sound.dispose();
 
         // always dispose Audio last
-        this.audio.dispose();
+        audio.dispose();
     }
 }
 ```
