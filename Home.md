@@ -23,3 +23,4 @@ In case someone uses gdx-liftoff for project generation, here's a guide on how t
 * [Device Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/DeviceTest.java)
 * [HRTF Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/HrtfTest.java)
 * [Effect Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/EffectTest.java)
+* [Filter Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/FilterTest.java)
