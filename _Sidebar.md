@@ -10,6 +10,7 @@
 * [[Loading/Unloading Sounds]]
 * [[Sound Sources]]
 * [[Sound Effects]]
+* [[Filters]]
 * [[The Distance Attenuation Model]]
 * [[Directional Sound]]
 * [[HRTF]]
