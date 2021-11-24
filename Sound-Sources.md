@@ -30,7 +30,8 @@ This is just to provide an overview. All methods are well documented in javadoc.
 * set/get attenuation factor
 * set/get attenuation min distance, set/get attenuation max distance
 * set looping
-* attachEffect, detachEffect, detachAllEffects
+* attach effect, detach effect, detach all effects
+* set filter
 * set/get playback position
 
 <!-- end of the list -->
