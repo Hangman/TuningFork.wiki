@@ -111,6 +111,7 @@ You need to dispose these classes manually:
 * SoundBuffer
 * StreamedSoundSource
 * SoundEffect
+* Filter
 * Audio
 
 <!-- end of the list -->
