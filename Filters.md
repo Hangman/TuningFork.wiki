@@ -1,5 +1,5 @@
 Filters provide a simple way to filter out high or low frequencies.
-## Create, Apply, Dispose
+## Direct Filters
 To create a filter:
 ```java
 Filter filter = new Filter(1f, 0f);
@@ -24,7 +24,15 @@ filter.dispose();
 // when you play the sound source, the filter effect is still present
 soundSource.play();
 ```
-## Remove Filter
+### Remove Filter
 ```java
 soundSource.setFilter(null);
+```
+## Effect Filters
+It's also possible to apply a filter to an effect instead of the source directly.
+```java
+SoundEffect effect = new SoundEffect(EaxReverb.domeSaintPauls());
+Filter filter = new Filter(1f, 0.3f);
+
+soundSource.attachEffect(effect, filter);
 ```
