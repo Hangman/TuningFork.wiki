@@ -92,15 +92,19 @@ listener.setPosition(position).setOrientation(at, up).setSpeed(speed);
 ```
 More information here: [[Sound Listener]]
 ## Applying Effects
-First you need to create an effect. We use the reverb effect in this example.
+First you need to create an effect. We use the reverb effect in this example. You can then attach it to a source:
 ```java
 SoundEffect effect = new SoundEffect(new Reverb());
-```
-You can then attach it to a source (this works on both BufferedSoundSources and StreamedSoundSources):
-```java
 soundSource.attachEffect(effect);
 ```
 More information here: [[Sound Effects]]
+## Applying Filters
+Filters provide a simple way to filter out high or low frequencies.
+```java
+Filter filter = new Filter(1f, 0f);
+soundSource.setFilter(filter);
+```
+More information here: [[Filters]]
 ## Unloading Sounds And Shutdown
 Like other resources in libGDX, TuningFork resources need to be disposed when no longer needed.
 You need to dispose these classes manually:
@@ -113,6 +117,7 @@ You need to dispose these classes manually:
 
 Example code:
 ```java
+filter1.dispose();
 effect1.dispose();
 effect2.dispose();
 soundBuffer1.dispose();
