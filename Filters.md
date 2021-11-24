@@ -14,14 +14,14 @@ When no longer needed, don't forget to dispose the filter:
 ```java
 filter.dispose();
 ```
-**Note:** It is **not** required to keep the filter object alive as long as the sound plays. So once applied, you can dispose the filter and the sound source will still be affected by it.\
+**Note:** It is **not** required to keep the filter object alive as long as the sound plays. Once applied, you can dispose the filter and the sound source will still be affected by it.\
 So this is legit:
 ```java
 Filter filter = new Filter(0.5f, 1f);
 soundSource.setFilter(filter);
 filter.dispose();
 
-// so now when you play the sound source, the filter effect is still present
+// when you play the sound source, the filter effect is still present
 soundSource.play();
 ```
 ## Remove Filter
