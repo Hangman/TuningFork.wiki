@@ -5,7 +5,7 @@ For projects created by Liftoff, you only need to do three things.\
 tfVersion=v0.2.2
 ```
 \
-**Step 2:** Add the dependency `implementation 'com.github.Hangman:TuningFork:$tfVersion'` to the build.gradle file located in the lwjgl3 subfolder.
+**Step 2:** Add the dependency `implementation 'com.github.Hangman:TuningFork:$tfVersion'` to the build.gradle file located in the core subfolder.
 ```groovy
 dependencies {
     ...
