@@ -12,6 +12,7 @@ In case someone uses gdx-liftoff for project generation, here's a guide on how t
 * [[Loading/Unloading Sounds]]
 * [[Sound Sources]]
 * [[Sound Effects]]
+* [[Filters]]
 * [[The Distance Attenuation Model]]
 * [[Directional Sound]]
 * [[HRTF]]
