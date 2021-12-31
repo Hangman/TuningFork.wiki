@@ -35,6 +35,9 @@ audio.setDefaultAttenuationFactor(0.5f);
 * LINEAR_DISTANCE_CLAMPED
 * EXPONENT_DISTANCE
 * EXPONENT_DISTANCE_CLAMPED
+
+<!-- end of the list -->
+
 TuningFork uses the INVERSE_DISTANCE_CLAMPED model by default.
 ## NONE
 It's dead simple, no attenuation!
