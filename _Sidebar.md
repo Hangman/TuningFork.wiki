@@ -1,10 +1,10 @@
 ## [Beginner Topics](https://github.com/Hangman/TuningFork/wiki#beginner-topics)
-* [[Introduction]]
 * [[Hello World]]
 * [[The Basics]]
 * [[Troubleshooting]]
 
 ## [API Reference](https://github.com/Hangman/TuningFork/wiki#api-reference)
+* [[API Overview]]
 * [[The Audio Class]]
 * [[Sound Listener]]
 * [[Loading/Unloading Sounds]]
