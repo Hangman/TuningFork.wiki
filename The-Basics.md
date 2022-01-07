@@ -54,7 +54,7 @@ soundSource.setRelative(true);
 soundSource.setVolume(0.5f);
 soundSource.play();
 ```
-Here is a small excerpt from the methods that sound sources provide:
+Here is an excerpt of the methods that sound sources provide:
 * play
 * pause
 * stop
@@ -72,7 +72,7 @@ Here is a small excerpt from the methods that sound sources provide:
 
 After you're done using the sound source, you must call "free" on it, in order to release it back to the pool of available sound sources.
 ```java
-mySource.free();
+soundSource.free();
 ```
 More information here: [[Sound Sources]]
 ## The Listener
