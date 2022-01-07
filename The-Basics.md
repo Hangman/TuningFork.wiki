@@ -110,6 +110,7 @@ Like other resources in libGDX, TuningFork resources need to be disposed when no
 You need to dispose these classes manually:
 * SoundBuffer
 * StreamedSoundSource
+* PcmSoundSource
 * SoundEffect
 * Filter
 * Audio
