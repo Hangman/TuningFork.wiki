@@ -93,13 +93,13 @@ After you're done using the sound source, you must call "free" on it, in order t
 mySource.free();
 ```
 # Controlling All Sounds
-Audio offers methods to stop, pause and resume all sound sources at once. This can be helpful if you want to switch to a pause mode, for example. Resume will only make sound sources play again, that were paused earlier.
+Audio offers methods to stop, pause and resume all sound sources (except PcmSoundSources) at once. This can be helpful if you want to switch to a pause mode, for example. Resume will only make sound sources play again, that were paused earlier.
 ```java
 audio.stopAll();
 audio.pauseAll();
 audio.resumeAll();
 ```
-There are also methods to stop, pause or resume only buffered or streamed sound sources. Note that streamed sound sources react to these state changes after a tiny delay, due to their async nature.
+There are also methods to stop, pause or resume only buffered or streamed sound sources.
 ```java
 audio.stopAllStreamedSources();
 audio.stopAllBufferedSources();
@@ -116,17 +116,23 @@ Fire & Forget sounds are sounds you want to play but not modify while they play.
 ```java
 // available 2D sound playback methods
 audio.play(sound);
+audio.play(sound, filter);
 audio.play(sound, effect);
 audio.play(sound, volume);
+audio.play(sound, volume, filter);
 audio.play(sound, volume, effect);
 audio.play(sound, volume, pitch);
+audio.play(sound, volume, pitch, filter);
 audio.play(sound, volume, pitch, pan);
 audio.play(sound, volume, pitch, pan, effect);
 
 // available 3D sound playback methods
 audio.play3D(sound, position);
+audio.play3D(sound, position, filter);
 audio.play3D(sound, position, effect);
+audio.play3D(sound, position, filter, effect);
 audio.play3D(sound, volume, position);
+audio.play3D(sound, volume, position, filter);
 audio.play3D(sound, volume, position, effect);
 audio.play3D(sound, volume, pitch, position);
 audio.play3D(sound, volume, pitch, position, effect);
@@ -134,14 +140,14 @@ audio.play3D(sound, volume, pitch, position, effect);
 # Create StreamedSoundSources
 StreamedSoundSources behave the same like their buffered counterparts but stream audio data from disk.
 ```java
-StreamedSoundSource sound = audio.createStreamedSoundSource(Gdx.files.internal("mySound.wav"));
+StreamedSoundSource sound = new StreamedSoundSource(Gdx.files.internal("mySound.wav"));
 ```
 When done with using the StreamedSoundSource, don't forget to dispose it.
 ```java
 sound.dispose();
 ```
 # Disposal
-If you want to shutdown TuningFork, you have to call dispose() on Audio. Note that you should have all sound resources disposed before calling dispose in audio.
+If you want to shutdown TuningFork, you have to call dispose() on Audio. Note that you should have all sound resources disposed before calling dispose on audio.
 ```java
 // clean up resources first
 mySoundBuffer.dispose();
