@@ -2,7 +2,7 @@ In case someone uses gdx-liftoff for project generation, here's a guide on how t
 
 Patch notes and update instructions can be found here: [[Patch Notes]]
 
-## Beginner Topics
+## Start Here
 * [[Hello World]]
 * [[The Basics]]
 * [[Troubleshooting]]
