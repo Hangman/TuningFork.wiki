@@ -16,7 +16,7 @@ It's a bit different for streamed sounds. There's no SoundBuffer you can put int
 ```java
 StreamedSoundSource soundSource = new StreamedSoundSource(Gdx.files.internal("sound.ogg"));
 ```
-StreamedSoundSources must be disposed as well, if you don't need them anymore:
+A StreamedSoundSource must be disposed as well, if you don't need it anymore:
 ```java
 soundSource.dispose();
 ```
