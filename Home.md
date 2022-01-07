@@ -26,3 +26,4 @@ Patch notes and update instructions can be found here: [[Patch Notes]]
 * [HRTF Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/HrtfTest.java)
 * [Effect Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/EffectTest.java)
 * [Filter Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/FilterTest.java)
+* [PcmSoundSource Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/PcmSoundSourceTest.java)
