@@ -8,6 +8,7 @@ Patch notes and update instructions can be found here: [[Patch Notes]]
 * [[Troubleshooting]]
 
 ## API Reference
+Read it when you need it!
 * [[API Overview]]
 * [[The Audio Class]]
 * [[Sound Listener]]
