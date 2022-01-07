@@ -1,8 +1,10 @@
 The main entry point and utility class.
-# Initialization
+## Initialization
+<details>
+<summary>Click to expand!</summary>
+
 Before any function of TuningFork can be called, the Audio class must be initialized. Only one Audio instance may exist at any time.
-## Unsafe Inits
-These initialization methods won't throw any exception, you'll need to take care of error handling yourself. The returned Audio instance is null in case of initialization failure.
+The returned Audio instance is null in case of an initialization failure.
 ### Default Configuration
 ```java
 Audio audio = Audio.init();
@@ -17,35 +19,13 @@ config.setLogger(new YourLogger());
 config.getDeviceConfig().deviceSpecifier = "yourAudioDevice";
 Audio audio = Audio.init(config);
 ```
-## Safe Inits
-These initialization methods throw exceptions. It's a matter of taste how you want to deal with errors. Therefore you can freely choose between the safe and unsafe inits.
-### Default Configuration
-```java
-try {
-    audio = Audio.initSafe();
-} catch (OpenDeviceException e) {
-    // handle exception
-} catch (UnsupportedAudioDeviceException e) {
-    // handle exception
-}
-```
-### Custom Configuration
-```java
-AudioConfig config = new AudioConfig();
-config.setDistanceAttenuationModel(DistanceAttenuationModel.INVERSE_DISTANCE);
-config.setIdleTasks(numberOfIdleTasks); 
-config.setSimultaneousSources(numberOfSimultaneousSources);
-config.setLogger(new YourLogger());
-config.getDeviceConfig().deviceSpecifier = "yourAudioDevice";
-try {
-    audio = Audio.initSafe(config);
-} catch (OpenDeviceException e) {
-    // handle exception
-} catch (UnsupportedAudioDeviceException e) {
-    // handle exception
-}
-```
-# Attenuation
+
+</details>
+
+## Attenuation
+<details>
+<summary>Click to expand!</summary>
+
 Acoustic attenuation is a measure of the energy loss of sound propagation in media. The farther the listener is from the sound source, the quieter it appears. How attenuation is calculated can be changed.
 ### Changing The Attenuation Model
 Changing the attenuation model will take effect immediately, it also overwrites the current default values for the attenuation factor as well as the min and max attenuation distance. However, obtained audio sources and existing StreamedSoundSources stay unaffected by these new default values.
@@ -66,18 +46,36 @@ This factor determines how slowly or how quickly the sound source loses volume a
 ```java
 audio.setDefaultAttenuationFactor(0.5f);
 ```
-# Master Volume
+
+</details>
+
+## Master Volume
+<details>
+<summary>Click to expand!</summary>
+
 A general volume value that affects all sound sources and is therefore global.\
 Range: 0.0 - 1.0
 ```java
 audio.setMasterVolume(1f);
 ```
-# Doppler Effect
+
+</details>
+
+## Doppler Effect
+<details>
+<summary>Click to expand!</summary>
+
 Changing the doppler factor exaggerates or deemphasizes the doppler effect. Physically accurate doppler calculation might not give the desired result, so changing this to your needs is fine. The default doppler factor is 1. Values < 0 are ignored, 0 turns the doppler effect off, values greater than 1 will increase the strength of the doppler effect.
 ```java
 audio.setDopplerFactor(1f);
 ```
-# Obtain BufferedSoundSources
+
+</details>
+
+## Obtain BufferedSoundSources
+<details>
+<summary>Click to expand!</summary>
+
 In order to manipulate a sound while playing, you must obtain a sound source instance first.
 ```java
 BufferedSoundSource mySource = audio.obtainSource(sound);
@@ -92,7 +90,13 @@ After you're done using the sound source, you must call "free" on it, in order t
 ```java
 mySource.free();
 ```
-# Controlling All Sounds
+
+</details>
+
+## Controlling All Sounds
+<details>
+<summary>Click to expand!</summary>
+
 Audio offers methods to stop, pause and resume all sound sources (except PcmSoundSources) at once. This can be helpful if you want to switch to a pause mode, for example. Resume will only make sound sources play again, that were paused earlier.
 ```java
 audio.stopAll();
@@ -110,7 +114,13 @@ audio.pauseAllBufferedSources();
 audio.resumeAllStreamedSources();
 audio.resumeAllBufferedSources();
 ```
-# Fire & Forget
+
+</details>
+
+## Fire & Forget
+<details>
+<summary>Click to expand!</summary>
+
 Fire & Forget sounds are sounds you want to play but not modify while they play. Audio offers a wide range of methods to play those sounds.\
 **Reminder:** Stereo sounds ignore spatiality. Use Mono sounds to call play3D methods.
 ```java
@@ -137,16 +147,13 @@ audio.play3D(sound, volume, position, effect);
 audio.play3D(sound, volume, pitch, position);
 audio.play3D(sound, volume, pitch, position, effect);
 ```
-# Create StreamedSoundSources
-StreamedSoundSources behave the same like their buffered counterparts but stream audio data from disk.
-```java
-StreamedSoundSource sound = new StreamedSoundSource(Gdx.files.internal("mySound.wav"));
-```
-When done with using the StreamedSoundSource, don't forget to dispose it.
-```java
-sound.dispose();
-```
-# Disposal
+
+</details>
+
+## Disposal
+<details>
+<summary>Click to expand!</summary>
+
 If you want to shutdown TuningFork, you have to call dispose() on Audio. Note that you should have all sound resources disposed before calling dispose on audio.
 ```java
 // clean up resources first
@@ -157,3 +164,5 @@ myStreamedSoundSource.dispose();
 // finally close TuningFork
 audio.dispose();
 ```
+
+</details>
