@@ -1,4 +1,4 @@
-## [Beginner Topics](https://github.com/Hangman/TuningFork/wiki#beginner-topics)
+## [Start Here](https://github.com/Hangman/TuningFork/wiki#start-here)
 * [[Hello World]]
 * [[The Basics]]
 * [[Troubleshooting]]
