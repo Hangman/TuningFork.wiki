@@ -14,6 +14,7 @@
 * [[The Distance Attenuation Model]]
 * [[Directional Sound]]
 * [[HRTF]]
+* [[Recording Audio]]
 * [[Logging]]
 
 ## [Runnable Examples](https://github.com/Hangman/TuningFork/wiki#runnable-examples)
