@@ -19,6 +19,7 @@ Read it when you need it!
 * [[The Distance Attenuation Model]]
 * [[Directional Sound]]
 * [[HRTF]]
+* [[Recording Audio]]
 * [[Logging]]
 
 ## Runnable Examples
