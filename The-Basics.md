@@ -33,7 +33,7 @@ SoundBuffer wavSound = WaveLoader.load(Gdx.files.internal("sound.wav"));
 SoundBuffer oggSound = OggLoader.load(Gdx.files.internal("sound.ogg"));
 ```
 We won't cover sound streaming and asynchronous loading in this article. More information here: [[Loading/Unloading Sounds]]
-## Playing Via Fire & Forget
+## Playing via Fire & Forget
 Fire & Forget sounds are sounds you want to play but not modify while they play. Audio offers a wide range of methods to play those sounds.\
 **Reminder:** Stereo sounds ignore spatiality. Use Mono sounds to call play3D methods.
 ```java
@@ -44,7 +44,7 @@ audio.play(wavSound);
 audio.play3D(wavSound, position);
 ```
 More information about playing via fire & forget [here](https://github.com/Hangman/TuningFork/wiki/The-Audio-Class#fire--forget).
-## Playing Via Sound Source
+## Playing via SoundSource
 In order to manipulate a sound while playing, you must obtain a sound source instance first.
 ```java
 BufferedSoundSource soundSource = audio.obtainSource(wavSound);
@@ -105,7 +105,7 @@ Filter filter = new Filter(1f, 0f);
 soundSource.setFilter(filter);
 ```
 More information here: [[Filters]]
-## Unloading Sounds And Shutdown
+## Unloading and shutdown
 Like other resources in libGDX, TuningFork resources need to be disposed when no longer needed.
 You need to dispose these classes manually:
 * SoundBuffer
