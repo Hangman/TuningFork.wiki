@@ -63,4 +63,4 @@ These effects are available:
 | RingModulator    | The ring modulator multiplies an input signal by a carrier signal in the time domain, resulting in tremolo or inharmonic effects. |
 | VocalMorpher     | The vocal morpher consists of a pair of 4-band formant filters, used to impose vocal tract effects upon the input signal. If the input signal is a broadband sound such as pink noise or a car engine, the vocal morpher can provide a wide variety of filtering effects. A low-frequency oscillator can be used to morph the filtering effect between two different phonemes. The vocal morpher is not necessarily intended for use on voice  signals; it is primarily intended for pitched noise effects, vocal-like wind effects, etc. |
 ## Full Example
-You can find a simple self-contained and runnable example in this repository [here](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/EffectTest.java).
+You can find a simple self-contained and runnable example [here](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/EffectTest.java).
