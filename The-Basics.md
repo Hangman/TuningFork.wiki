@@ -114,6 +114,7 @@ You need to dispose these classes manually:
 * SoundEffect
 * Filter
 * Audio
+* CaptureDevice
 
 <!-- end of the list -->
 
