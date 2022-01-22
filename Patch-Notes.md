@@ -1,8 +1,8 @@
-# 1.1.0 (not released yet)
+# 1.1.0
 This version adds features for sound recording. For games, this seems to be primarily relevant for ingame voice. Also in combination with the PcmSoundSource from the 1.0.0 release, cool things are now possible, such as putting sound effects on your own voice in real time.
 ### Non-breaking changes
 * CaptureDevice added<br>
-This class allows you to record audio
+This class allows you to record audio. Check out the related wiki entry: [Recording Audio](https://github.com/Hangman/TuningFork/wiki/Recording-Audio)
 ### New examples
 * [Procedural Sound Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/ProceduralSoundTest.java)
 * [Recording Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/CaptureTest.java)
