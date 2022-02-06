@@ -1,1 +1,0 @@
-There is one mistake that many people will probably run into. Spatial sound does not work with stereo data. TuningFork ignores all settings and any attenuation when it comes to stereo data. This makes sense of course, but it is still a common source of errors.
