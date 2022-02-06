@@ -5,7 +5,6 @@ Patch notes and update instructions can be found here: [[Patch Notes]]
 ## Start Here
 * [[Hello World]]
 * [[The Basics]]
-* [[Troubleshooting]]
 
 ## API Reference
 Read it when you need it!
