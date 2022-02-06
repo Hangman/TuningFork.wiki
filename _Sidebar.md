@@ -3,6 +3,7 @@
 * [[The Basics]]
 
 ## [API Reference](https://github.com/Hangman/TuningFork/wiki#api-reference)
+Read it when you need it!
 * [[API Overview]]
 * [[The Audio Class]]
 * [[Sound Listener]]
