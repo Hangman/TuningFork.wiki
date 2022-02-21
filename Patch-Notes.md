@@ -1,3 +1,25 @@
+# 2.0.0 (not released yet)
+<details>
+<summary>Click to expand!</summary>
+
+Hooray, you can now switch your wave files to 8-Bit if you want, saving memory and loading time. PcmSoundSource always supported 8-Bit, but now SoundBuffer and StreamedSoundSource support it as well. To make this possible I had to introduce a minor breaking change. Don't worry, most people won't be affected and can simply upgrade to this version.<br>
+So what else do we got?<br>
+OpenAL automatically routes input channels to output channels, which may include down-mixing multiple input channels to one output channel or splitting up one input channel to multiple output channels. This happens for example if you got a mono sound file but two speakers (stereo). Or a stereo sound file but a 7.1 sound system. This works great and I recommend to not disable this behavior. However, you can now do so on a per-source-basis or for all sources. The method is called `enableVirtualization(true/false)`, available on any SoundSource. Or if you want to set it globally, have a look at `AudioConfig#setVirtualizationEnabled(true/false)`. Virtualization is enabled by default.<br>
+Anything else?<br>
+Yep. Previously the app intentionally crashed when the maximum capacity of sound sources was reached (for example: you're calling `Audio.play(sound)` when all sources are busy). Now, TuningFork creates new sound sources on the fly, preventing the crash. Though you should still set a reasonable initial capacity in `AudioConfig#setSimultaneousSources(number)` for maximum performance.
+### Breaking changes
+* **SoundBuffer changed**<br>
+* **PcmSoundSource attenuation fixed**<br>
+The default attenuation settings weren't applied to this source. Now they are.
+The constructor requires an additional parameter: sampleDepth.
+### Non-breaking changes
+* 8-Bit wav support in SoundBuffer
+* 8-Bit wav support in StreamedSoundSource
+* Enable/Disable channel virtualization on any sound source and globally
+* Creation of sound sources on the fly
+
+</details>
+
 # 1.1.0
 This version adds features for sound recording. For games, this seems to be primarily relevant for ingame voice. Also in combination with the PcmSoundSource from the 1.0.0 release, cool things are now possible, such as putting sound effects on your own voice in real time.
 ### Non-breaking changes
