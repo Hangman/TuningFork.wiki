@@ -9,9 +9,9 @@ OpenAL automatically routes input channels to output channels, which may include
 Anything else?<br>
 Yep. Previously the app intentionally crashed when the maximum capacity of sound sources was reached (for example: you're calling `Audio.play(sound)` when all sources are busy). Now, TuningFork creates new sound sources on the fly, preventing the crash. Though you should still set a reasonable initial capacity in `AudioConfig#setSimultaneousSources(number)` for maximum performance.
 ### Breaking changes
-* **SoundBuffer changed**<br>
+* SoundBuffer changed<br>
 The constructor requires an additional parameter: sampleDepth.
-* **PcmSoundSource attenuation fixed**<br>
+* PcmSoundSource attenuation fixed<br>
 The default attenuation settings weren't applied to this source. Now they are.
 ### Non-breaking changes
 * 8 and 16-Bit flac support
