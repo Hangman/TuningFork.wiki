@@ -5,11 +5,13 @@ There's two loaders you can use, one for ogg files and one for wav files.
 ```java
 SoundBuffer wavSound = WaveLoader.load(Gdx.files.internal("sound.wav"));
 SoundBuffer oggSound = OggLoader.load(Gdx.files.internal("sound.ogg"));
+SoundBuffer flacSound = FlacLoader.load(Gdx.files.internal("sound.flac));
 ```
 Make sure to dispose sounds when you're done using them.
 ```java
 wavSound.dispose();
 oggSound.dispose();
+flacSound.dispose();
 ```
 ## StreamedSoundSources
 It's a bit different for streamed sounds. There's no SoundBuffer you can put into a StreamedSoundSource like it's done with SoundBuffer and BufferedSoundSources. Instead you create a StreamedSoundSource with a FileHandle directly, so the source comes bundled with it's audio data.
@@ -30,6 +32,8 @@ assetManager.setLoader(SoundBuffer.class, new SoundBufferLoader(new InternalFile
 Afterwards, you can queue sound files for loading and retrieve SoundBuffers when the AssetManager finished loading:
 ```java
 assetManager.load("sound.wav", SoundBuffer.class);
+assetManager.load("sound.ogg", SoundBuffer.class);
+assetManager.load("sound.flac", SoundBuffer.class);
 
 // ...
 
