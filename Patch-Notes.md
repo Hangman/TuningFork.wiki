@@ -1,4 +1,4 @@
-# 2.0.0 (not released yet)
+# 2.0.0
 
 I'm happy to announce that TuningFork now supports **8 and 16-Bit flac** audio files. FLAC is a great format as it's open source, royalty-free and compresses lossless.<br>
 <br>
