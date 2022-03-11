@@ -1,7 +1,7 @@
 # Direct Loading
 By "direct loading" is meant blocking loading in the main thread.
 ## BufferedSoundSources
-There's two loaders you can use, one for ogg files and one for wav files.
+There's three loaders you can use, one for ogg files, one for wav files and one for flac files.
 ```java
 SoundBuffer wavSound = WaveLoader.load(Gdx.files.internal("sound.wav"));
 SoundBuffer oggSound = OggLoader.load(Gdx.files.internal("sound.ogg"));
