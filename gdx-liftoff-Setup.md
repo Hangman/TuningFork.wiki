@@ -2,7 +2,7 @@ For projects created by Liftoff, you only need to do three things.\
 \
 **Step 1:** Add the version number of TuningFork to your gradle.properties file. It's located in the project's root folder.
 ```groovy
-tfVersion=1.1.0
+tfVersion=2.0.0
 ```
 \
 **Step 2:** Add the dependency `implementation 'com.github.Hangman:TuningFork:$tfVersion'` to the build.gradle file located in the core subfolder.
