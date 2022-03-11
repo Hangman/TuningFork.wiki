@@ -1,8 +1,9 @@
 # 2.0.0 (not released yet)
-<details>
-<summary>Click to expand!</summary>
 
-Hooray, you can now switch your wave files to 8-Bit if you want, saving memory and loading time. PcmSoundSource always supported 8-Bit, but now SoundBuffer and StreamedSoundSource support it as well. To make this possible I had to introduce a minor breaking change. Don't worry, most people won't be affected by it and can simply upgrade to this version.<br><br>
+I'm happy to announce that TuningFork now supports **8 and 16-Bit flac** audio files. FLAC is a great format as it's open source, royalty-free and compresses lossless.<br>
+<br>
+Support for **8-Bit wav** files has been added as well, which allows for faster loading times and a smaller memory footprint. To make this possible I had to introduce a minor breaking change. Don't worry, most people won't be affected by it and can simply upgrade to this version.<br>
+<br>
 So what else do we got?<br>
 OpenAL automatically routes input channels to output channels, which may include down-mixing multiple input channels to one output channel or splitting up one input channel to multiple output channels. This happens for example if you got a mono sound file but two speakers (stereo). Or a stereo sound file but a 7.1 sound system. This works great and I recommend to not disable this behavior. However, you can now do so on a per-source-basis or for all sources. The method is called `enableVirtualization(true/false)`, available on any SoundSource. Or if you want to set it globally, have a look at `AudioConfig#setVirtualizationEnabled(true/false)`. Virtualization is enabled by default.<br><br>
 Anything else?<br>
@@ -13,14 +14,16 @@ The constructor requires an additional parameter: sampleDepth.
 * **PcmSoundSource attenuation fixed**<br>
 The default attenuation settings weren't applied to this source. Now they are.
 ### Non-breaking changes
-* 8-Bit wav support in SoundBuffer
-* 8-Bit wav support in StreamedSoundSource
+* 8 and 16-Bit flac support
+* additional 8-Bit wav support
 * Enable/Disable channel virtualization on any sound source and globally
 * Creation of sound sources on the fly
 
-</details>
-
 # 1.1.0
+
+<details>
+<summary>Click to expand!</summary>
+
 This version adds features for sound recording. For games, this seems to be primarily relevant for ingame voice. Also in combination with the PcmSoundSource from the 1.0.0 release, cool things are now possible, such as putting sound effects on your own voice in real time.
 ### Non-breaking changes
 * CaptureDevice added<br>
@@ -28,25 +31,29 @@ This class allows you to record audio. Check out the related wiki entry: [Record
 ### New examples
 * [Procedural Sound Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/ProceduralSoundTest.java)
 * [Recording Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/CaptureTest.java)
+
+</details>
+
 # 1.0.0
+
 <details>
 <summary>Click to expand!</summary>
 
 In the last few days I have prepared everything for a 1.0.0 release. At this point the API should be stable enough to call it like that.
 ### Breaking changes
-* **StreamedSoundSource**<br>
+* StreamedSoundSource<br>
 Previously you instantiated a StreamedSoundSource by a call to `createStreamedSoundSource(FileHandle)` in the Audio class. This method was removed.<br>
 You can create an instance via the constructor now.
 ```java
 StreamedSoundSource source = new StreamedSoundSource(myFileHandle);
 ```
-* **Play method on all sound sources**<br>
+* Play method on all sound sources<br>
 Previously, calling `play()` on an already playing BufferedSoundSource also rewinded it, while calling the same on a StreamedSoundSource did nothing. This was never intended and only due to the native behavior of OpenAL Soft, which I haven't noticed until now. The new behavior of TuningFork is the latter, it does nothing on **all** sources.
 ### Non-breaking changes
-* **PcmSoundSource added**<br>
+* PcmSoundSource added<br>
 This sound source is fed by raw PCM data to provide low level control over sound.<br>
 A few possible applications: creation of live sounds/effects, playback of sounds from other sources (streams over network, microphone inputs, etc.)
-* **SoundBuffer constructor visibility changed to public**
+* SoundBuffer constructor visibility changed to public
 ### New examples
 [PcmSoundSource Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/PcmSoundSourceTest.java)
 
