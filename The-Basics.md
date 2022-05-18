@@ -77,12 +77,12 @@ soundSource.free();
 ```
 More information here: [[Sound Sources]]
 ## The Listener
-The listener is your head with two ears and therefore determines the sound output from spatial sound sources by his position, orientation and speed.\
+The listener is your head with two ears and therefore determines the sound output from spatial sound sources by its position, orientation and speed.\
 Get The Listener:
 ```java
 SoundListener listener = audio.getListener();
 ```
-Then you can update it's position, orientation and speed. The speed is only used to simulate a Doppler effect, if you don't want Doppler, you don't need to set the speed.
+Then you can update its position, orientation and speed. The speed is only used to simulate a Doppler effect, if you don't want Doppler, you don't need to set the speed.
 ```java
 listener.setPosition(position);
 listener.setOrientation(at, up);
