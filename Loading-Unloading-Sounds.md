@@ -23,7 +23,7 @@ A StreamedSoundSource must be disposed as well, if you don't need it anymore:
 soundSource.dispose();
 ```
 # Loading Via AssetManager
-In case you don't know how to use the libGDX AssetManager, please read this wiki entry first: [AssetManager](https://github.com/libgdx/libgdx/wiki/Managing-your-assets)\
+In case you don't know how to use the libGDX AssetManager, please read this wiki entry first: [AssetManager](https://libgdx.com/wiki/managing-your-assets)\
 Asynchronous loading is supported only for SoundBuffer.\
 First, you need to tell the AssetManager about the loader:
 ```java
