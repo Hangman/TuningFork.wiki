@@ -150,6 +150,28 @@ audio.play3D(sound, volume, pitch, position, effect);
 
 </details>
 
+## Resampler
+<details>
+<summary>Click to expand!</summary>
+
+If a sounds sample rate doesn't match the devices sample rate, it needs to be resampled. This is done automatically. However, there's different resampling techniques available depending on the hardware. If you don't want to let OpenAL decide for you, you can set a default resampling technique in TuningFork. Since what's available depends on the hardware, you have to ask the device what it provides first.
+
+```java
+AudioDevice device = audio.getDevice();
+Array<String> availableResamplers = device.getAvailableResamplers();
+```
+This list is ordered by performance impact. That is, indices closer to 0 are of lower impact, and the higher index values have higher impact. Mostly, a higher performance impact also means a better result in terms of quality, though this isn't true in all cases.  
+If you need more information on what resampler is best for you, here's a video recommendation: <a href="https://www.youtube.com/watch?v=62U6UnaUGDE">https://www.youtube.com/watch?v=62U6UnaUGDE</a>  
+  
+And finally, to set a default resampler:
+```java
+String resampler = availableResamplers.get(0); // pick an appropriate resampler here
+audio.setDefaultResampler(resampler);
+```
+**Note:** This will affect all sources immediately, regardless of their state (playing, obtained, paused, etc.), potentially overwriting a resampler that you set on a source directly. Also, all sources that are created afterwards will be initialized with the new resampler.
+
+</details>
+
 ## Disposal
 <details>
 <summary>Click to expand!</summary>
