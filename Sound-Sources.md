@@ -34,6 +34,7 @@ This is just to provide an overview. All methods are well documented in javadoc.
 * set filter
 * set/get playback position
 * get duration
+* set/get the resampler
 
 <!-- end of the list -->
 
@@ -42,7 +43,7 @@ This is just to provide an overview. All methods are well documented in javadoc.
 
 <!-- end of the list -->
 
-**StreamedSoundSources only:**
+**StreamedSoundSources and PCMSoundSources only:**
 * dispose
 
 <!-- end of the list -->
