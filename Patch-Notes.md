@@ -1,3 +1,18 @@
+# Upcoming release
+
+<details>
+<summary>Click to expand!</summary>
+
+This version adds support for quad, 5.1, 6.1 and 7.1 surround sound files.<br>
+You'll also be able to set a default resampler globally or on a per-source basis. Resampling is necessary when the sampling rate of a sound file doesn't match the sampling rate of the hardware that it is played on (often the case). The ability to choose the resampling technique allows you to tweak the performance vs. quality slider a bit.
+### Non-breaking changes
+* Support for quad, 5.1, 6.1, 7.1 surround sound
+* New API for setting the resampling technique to be used
+* PCMSoundSource provides the number of queued buffers
+* PCMSoundSource exposes a method to unqueue processed buffers manually
+
+</details>
+
 # 2.0.1
 
 There was a problem with the playback of 8-bit FLAC files, which has been fixed in this release.
