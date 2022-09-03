@@ -15,7 +15,7 @@ When done with using the StreamedSoundSource, don't forget to dispose it.
 ```java
 streamedSoundSource.dispose();
 ```
-## What Can I Do With A Sound Source?
+## What can I do with a SoundSource?
 **Here's a full list:**\
 This is just to provide an overview. All methods are well documented in javadoc.
 * set volume
@@ -26,7 +26,8 @@ This is just to provide an overview. All methods are well documented in javadoc.
 * set speed
 * make directional, make omni directional, is directional
 * set direction
-* enable attenuation, disable attenuation
+* enable/disable virtualization
+* enable/disable attenuation
 * set/get attenuation factor
 * set/get attenuation min distance, set/get attenuation max distance
 * set looping
@@ -55,16 +56,25 @@ To create a PcmSoundSource:
 PcmSoundSource source = new PcmSoundSource(sampleRate, PcmFormat.STEREO_16_BIT);
 ```
 Supported pcm formats are:
-* STEREO_16_BIT
-* STEREO_8_BIT
-* MONO_16_BIT
-* MONO_8_BIT
+* 7.1 16 Bit
+* 7.1 8 Bit
+* 6.1 16 Bit
+* 6.1 8 Bit
+* 5.1 16 Bit
+* 5.1 8 Bit
+* Quad 16 Bit
+* Quad 8 Bit
+* Stereo 16 Bit
+* Stereo 8 Bit
+* Mono 16 Bit
+* Mono 8 Bit
 
 <!-- end of the list -->
 
 8-bit data is expressed as an unsigned value over the range 0 to 255, 128 being an audio output level of zero.<br>
 16-bit data is expressed as a signed value over the range -32768 to 32767, 0 being an audio output level of zero.<br>
 Stereo data is expressed in an interleaved format, left channel sample followed by the right channel sample.<br>
+All the surround sound formats are also in an interleaved format.<br>
 <br>
 To push samples to the source:
 ```java
@@ -74,4 +84,5 @@ pcmData is a byte array.<br>
 offset is the start index where to begin reading pcm data in the pcm byte array.<br>
 length is the length of the pcm data that should be read.<br>
 You can queue as much data as you want and as often as you want.<br>
+<br>
 **Note:** An underflow of pcm data will cause the source to stop. If you want it to keep playing, call play() after queueing samples.
