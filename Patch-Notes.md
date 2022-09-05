@@ -3,10 +3,19 @@
 <details>
 <summary>Click to expand!</summary>
 
-This version adds support for quad, 5.1, 6.1 and 7.1 surround sound files.<br>
+This version further extends the support of file formats. The following formats are now supported in addition to those already covered by TuningFork:
+* quad channel surround sound
+* 5.1 surround sound
+* 6.1 surround sound
+* 7.1 surround sound
+* 32/64 bit float mono/stereo wav files
 <br>
 You'll also be able to set a default resampler globally or on a per-source basis. Resampling is necessary when the sampling rate of a sound file doesn't match the sampling rate of the hardware that it is played on (often the case). The ability to choose the resampling technique allows you to tweak the performance vs. quality slider a bit.
+
+### Breaking changes
+* `PcmFormat.getBySampleDepthAndChannels` has been renamed to `PcmFormat.determineFormat` and requires an additional parameter
 ### Non-breaking changes
+* 32/64 bit float mono/stereo wav file support
 * Support for quad, 5.1, 6.1, 7.1 surround sound
 * New API for setting the resampling technique to be used
 * The quality of panning has been improved
