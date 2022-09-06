@@ -20,7 +20,7 @@ Once you got your list of available HRTFs, you can enable it. `hrtfProfile` must
 ```java
 boolean hrtfEnabled = device.enableHrtf(hrtfProfile);
 ```
-It is not guaranteed that the desired profile will be used. OpenAL can select a different profile if it is more suitable for the device configuration.
+It is not guaranteed that the desired profile will be used. OpenAL may select a different profile if it is more suitable for the device configuration.
 ## Disabling HRTF Again
 ```java
 device.disableHrtf();
