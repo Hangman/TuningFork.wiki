@@ -16,7 +16,7 @@ For my headset the profile names look like this:
 > Built-In 44100hz\
 > Built-In 48000hz
 ## Enabling HRTF
-Once you got your list of available HRTFs, you can enable it. hrtfProfile must be a valid String from the hrtfs list.
+Once you got your list of available HRTFs, you can enable it. `hrtfProfile` must be a valid String from the hrtfs list.
 ```java
 boolean hrtfEnabled = device.enableHrtf(hrtfProfile);
 ```
