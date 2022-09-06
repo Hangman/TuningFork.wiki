@@ -1,5 +1,5 @@
 # Direct Loading
-By "direct loading" is meant blocking loading in the main thread.
+This loading mode will block the main thread until it's done.
 ## BufferedSoundSources
 There's three loaders you can use, one for ogg files, one for wav files and one for flac files.
 ```java
@@ -24,7 +24,7 @@ soundSource.dispose();
 ```
 # Loading Via AssetManager
 In case you don't know how to use the libGDX AssetManager, please read this wiki entry first: [AssetManager](https://libgdx.com/wiki/managing-your-assets)\
-Asynchronous loading is supported only for SoundBuffer.\
+Asynchronous loading is supported only for SoundBuffer as the other sources are async by nature.\
 First, you need to tell the AssetManager about the loader:
 ```java
 assetManager.setLoader(SoundBuffer.class, new SoundBufferLoader(new InternalFileHandleResolver()));
