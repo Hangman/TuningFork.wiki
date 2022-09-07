@@ -10,6 +10,7 @@ This version further extends the support of file formats. The following formats 
 * 7.1 surround sound
 * 32/64 bit float wav files (mono/stereo only)
 * 24/32 bit signed int wav files
+* IMA ADPCM encoded wav files (compressed format 4:1 ratio, only allows mono/stereo)
 
 Note that TuningFork downsamples 24 and 32 bit integer pcm wav files to 16 bit due to a lack of support from OpenAL to play these formats. However, in most cases, it's not necessary to ship such high bit depth audio files with your game/app anyway. But convenient to have the support in development as you can just throw unfinalized hq assets at TuningFork and it won't complain.<br>
 <br>
