@@ -25,8 +25,9 @@ You'll also be able to set a default resampler globally or on a per-source basis
 * Support for quad, 5.1, 6.1, 7.1 surround sound
 * New API for setting the resampling technique to be used
 * The quality of panning has been improved
-* PCMSoundSource provides the number of queued buffers
-* PCMSoundSource exposes a method to unqueue processed buffers manually
+* `PCMSoundSource` provides the number of queued buffers
+* `PCMSoundSource` exposes a method to unqueue processed buffers manually
+* Extended `AudioConfig` to hook up custom wav decoders
 
 </details>
 
@@ -48,15 +49,15 @@ Yep. Previously the app intentionally crashed when the maximum capacity of sound
 ***
 
 ### Breaking changes
-* SoundBuffer changed<br>
+* `SoundBuffer` changed<br>
 The constructor requires an additional parameter: sampleDepth.
-* PcmSoundSource attenuation fixed<br>
+* `PcmSoundSource` attenuation fixed<br>
 The default attenuation settings weren't applied to this source. Now they are.
 ### Non-breaking changes
 * 8 and 16-Bit flac support
 * additional 8-Bit wav support
-* Enable/Disable channel virtualization on any sound source and globally
-* Creation of sound sources on the fly
+* Enable/Disable channel virtualization on any `SoundSource` and globally
+* Creation of `SoundSources` on the fly
 
 # 1.1.0
 
@@ -68,7 +69,7 @@ This version adds features for sound recording. For games, this seems to be prim
 ***
 
 ### Non-breaking changes
-* CaptureDevice added<br>
+* `CaptureDevice` added<br>
 This class allows you to record audio. Check out the related wiki entry: [Recording Audio](https://github.com/Hangman/TuningFork/wiki/Recording-Audio)
 ### New examples
 * [Procedural Sound Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/ProceduralSoundTest.java)
@@ -86,8 +87,8 @@ In the last few days I have prepared everything for a 1.0.0 release. At this poi
 ***
 
 ### Breaking changes
-* StreamedSoundSource<br>
-Previously you instantiated a StreamedSoundSource by a call to `createStreamedSoundSource(FileHandle)` in the Audio class. This method was removed.<br>
+* `StreamedSoundSource`<br>
+Previously you instantiated a StreamedSoundSource by a call to `createStreamedSoundSource(FileHandle)` in the `Audio` class. This method was removed.<br>
 You can create an instance via the constructor now.
 ```java
 StreamedSoundSource source = new StreamedSoundSource(myFileHandle);
@@ -95,10 +96,10 @@ StreamedSoundSource source = new StreamedSoundSource(myFileHandle);
 * Play method on all sound sources<br>
 Previously, calling `play()` on an already playing BufferedSoundSource also rewinded it, while calling the same on a StreamedSoundSource did nothing. This was never intended and only due to the native behavior of OpenAL Soft, which I haven't noticed until now. The new behavior of TuningFork is the latter, it does nothing on **all** sources.
 ### Non-breaking changes
-* PcmSoundSource added<br>
+* `PcmSoundSource` added<br>
 This sound source is fed by raw PCM data to provide low level control over sound.<br>
 A few possible applications: creation of live sounds/effects, playback of sounds from other sources (streams over network, microphone inputs, etc.)
-* SoundBuffer constructor visibility changed to public
+* `SoundBuffer` constructor visibility changed to public
 ### New examples
 [PcmSoundSource Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/PcmSoundSourceTest.java)
 
