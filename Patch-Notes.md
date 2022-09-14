@@ -1,7 +1,4 @@
-# Upcoming release
-
-<details>
-<summary>Click to expand!</summary>
+# 3.0.0
 
 This version further extends the support of file formats. The following formats are now supported in addition to those already covered by TuningFork:
 * quad channel surround sound
@@ -20,6 +17,7 @@ You'll also be able to set a default resampler globally or on a per-source basis
 
 ### Breaking changes
 * `PcmFormat.getBySampleDepthAndChannels` has been renamed to `PcmFormat.determineFormat` and requires an additional parameter
+* Minimum supported version of libGDX is now 1.9.12
 ### Non-breaking changes
 * 32/64 bit float mono/stereo wav file support
 * Support for quad, 5.1, 6.1, 7.1 surround sound
@@ -29,13 +27,19 @@ You'll also be able to set a default resampler globally or on a per-source basis
 * `PCMSoundSource` exposes a method to unqueue processed buffers manually
 * Extended `AudioConfig` to hook up custom wav decoders
 
-</details>
-
 # 2.0.1
+
+<details>
+<summary>Click to expand!</summary>
 
 There was a problem with the playback of 8-bit FLAC files, which has been fixed in this release.
 
+</details>
+
 # 2.0.0
+
+<details>
+<summary>Click to expand!</summary>
 
 I'm happy to announce that TuningFork now supports **8 and 16-Bit flac** audio files. FLAC is a great format as it's open source, royalty-free and compresses lossless.<br>
 <br>
@@ -58,6 +62,8 @@ The default attenuation settings weren't applied to this source. Now they are.
 * additional 8-Bit wav support
 * Enable/Disable channel virtualization on any `SoundSource` and globally
 * Creation of `SoundSources` on the fly
+
+</details>
 
 # 1.1.0
 
