@@ -30,3 +30,7 @@ Read it when you need it!
 * [PcmSoundSource Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/PcmSoundSourceTest.java)
 * [Procedural Sound Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/ProceduralSoundTest.java)
 * [Recording Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/CaptureTest.java)
+
+## Hacks
+Mp3 isn't officially supported by TuningFork for good reasons. However, sometimes you just have your own reasons to use it and I won't stand in your way, therefore, here's how: 
+* [Load mp3 demo](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/Mp3LoadDemo.java)
