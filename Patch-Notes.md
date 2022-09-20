@@ -1,3 +1,20 @@
+# 3.1.0 (not released yet)
+
+<details>
+<summary>Click to expand!</summary>
+
+All "fire & forget" methods in the Audio class were set to @Deprecated. New methods with the same signature (minus the SoundBuffer parameter) have been created in the SoundBuffer class, this way you no longer need to pass the Audio class around.
+```java
+// Instead of
+audio.play(sound);
+// it's now
+sound.play();
+```
+Much better, isn't it?  
+As the version number implies, it's safe to update to this version, the old functions will remain in the code until 4.0.0.
+
+</details>
+
 # 3.0.0
 
 This version further extends the support of file formats. The following formats are now supported in addition to those already covered by TuningFork:
