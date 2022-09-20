@@ -1,4 +1,4 @@
-The wiki always represents the latest release version of TuningFork. The runnable examples are up to date with the latest snapshot version. In case of problems, I recommend to read the patch notes and if necessary to browse the repository on the state of your version.
+The wiki always represents the latest release version of TuningFork. The runnable examples are up to date with the latest snapshot version. In case of problems, I recommend to read the patch notes and if necessary to browse the repository on the state of your version.  
 Patch notes and update instructions can be found here: [[Patch Notes]]
 
 ## Start Here
