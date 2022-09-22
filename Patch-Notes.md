@@ -1,9 +1,9 @@
-# 3.1.0 (not released yet)
+# 4.0.0 (not released yet)
 
 <details>
 <summary>Click to expand!</summary>
 
-All "fire & forget" methods in the Audio class were set to @Deprecated. New methods with the same signature (minus the SoundBuffer parameter) have been created in the SoundBuffer class, this way you no longer need to pass the Audio class around.
+All "fire & forget" methods in the `Audio` class were set to @Deprecated. New methods with the same signature (minus the `SoundBuffer` parameter) have been created in the `SoundBuffer` class, this way you no longer need to pass the `Audio` instance around.
 ```java
 // Instead of
 audio.play(sound);
@@ -11,7 +11,16 @@ audio.play(sound);
 sound.play();
 ```
 Much better, isn't it?  
-As the version number implies, it's safe to update to this version, the old functions will remain in the code until 4.0.0.
+But no worries, the old methods will remain in the code and work until the next major version release.  
+<br>
+It was on the TODO for a long time and I finally found the time to clean some things up regarding sound streaming extensibility. There's an interface called `AudioStream` that you can implement to feed a `StreamedSoundSource`. This way, you're able to implement custom decoders or just hook up some audio data from other sources like over the network. The same was possible before via the detour of having to use a `PcmSoundSource`, which is a lot more tedious due to its low-level nature from a technical point of view.
+
+### Breaking changes
+* `WaveLoader` and `OggLoader` don't accept `InputStream`s anymore
+* The `AudioStream` interface changed
+### Non-breaking changes
+* `SoundBuffer` provides "fire & forget"-methods, no more need to pass `Audio` around
+* `StreamedSoundSource` can be fed by any `AudioStream`
 
 </details>
 
