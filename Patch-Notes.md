@@ -13,7 +13,9 @@ sound.play();
 Much better, isn't it?  
 But no worries, the old methods will remain in the code and work until the next major version release.  
 <br>
-It was on the TODO for a long time and I finally found the time to clean some things up regarding sound streaming extensibility. There's an interface called `AudioStream` that you can implement to feed a `StreamedSoundSource`. This way, you're able to implement custom decoders or just hook up some audio data from other sources like over the network. The same was possible before via the detour of having to use a `PcmSoundSource`, which is a lot more tedious due to its low-level nature from a technical point of view.
+It was on the TODO for a long time and I finally found the time to clean some things up regarding sound streaming extensibility. There's an interface called `AudioStream` that you can implement to feed a `StreamedSoundSource`. This way, you're able to implement custom decoders or just hook up some audio data from other sources like over the network. The same was possible before via the detour of having to use a `PcmSoundSource`, which is a lot more tedious due to its low-level nature from a technical point of view.  
+<br>
+I know a few of you have been dying to play mp3. Now it is possible, with minimal glue code. Mp3 still has and will continue to have the status "not officially supported, use at your own risk".
 
 ### Breaking changes
 * `WaveLoader` and `OggLoader` don't accept `InputStream`s anymore
@@ -21,6 +23,7 @@ It was on the TODO for a long time and I finally found the time to clean some th
 ### Non-breaking changes
 * `SoundBuffer` provides "fire & forget"-methods, no more need to pass `Audio` around
 * `StreamedSoundSource` can be fed by any `AudioStream`
+* Added `Mp3InputStream` and `Mp3Loader`
 
 </details>
 
