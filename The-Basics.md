@@ -33,7 +33,7 @@ SoundBuffer wavSound = WaveLoader.load(Gdx.files.internal("sound.wav"));
 SoundBuffer oggSound = OggLoader.load(Gdx.files.internal("sound.ogg"));
 SoundBuffer flacSound = FlacLoader.load(Gdx.files.internal("sound.flac"));
 ```
-We won't cover sound streaming and asynchronous loading in this article. More information here: [[Loading/Unloading Sounds]]
+We won't cover asynchronous loading in this article. More information here: [[Loading/Unloading Sounds]]
 ## Playing via Fire & Forget
 Fire & Forget sounds are sounds you want to play but not modify while they play. Audio offers a wide range of methods to play those sounds.\
 **Reminder:** Stereo sounds ignore spatiality. Use Mono sounds to call play3D methods.
@@ -76,6 +76,21 @@ After you're done using the sound source, you must call "free" on it, in order t
 soundSource.free();
 ```
 More information here: [[Sound Sources]]
+## Streaming sounds
+Streaming is especially useful for long sounds like music that you don't want to keep entirely in memory.
+```java
+// load
+StreamedSoundSource source = new StreamedSoundSource(Gdx.files.internal("music.ogg"));
+
+// a StreamedSoundSource is an implementation of a SoundSource, so you got all the features available you already know from the BufferedSoundSource
+source.setVolume(0.5f);
+source.setLooping(true);
+source.play();
+```
+Because this source loads ressources, you need to release these ressources when you no longer need the sound source:
+```java
+source.dispose();
+```
 ## The Listener
 The listener is your head with two ears and therefore determines the sound output from spatial sound sources by its position, orientation and speed.\
 Get The Listener:
