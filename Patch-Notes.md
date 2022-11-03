@@ -3,6 +3,7 @@
 <details>
 <summary>Click to expand!</summary>
 
+### New fire & forget API
 All "fire & forget" methods in the `Audio` class were set to @Deprecated. New methods with the same signature (minus the `SoundBuffer` parameter) have been created in the `SoundBuffer` class, this way you no longer need to pass the `Audio` instance around.
 ```java
 // Instead of
@@ -11,22 +12,32 @@ audio.play(sound);
 sound.play();
 ```
 Much better, isn't it?  
-But no worries, the old methods will remain in the code and work until the next major version release.  
-<br>
+But no worries, the old methods will remain in the code and will work until the next major version release.  
+
+### Flac files in jars
 A second big point is the update of FLAC-library-Java, a custom fork of [nayuki](https://github.com/nayuki)s flac library. With the updated dependency, it is no longer necessary to put flac files outside of the jar.  
-<br>
+
+### Custom decoders and mp3
 It was on the TODO for a long time and I finally found the time to clean some things up regarding sound streaming extensibility. There's an interface called `AudioStream` that you can implement to feed a `StreamedSoundSource`. This way, you're able to implement custom decoders or just hook up some audio data from other sources like over the network. The same was possible before via the detour of having to use a `PcmSoundSource`, which is a lot more tedious due to its low-level nature from a technical point of view.  
 <br>
-I know a few of you have been dying to play mp3. Now it is possible, with minimal glue code. Mp3 still has and will continue to have the status "not officially supported, use at your own risk".
+I know a few of you have been dying to play mp3. Now it is possible, with minimal glue code. Mp3 still has and will continue to have the status "not officially supported, use at your own risk".  
 
-### Breaking changes
+### Change playback speed
+Unfortunately, OpenAL does not provide a nice way to change the playback speed without also changing the pitch of the sound. But there's a little workaround we can use:
+1. Set the pitch on a `SoundSource`
+2. Create a `PitchShifter` effect that corrects the pitch back to normal and attach it to the source
+3. Mute the direct sound path of the source with a `Filter`
+
+A little cloggy but not so hard to do. Though step 2 required you to do the conversion from the pitch float value to a 2-grade semitone/cent system manually. Now it's built-in, so just specify the pitch you want to correct and TuningFork does the conversion for you.
+
+## Breaking changes
 * `WaveLoader` and `OggLoader` don't accept `InputStream`s anymore
-### Non-breaking changes
+## Non-breaking changes
 * `SoundBuffer` provides "fire & forget"-methods, no more need to pass `Audio` around
 * `StreamedSoundSource` can be fed by any `AudioStream`
 * Added `Mp3InputStream` and `Mp3Loader`
 * FLAC-library-Java updated
-* The `PitchShifter` effect provides a new method to correct a specific pitch (useful to change the speed of a sound without changing its pitch, check out [SpeedOnlyChangeTest](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/SpeedOnlyChangeTest.java) for an example)
+* The `PitchShifter` provides a method to correct a specific pitch
 
 </details>
 
