@@ -27,6 +27,7 @@ I know a few of you have been dying to play mp3. Now it is possible, with minima
 * `StreamedSoundSource` can be fed by any `AudioStream`
 * Added `Mp3InputStream` and `Mp3Loader`
 * FLAC-library-Java updated
+* The `PitchShifter` effect provides a new method to correct a specific pitch (useful to change the speed of a sound without changing its pitch, check out [SpeedOnlyChangeTest](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/SpeedOnlyChangeTest.java) for an example)
 
 </details>
 
