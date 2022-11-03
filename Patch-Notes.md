@@ -15,7 +15,7 @@ Much better, isn't it?
 But no worries, the old methods will remain in the code and will work until the next major version release.  
 
 ### Flac files in jars
-A second big point is the update of FLAC-library-Java, a custom fork of [nayuki](https://github.com/nayuki)s flac library. With the updated dependency, it is no longer necessary to put flac files outside of the jar.  
+A second big point is the update of FLAC-library-Java, a custom fork (that I maintain) of [nayuki](https://github.com/nayuki)s flac library. With the updated dependency, it is no longer necessary to put flac files outside of the jar.  
 
 ### Custom decoders and mp3
 It was on the TODO for a long time and I finally found the time to clean some things up regarding sound streaming extensibility. There's an interface called `AudioStream` that you can implement to feed a `StreamedSoundSource`. This way, you're able to implement custom decoders or just hook up some audio data from other sources like over the network. The same was possible before via the detour of having to use a `PcmSoundSource`, which is a lot more tedious due to its low-level nature from a technical point of view.  
