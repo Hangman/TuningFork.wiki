@@ -21,7 +21,6 @@ I know a few of you have been dying to play mp3. Now it is possible, with minima
 
 ### Breaking changes
 * `WaveLoader` and `OggLoader` don't accept `InputStream`s anymore
-* The `AudioStream` interface changed
 ### Non-breaking changes
 * `SoundBuffer` provides "fire & forget"-methods, no more need to pass `Audio` around
 * `StreamedSoundSource` can be fed by any `AudioStream`
