@@ -1,27 +1,25 @@
-TuningFork allows to enable powerful real time special effects on sound sources.
-## Attaching An Effect To A Sound Source
-First you need to create an effect. We use the reverb effect in this example.
+TuningFork allows to enable powerful real time special effects on sound sources. Once an effect is active on a sound source, the output signal of the effect is mixed with the original output signal of the sound source. In most cases that is exactly what you want but in case you just want the effect output, you can mute the original output via a filter. You can find a simple self-contained and runnable example [here](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/EffectTest.java).
+## Attaching an effect to a sound source
+First you need to create an effect (we use the reverb effect in this example) and then you can attach it to a source:
 ```java
 SoundEffect effect = new SoundEffect(new Reverb());
-```
-You can then attach it to a source (this works on both BufferedSoundSources and StreamedSoundSources):
-```java
 soundSource.attachEffect(effect);
 ```
-**Note:** You can only attach 2 effects to a sound source in total. If you attach more than 2 effects, the oldest attached effect will be kicked out. Attaching an effect that is already attached to a source does nothing. Though you can attach an effect to as many sound sources as you want.
-### Detaching Effects
+**Note:** You can only attach 2 effects to a sound source in total. If you attach more than 2 effects, the oldest attached effect will be kicked out. Attaching an effect that is already attached to a source does nothing. Though you can attach an effect to as many sound sources as you want.  
+<br>
+To detach an effect again:
 ```java
 soundSource.detachEffect(effect);
 
 // or to detach all effects
 soundSource.detachAllEffects();
 ```
-### Disposing Effects
+### Disposing effects
 SoundEffects must be disposed when they are no longer needed. You don't have to detach them before disposing, TuningFork takes care of that.
 ```java
 effect.dispose();
 ```
-## Configuring Effects
+## Configuring effects
 All effects have different properties you can change to your needs. For the reverb effect it could look like this:
 ```java
 Reverb reverb = new Reverb(); // initializes the reverb with default values
@@ -40,12 +38,12 @@ There's one setting you might want to activate when using reverberation.
 effect.setEnvironmental(true);
 ```
 This is set to false by default. Enabling this leads to a more realistic impression of the environment by dynamical adjustment of effect properties. Usually this is only used for reverb effects that should simulate the environment surrounding the listener or a source. It makes a difference, you should definitely check it out.
-## Using Effect Presets
+## Using presets
 There are static factory methods to create effects based on a preset. At the time of writing, there are only presets for EaxReverb.
 ```java
 SoundEffect effect = new SoundEffect(EaxReverb.domeSaintPauls());
 ```
-## An Overview Of Available Effects
+## An Overview of available effects
 | Effect           | Description |
 |      :---      | :--- |
 | AutoWah          | The Auto-wah effect emulates the sound of a wah-wah pedal used with an electric guitar, or a mute on a brass instrument. Such effects allow a musician to control the tone of their instrument by varying the point at which high frequencies are cut off. |
@@ -61,5 +59,19 @@ SoundEffect effect = new SoundEffect(EaxReverb.domeSaintPauls());
 | Reverb           | The standard environmental reverberation effect. |
 | RingModulator    | The ring modulator multiplies an input signal by a carrier signal in the time domain, resulting in tremolo or inharmonic effects. |
 | VocalMorpher     | The vocal morpher consists of a pair of 4-band formant filters, used to impose vocal tract effects upon the input signal. If the input signal is a broadband sound such as pink noise or a car engine, the vocal morpher can provide a wide variety of filtering effects. A low-frequency oscillator can be used to morph the filtering effect between two different phonemes. The vocal morpher is not necessarily intended for use on voice  signals; it is primarily intended for pitched noise effects, vocal-like wind effects, etc. |
-## Full Example
-You can find a simple self-contained and runnable example [here](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/EffectTest.java).
+## Pitch Shifter
+The `PitchShifter` allows to shift the pitch of a sound without changing its speed at the same time. In combination with the time-variant pitch shifting ability of a sound source, it is also possible to change the playback speed of a sound without changing its pitch. Since this is not super trivial, here's an example of how to achieve this:
+```java
+// set source pitch to change the speed
+float pitch = 1.2f;
+source.setPitch(pitch);
+
+// apply pitch correction
+effect = new SoundEffect(new PitchShifter().correctPitch(pitch));
+source.attachEffect(effect);
+
+// in order to only hear the pitch corrected sound, we must silence the original sound with a filter
+Filter filter = new Filter(0f, 0f);
+source.setFilter(filter);
+```
+There's also a runnable example in the repository here: [SpeedOnlyChangeTest](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/SpeedOnlyChangeTest.java)
