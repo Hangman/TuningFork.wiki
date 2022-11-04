@@ -18,3 +18,4 @@ listener.setPosition(position).setOrientation(at, up).setSpeed(speed);
 listener.setPosition(camera);
 listener.setOrientation(camera);
 ```
+The speed attribute is only used for the Doppler effect, if you don't want that, just leave it alone.
