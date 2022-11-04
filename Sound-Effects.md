@@ -43,7 +43,7 @@ There are static factory methods to create effects based on a preset. At the tim
 ```java
 SoundEffect effect = new SoundEffect(EaxReverb.domeSaintPauls());
 ```
-## An Overview of available effects
+## An overview of available effects
 | Effect           | Description |
 |      :---      | :--- |
 | AutoWah          | The Auto-wah effect emulates the sound of a wah-wah pedal used with an electric guitar, or a mute on a brass instrument. Such effects allow a musician to control the tone of their instrument by varying the point at which high frequencies are cut off. |
