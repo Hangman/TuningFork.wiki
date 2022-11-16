@@ -38,11 +38,28 @@ We won't cover asynchronous loading in this article. More information here: [[Lo
 Fire & Forget sounds are sounds you want to play but not modify while they play.<br>
 **Reminder:** Stereo sounds ignore spatiality. Use Mono sounds to call play3D methods.
 ```java
-// 2D sound playback
-wavSound.play();
+// available 2D sound playback methods
+sound.play();
+sound.play(filter);
+sound.play(effect);
+sound.play(volume);
+sound.play(volume, filter);
+sound.play(volume, effect);
+sound.play(volume, pitch);
+sound.play(volume, pitch, filter);
+sound.play(volume, pitch, pan);
+sound.play(volume, pitch, pan, effect);
 
-// 3D sound playback
-wavSound.play3D(position);
+// available 3D sound playback methods
+sound.play3D(position);
+sound.play3D(position, filter);
+sound.play3D(position, effect);
+sound.play3D(position, filter, effect);
+sound.play3D(volume, position);
+sound.play3D(volume, position, filter);
+sound.play3D(volume, position, effect);
+sound.play3D(volume, pitch, position);
+sound.play3D(volume, pitch, position, effect);
 ```
 More information about playing via fire & forget [here](https://github.com/Hangman/TuningFork/wiki/The-Audio-Class#fire--forget).
 ## Playing via SoundSource
