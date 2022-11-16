@@ -34,7 +34,7 @@ public class MyGdxGame extends ApplicationAdapter {
         sound = WaveLoader.load(Gdx.files.internal("src/test/resources/numbers.wav"));
 
         // play the sound
-        audio.play(sound);
+        sound.play();
     }
 
 
