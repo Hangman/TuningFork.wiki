@@ -5,7 +5,7 @@ There's three loaders you can use, one for ogg files, one for wav files and one 
 ```java
 SoundBuffer wavSound = WaveLoader.load(Gdx.files.internal("sound.wav"));
 SoundBuffer oggSound = OggLoader.load(Gdx.files.internal("sound.ogg"));
-SoundBuffer flacSound = FlacLoader.load(Gdx.files.internal("sound.flac));
+SoundBuffer flacSound = FlacLoader.load(Gdx.files.internal("sound.flac"));
 ```
 Make sure to dispose sounds when you're done using them.
 ```java
