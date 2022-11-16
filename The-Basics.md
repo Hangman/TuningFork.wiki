@@ -35,7 +35,7 @@ SoundBuffer flacSound = FlacLoader.load(Gdx.files.internal("sound.flac"));
 ```
 We won't cover asynchronous loading in this article. More information here: [[Loading/Unloading Sounds]]
 ## Playing via Fire & Forget
-Fire & Forget sounds are sounds you want to play but not modify while they play. Audio offers a wide range of methods to play those sounds.\
+Fire & Forget sounds are sounds you want to play but not modify while they play.<br>
 **Reminder:** Stereo sounds ignore spatiality. Use Mono sounds to call play3D methods.
 ```java
 // 2D sound playback
