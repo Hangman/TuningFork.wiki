@@ -1,7 +1,4 @@
-# 3.1.0 (not released yet)
-
-<details>
-<summary>Click to expand!</summary>
+# 3.1.0
 
 ### New fire & forget API
 All "fire & forget" methods in the `Audio` class were set to @Deprecated. New methods with the same signature (minus the `SoundBuffer` parameter) have been created in the `SoundBuffer` class, this way you no longer need to pass the `Audio` instance around.
@@ -37,9 +34,10 @@ A little cloggy but not so hard to do. Though step 2 required you to do the conv
 * FLAC-library-Java updated
 * The `PitchShifter` provides a method to correct a specific pitch
 
-</details>
-
 # 3.0.0
+
+<details>
+<summary>Click to expand!</summary>
 
 This version further extends the support of file formats. The following formats are now supported in addition to those already covered by TuningFork:
 * quad channel surround sound
@@ -67,6 +65,8 @@ You'll also be able to set a default resampler globally or on a per-source basis
 * `PCMSoundSource` provides the number of queued buffers
 * `PCMSoundSource` exposes a method to unqueue processed buffers manually
 * Extended `AudioConfig` to hook up custom wav decoders
+
+</details>
 
 # 2.0.1
 
