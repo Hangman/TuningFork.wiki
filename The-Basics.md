@@ -39,10 +39,10 @@ Fire & Forget sounds are sounds you want to play but not modify while they play.
 **Reminder:** Stereo sounds ignore spatiality. Use Mono sounds to call play3D methods.
 ```java
 // 2D sound playback
-audio.play(wavSound);
+wavSound.play();
 
 // 3D sound playback
-audio.play3D(wavSound, position);
+wavSound.play3D(position);
 ```
 More information about playing via fire & forget [here](https://github.com/Hangman/TuningFork/wiki/The-Audio-Class#fire--forget).
 ## Playing via SoundSource
