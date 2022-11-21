@@ -27,6 +27,8 @@ Unfortunately, OpenAL does not provide a nice way to change the playback speed w
 
 A little cloggy but not so hard to do. Though step 2 required you to do the conversion from the pitch float value to a 2-grade semitone/cent system manually. Now it's built-in, so just specify the pitch you want to correct and TuningFork does the conversion for you.
 
+***
+
 ## Non-breaking changes
 * `SoundBuffer` provides "fire & forget"-methods, no more need to pass `Audio` around
 * `StreamedSoundSource` can be fed by any `AudioStream`
