@@ -15,5 +15,5 @@ Second step: Exclude all assets are at least the ogg files from being packed. Ad
 ```groovy
 from { configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) } } 
     processResources.exclude('*')
-// the * will exclude all files but you can change it to only exclude the ogg files if you rather want to limit it to those
+// this will exclude all assets but you can change it to only exclude ogg files if you rather want to limit it to those
 ```
