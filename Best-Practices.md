@@ -11,7 +11,7 @@ First step to fix the issue: Change all your ogg paths to use Gdx.files.absolute
 ```java
 StreamedSoundSource source = new StreamedSoundSource(Gdx.files.absolute("myOgg.ogg"));
 ```
-Second step: Exclude all assets are at least the ogg files from being packed:
+Second step: Exclude all assets are at least the ogg files from being packed. Add this to the `desktop:dist` task (or `jar` task when using gdx-liftoff):
 ```groovy
 from { configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) } } 
     processResources.exclude('*')
