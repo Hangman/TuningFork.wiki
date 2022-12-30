@@ -32,6 +32,7 @@ Read it when you need it!
 * [Procedural Sound Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/ProceduralSoundTest.java)
 * [Recording Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/CaptureTest.java)
 * [Pitch Correction Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/SpeedOnlyChangeTest.java)
+* [JukeBox Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/JukeBoxTest.java)
 
 ## Hacks
 Mp3 isn't officially supported by TuningFork for good reasons. However, sometimes you just have your own reasons to use it and I won't stand in your way. Therefore, here's how: 
