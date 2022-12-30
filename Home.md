@@ -20,6 +20,7 @@ Read it when you need it!
 * [[HRTF]]
 * [[Recording Audio]]
 * [[Logging]]
+* [[Music Player(JukeBox)]]
 
 ## Runnable Examples
 * [Async Load Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/AsyncLoadTest.java)
