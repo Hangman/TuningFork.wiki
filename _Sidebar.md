@@ -1,6 +1,7 @@
 ## [Start Here](https://github.com/Hangman/TuningFork/wiki#start-here)
 * [[Hello World]]
 * [[The Basics]]
+* [[Best Practices]]
 
 ## [API Reference](https://github.com/Hangman/TuningFork/wiki#api-reference)
 * [[API Overview]]
