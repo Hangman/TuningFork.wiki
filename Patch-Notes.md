@@ -1,4 +1,18 @@
+# 3.2.0
+
+### Music Player
+3.2.0 adds a music player that supports playlists, fading and functions to switch playlists/songs smoothly.  
+The code is extensively tested, but due to the complexity of the test cases it is also easy to miss something. So please report bugs if you stumble across one, I will try to fix it as soon as possible. 
+
+## Non-breaking changes
+* Rare concurrency issue fixed in `StreamedSoundSource`
+* Duration measurement issue fixed in `StreamedSoundSource`
+* Added a music player system
+
 # 3.1.0
+
+<details>
+<summary>Click to expand!</summary>
 
 ### New fire & forget API
 All "fire & forget" methods in the `Audio` class were set to @Deprecated. New methods with the same signature (minus the `SoundBuffer` parameter) have been created in the `SoundBuffer` class, this way you no longer need to pass the `Audio` instance around.
@@ -35,6 +49,8 @@ A little cloggy but not so hard to do. Though step 2 required you to do the conv
 * Added `Mp3InputStream` and `Mp3Loader`
 * FLAC-library-Java updated
 * The `PitchShifter` provides a method to correct a specific pitch
+
+</details>
 
 # 3.0.0
 
