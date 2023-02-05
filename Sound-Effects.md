@@ -5,7 +5,7 @@ First you need to create an effect (we use the reverb effect in this example) an
 SoundEffect effect = new SoundEffect(new Reverb());
 soundSource.attachEffect(effect);
 ```
-**Note:** The total number of effects you can attach depends on the device and requested number of effect slots. TuningFork defaults to 2 effect slots. If you want to change this, provide an AudioDeviceConfig (embedded in AudioConfig) to initialize the Audio class. If you attach more effects than effect slots are available, the oldest attached effect will be kicked out. Attaching an effect that is already attached to a source does nothing. Though you can attach an effect to as many sound sources as you want.  
+**Note:** The total number of effects you can attach depends on the device and requested number of effect slots. TuningFork defaults to 2 effect slots. If you want to change this, provide an `AudioDeviceConfig` (embedded in `AudioConfig`) to initialize the Audio class and set its `effectSlots` property to a reasonable number. If you attach more effects than effect slots are available, the oldest attached effect will be kicked out. Attaching an effect that is already attached to a source does nothing. Though you can attach an effect to as many sound sources as you want.  
 <br>
 To detach an effect again:
 ```java
