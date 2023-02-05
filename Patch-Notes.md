@@ -1,12 +1,18 @@
 # 3.3.0 (not released yet)
 <details>
 <summary>Click to expand!</summary>
-This version brings some minor improvements and fixes to the music player as well as let's you attach as many effects to a sound source as you want and your audio device allows.
+This version brings some minor improvements and fixes to the music player as well as let's you attach as many effects to a sound source as you want and your audio device allows. Also, I added a few presets for sound effects.
 
 ## Non-breaking changes
 * `AudioDeviceConfig` got a new property (`effectSlots`) that allows you to attach more than 2 effects to a sound source.
 * `ThemePlayListProvider` was missing some getters/setters previously.
-* Add method `softStopAndResume` to `JukeBox`. This will allow you to fade out of the current `PlayList` and start a new one right after.
+* Added method `softStopAndResume` to `JukeBox`. This will allow you to fade out of the current `PlayList` and start a new one right after.
+* `Chorus`: 4 new presets
+* `Distortion`: 2 new presets
+* `Echo`: 6 new presets
+* `Flanger`: 3 new presets
+* `PitchShifter`: 4 new presets
+* `RingModulator`: 3 new presets
 </details>
 
 # 3.2.0
