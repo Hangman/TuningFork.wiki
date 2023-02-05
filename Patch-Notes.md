@@ -1,3 +1,14 @@
+# 3.3.0 (not released yet)
+<details>
+<summary>Click to expand!</summary>
+This version brings some minor improvements and fixes to the music player as well as let's you attach as many effects to a sound source as you want and your audio device allows.
+
+## Non-breaking changes
+* `AudioDeviceConfig` got a new property (`effectSlots`) that allows you to attach more than 2 effects to a sound source.
+* `ThemePlayListProvider` was missing some getters/setters previously.
+* Add method `softStopAndResume` to `JukeBox`. This will allow you to fade out of the current `PlayList` and start a new one right after.
+</details>
+
 # 3.2.0
 
 ### Music Player
