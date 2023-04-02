@@ -7,7 +7,7 @@ This version brings some minor improvements and fixes to the music player as wel
 * `AudioDeviceConfig` got a new property (`effectSlots`) that allows you to attach more than 2 effects to a sound source.
 * `ThemePlayListProvider` was missing some getters/setters previously.
 * Added method `softStopAndResume` to `JukeBox`. This will allow you to fade out of the current `PlayList` and start a new one right after in basically just one line of code.
-* Added method `isRelative` to `SoundSource`
+* Added method `isRelative` and `getVolume` to `SoundSource`
 * Added new presets to all sound effect types
 </details>
 
