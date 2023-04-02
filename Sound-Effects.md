@@ -43,6 +43,22 @@ There are static factory methods to create effects based on a preset. At the tim
 ```java
 SoundEffect effect = new SoundEffect(EaxReverb.domeSaintPauls());
 ```
+## Mixing
+One thing that you might not expect is that the original sound is playing in parallel to the output of the effect. Surprisingly, in most cases this is what you want, hence it is the default. If you want to use only the effect path and mute the direct path, you can apply a direct filter to the sound source, like so:
+```java
+Filter filter = new Filter(0f, 0f); // can be reused for other sources, you don't need to create and dispose it every time
+source.setFilter(filter);
+filter.dispose();
+```
+For more information on filters, see the wiki [here](https://github.com/Hangman/TuningFork/wiki/Filters).  
+The sound path will look like this:
+
+***
+
+![sound path](https://github.com/Hangman/TuningFork/blob/master/pageBin/sound_path.png)
+
+***
+
 ## An overview of available effects
 | Effect           | Description |
 |      :---      | :--- |
