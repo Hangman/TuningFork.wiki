@@ -1,5 +1,5 @@
 Filters provide a simple way to filter out high or low frequencies.  
-This is what the sound path would look like if both possible filters were active:  
+This is what the sound path would look like if both possible filter types were active:  
 
 ***
 
