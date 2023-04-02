@@ -7,13 +7,8 @@ This version brings some minor improvements and fixes to the music player as wel
 * `AudioDeviceConfig` got a new property (`effectSlots`) that allows you to attach more than 2 effects to a sound source.
 * `ThemePlayListProvider` was missing some getters/setters previously.
 * Added method `softStopAndResume` to `JukeBox`. This will allow you to fade out of the current `PlayList` and start a new one right after.
-* `AutoWah`: 5 new presets
-* `Chorus`: 4 new presets
-* `Distortion`: 2 new presets
-* `Echo`: 6 new presets
-* `Flanger`: 3 new presets
-* `PitchShifter`: 4 new presets
-* `RingModulator`: 3 new presets
+* Added method `isRelative` to `SoundSource`
+* Added new presets to all sound effect types
 </details>
 
 # 3.2.0
