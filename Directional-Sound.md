@@ -8,7 +8,7 @@ source.makeDirectional(direction, coneInnerAngle, coneOuterAngle, outOfConeVolum
 Sound is emitted from a directional source in a cone shape:
 * Within coneInnerAngle the full volume of the source can be heard.
 * Outside coneOuterAngle the volume set with outOfConeVolume is heard.
-* Between coneInnerAngle (full volume) and coneOuterAngle (coneOutOfVolume) the volume is interpolated.
+* Between coneInnerAngle (full volume) and coneOuterAngle (outOfConeVolume) the volume is interpolated.
 ### Update Direction
 Once you made it directional, you can update the direction the source is facing. To also update the cone angles, you can simply call makeDirectional again. That's probably a rare use case, hence there's no extra method for it.
 ```java
