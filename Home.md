@@ -35,6 +35,6 @@ Read it when you need it!
 * [JukeBox Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/JukeBoxTest.java)
 
 ## Hacks
-Mp3 isn't officially supported by TuningFork for good reasons. However, sometimes you just have your own reasons to use it and I won't stand in your way. Therefore, here's how: 
+Mp3 is only semi-officially supported by TuningFork for good reasons. However, sometimes you just have your own reasons to use it and I won't stand in your way. Therefore, here's how: 
 * [Load mp3 demo](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/Mp3LoadDemo.java)
 * [Stream mp3 demo](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/Mp3StreamDemo.java)
