@@ -35,4 +35,5 @@ Read it when you need it!
 * [JukeBox Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/JukeBoxTest.java)
 
 ## Additional Reads
+* [[Supported audio formats and codecs]]
 * [[mp3, flac, ogg or wav - What should I use?]]
