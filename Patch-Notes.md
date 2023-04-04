@@ -1,7 +1,9 @@
 # 3.3.0 (not released yet)
 <details>
 <summary>Click to expand!</summary>
-This version brings some minor improvements and fixes to the music player as well as let's you attach as many effects to a sound source as you want and your audio device allows. Also, I added a few presets for sound effects.
+This version brings some minor improvements and fixes to the music player as well as let's you attach as many effects to a sound source as you want and your audio device allows. Also, I added a few presets for sound effects.<br>
+<br>
+Mp3 is now fully supported by TuningFork, including duration resolution. This doesn't mean I've magically fixed the problems inherent in the file format itself, so don't expect things like perfect looping, sample-perfect duration resolution and so on. If you can avoid mp3, I recommend you do so.
 
 ## Non-breaking changes
 * `AudioDeviceConfig` got a new property (`effectSlots`) that allows you to attach more than 2 effects to a sound source.
@@ -9,6 +11,9 @@ This version brings some minor improvements and fixes to the music player as wel
 * Added method `softStopAndResume` to `JukeBox`. This will allow you to fade out of the current `PlayList` and start a new one right after in basically just one line of code.
 * Added methods `isRelative`, `getVolume`, `getPitch`, `hasFilter` to `SoundSource`
 * Added new presets to all sound effect types
+* `SoundBufferLoader` accepts mp3
+* `StreamedSoundSource` accepts mp3
+* `Mp3InputStream` supports actual duration resolution
 </details>
 
 # 3.2.0
