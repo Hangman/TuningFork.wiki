@@ -1,3 +1,6 @@
+The following file formats are supported: **wav**, **flac**, **ogg**, **mp3**.  
+There is a loader for each format and a SoundBufferLoader that works with libGDX's AssetManager.
+
 # Direct Loading
 This loading mode will block the main thread until it's done.
 ## BufferedSoundSources
@@ -6,21 +9,29 @@ There's three loaders you can use, one for ogg files, one for wav files and one 
 SoundBuffer wavSound = WaveLoader.load(Gdx.files.internal("sound.wav"));
 SoundBuffer oggSound = OggLoader.load(Gdx.files.internal("sound.ogg"));
 SoundBuffer flacSound = FlacLoader.load(Gdx.files.internal("sound.flac"));
+SoundBuffer mp3Sound = Mp3Loader.load(Gdx.files.internal("sound.mp3"));
 ```
 Make sure to dispose sounds when you're done using them.
 ```java
 wavSound.dispose();
 oggSound.dispose();
 flacSound.dispose();
+mp3Sound.dispose();
 ```
 ## StreamedSoundSources
 It's a bit different for streamed sounds. There's no SoundBuffer you can put into a StreamedSoundSource like it's done with SoundBuffer and BufferedSoundSources. Instead you create a StreamedSoundSource with a FileHandle directly, so the source comes bundled with it's audio data.
 ```java
-StreamedSoundSource soundSource = new StreamedSoundSource(Gdx.files.internal("sound.ogg"));
+StreamedSoundSource wavSoundSource = new StreamedSoundSource(Gdx.files.internal("sound.wav"));
+StreamedSoundSource oggSoundSource = new StreamedSoundSource(Gdx.files.internal("sound.ogg"));
+StreamedSoundSource flacSoundSource = new StreamedSoundSource(Gdx.files.internal("sound.flac"));
+StreamedSoundSource mp3SoundSource = new StreamedSoundSource(Gdx.files.internal("sound.mp3"));
 ```
 A StreamedSoundSource must be disposed as well, if you don't need it anymore:
 ```java
-soundSource.dispose();
+wavSoundSource.dispose();
+oggSoundSource.dispose();
+flacSoundSource.dispose();
+mp3SoundSource.dispose();
 ```
 # Loading via AssetManager
 In case you don't know how to use the libGDX AssetManager, please read this wiki entry first: [AssetManager](https://libgdx.com/wiki/managing-your-assets)\
@@ -34,9 +45,13 @@ Afterwards, you can queue sound files for loading and retrieve SoundBuffers when
 assetManager.load("sound.wav", SoundBuffer.class);
 assetManager.load("sound.ogg", SoundBuffer.class);
 assetManager.load("sound.flac", SoundBuffer.class);
+assetManager.load("sound.mp3", SoundBuffer.class);
 
 // ...
 
 SoundBuffer sound = assetManager.get("sound.wav", SoundBuffer.class);
+SoundBuffer sound = assetManager.get("sound.ogg", SoundBuffer.class);
+SoundBuffer sound = assetManager.get("sound.flac", SoundBuffer.class);
+SoundBuffer sound = assetManager.get("sound.mp3", SoundBuffer.class);
 ```
 Here's a full example: [AsyncLoadTest](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/AsyncLoadTest.java)
