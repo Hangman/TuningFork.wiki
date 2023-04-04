@@ -34,5 +34,5 @@ Read it when you need it!
 * [Pitch Correction Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/SpeedOnlyChangeTest.java)
 * [JukeBox Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/JukeBoxTest.java)
 
-## Tips & Tricks
+## Additional Reads
 * [[mp3, flac, ogg or wav - What should I use?]]
