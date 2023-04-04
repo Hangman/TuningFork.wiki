@@ -1,6 +1,6 @@
 This article exists because many people still rely on mp3. We'll take a look at why using mp3 is not a good idea when you have alternatives, and what advantages or disadvantages the other formats have.
 
-I advise everyone not to use mp3 if you can avoid it. It's a great format, but unfortunately a bit outdated nowadays and the alternatives simply have fewer problems and win in comparison in file size, quality and decoding speed. Mp3 also adds gaps to the start and the end of each file which make looping and perfect duration resolution difficult/problematic.
+I advise everyone not to use mp3 if you can avoid it. It's still a great format, but unfortunately a bit outdated nowadays and the alternatives simply have fewer problems and win in comparison in file size, quality and decoding speed. Mp3 also adds gaps to the start and the end of each file which make looping and perfect duration resolution difficult/problematic.
 
 Ogg for example is smaller than mp3 at the same quality and faster to decode. Or the other way around, ogg has a higher quality at the same file size and is faster to decode. Note that we're talking about the decoders included in TuningFork here, so this is not a statement that is true in general.
 
