@@ -6,8 +6,8 @@ Ogg for example is smaller than mp3 at the same quality and faster to decode. Or
 
 ## Benchmark
 Let's take a look at a few benchmark values of the different formats and decoders to then decide which format is particularly well suited for what.
-You can run this benchmark on your machine with `.\gradlew jmh`, it's included in this repository and the results will show up in `core\build\reports\jmh`.
-The benchmark sound file includes both noise and a single tone to have a potentially easy and a hard to compress part. The sound is 4 min long. It may not be the most scientific approach, but it should suffice for this test.
+The benchmark sound file includes both noise and a single tone to have a potentially easy and a hard to compress part. The sound is 4 min long and I use a NVMe SSD to load it from, therefore results may differ completely on slower disks. It may not be the most scientific approach, but it should suffice for this test.  
+You can run this benchmark on your hardware with `.\gradlew jmh`, it's included in this repository and the results will show up in `core\build\reports\jmh`.
 
 | Format | Quality            | Load Time / CPU Usage | File Size |
 |--------|--------------------|-----------------------|-----------|
