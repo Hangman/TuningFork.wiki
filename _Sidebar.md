@@ -17,5 +17,3 @@
 * [[Recording Audio]]
 * [[Logging]]
 * [[Music Player (JukeBox)]]
-
-## [Runnable Examples](https://github.com/Hangman/TuningFork/wiki#runnable-examples)
