@@ -1,6 +1,5 @@
-# 3.3.0 (not released yet)
-<details>
-<summary>Click to expand!</summary>
+# 3.3.0
+
 This version brings some minor improvements and fixes to the music player as well as let's you attach as many effects to a sound source as you want and your audio device allows. Also, I added a few presets for sound effects.<br>
 <br>
 Mp3 is now fully supported by TuningFork, including duration resolution. This doesn't mean I've magically fixed the problems inherent in the file format itself, so don't expect things like perfect looping, sample-perfect duration resolution and so on. If you can avoid mp3, I recommend you do so.
@@ -14,9 +13,11 @@ Mp3 is now fully supported by TuningFork, including duration resolution. This do
 * `SoundBufferLoader` accepts mp3
 * `StreamedSoundSource` accepts mp3
 * `Mp3InputStream` supports actual duration resolution
-</details>
 
 # 3.2.0
+
+<details>
+<summary>Click to expand!</summary>
 
 ### Music Player
 3.2.0 adds a music player that supports playlists, fading and functions to switch playlists/songs smoothly.  
@@ -26,6 +27,8 @@ The code is extensively tested, but due to the complexity of the test cases it i
 * Rare concurrency issue fixed in `StreamedSoundSource`
 * Duration measurement issue fixed in `StreamedSoundSource`
 * Added a music player system
+
+</details>
 
 # 3.1.0
 
