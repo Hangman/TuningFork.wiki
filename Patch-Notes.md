@@ -1,3 +1,15 @@
+# 3.4.0 (not released yet)
+
+<details>
+<summary>Click to expand!</summary>
+
+TuningFork can now load and play aiff files. The file format is more common in the Apple world, but basically the counterpart to a wav.
+
+## Non-breaking changes
+* Added support for aiff files
+
+</details>
+
 # 3.3.0
 
 This version brings some minor improvements and fixes to the music player as well as let's you attach as many effects to a sound source as you want and your audio device allows. Also, I added a few presets for sound effects.<br>
