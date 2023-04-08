@@ -32,6 +32,8 @@ For sounds that should be loaded completely into memory, there's two loaders you
 SoundBuffer wavSound = WaveLoader.load(Gdx.files.internal("sound.wav"));
 SoundBuffer oggSound = OggLoader.load(Gdx.files.internal("sound.ogg"));
 SoundBuffer flacSound = FlacLoader.load(Gdx.files.internal("sound.flac"));
+SoundBuffer mp3Sound = Mp3Loader.load(Gdx.files.internal("sound.mp3"));
+SoundBuffer aiffSound = AiffLoader.load(Gdx.files.internal("sound.aiff"));
 ```
 We won't cover asynchronous loading in this article. More information here: [[Loading/Unloading Sounds]]
 ## Playing via Fire & Forget
