@@ -24,7 +24,7 @@ mp3Sound.dispose();
 It's a bit different for streamed sounds. There's no SoundBuffer you can put into a StreamedSoundSource like it's done with SoundBuffer and BufferedSoundSources. Instead you create a StreamedSoundSource with a FileHandle directly, so the source comes bundled with it's audio data.
 ```java
 StreamedSoundSource wavSoundSource = new StreamedSoundSource(Gdx.files.internal("sound.wav"));
-StreamedSoundSource wavSoundSource = new StreamedSoundSource(Gdx.files.internal("sound.aiff"));
+StreamedSoundSource aiffSoundSource = new StreamedSoundSource(Gdx.files.internal("sound.aiff"));
 StreamedSoundSource oggSoundSource = new StreamedSoundSource(Gdx.files.internal("sound.ogg"));
 StreamedSoundSource flacSoundSource = new StreamedSoundSource(Gdx.files.internal("sound.flac"));
 StreamedSoundSource mp3SoundSource = new StreamedSoundSource(Gdx.files.internal("sound.mp3"));
