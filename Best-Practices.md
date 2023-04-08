@@ -1,6 +1,6 @@
 # Streaming ogg and duration measurement
 When using `StreamedSoundSource` to stream an ogg, you may have run into the problem that the duration is not available.  
-The good news is, we can fix it. Wav, flac and aiff don't suffer from this issue by the way.
+The good news is, we can fix it. wav, flac, mp3 and aiff don't suffer from this issue by the way.
 
 ### Why does this happen?
 It is in the nature of a data stream that we do not know how long it is until we have fully processed it. Obviously, processing it completely isn't an option. To our advantage, the Vorbis decoder has a solution for this, but it must be able to seek the stream to do so. A normal `InputStream` as it is provided by `FileHandle.read()` isn't seekable.
