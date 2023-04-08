@@ -8,11 +8,12 @@ A full list of supported audio formats:
 | wav    | PCM                       | TuningFork        | 32              | -        | float      | 1 - 2    |                                      |
 | wav    | PCM                       | TuningFork        | 64              | -        | float      | 1 - 2    |                                      |
 | wav    | IMA ADPCM                 | TuningFork        | 4               | -        | nibble     | 1 - 2    |                                      |
+| aiff   | PCM                       | TuningFork        | 8 - 32          | -        | int        | 1 - 8    | Files with > 16 bits per sample will get downsampled to 16 bit |
 | ogg    | Vorbis                    | jorbis            | -               | all      | int        | 1 - 8    |                                      |
 | mp3    | MPEG-Layer-3              | javazoom.jlayer   | -               | all      | int        | 1 - 2    |                                      |
-| flac   | Free Lossless Audio Codec | FLAC-library-Java | 8               | -        | int        | 1 - 8    |                                      |
-| flac   | Free Lossless Audio Codec | FLAC-library-Java | 12              | -        | int        | 1 - 8    |                                      |
-| flac   | Free Lossless Audio Codec | FLAC-library-Java | 16              | -        | int        | 1 - 8    |                                      |
-| flac   | Free Lossless Audio Codec | FLAC-library-Java | 20              | -        | int        | 1 - 8    |                                      |
-| flac   | Free Lossless Audio Codec | FLAC-library-Java | 24              | -        | int        | 1 - 8    |                                      |
-| flac   | Free Lossless Audio Codec | FLAC-library-Java | 32              | -        | int        | 1 - 8    |                                      |
+| flac   | FLAC                      | FLAC-library-Java | 8               | -        | int        | 1 - 8    |                                      |
+| flac   | FLAC                      | FLAC-library-Java | 12              | -        | int        | 1 - 8    |                                      |
+| flac   | FLAC                      | FLAC-library-Java | 16              | -        | int        | 1 - 8    |                                      |
+| flac   | FLAC                      | FLAC-library-Java | 20              | -        | int        | 1 - 8    |                                      |
+| flac   | FLAC                      | FLAC-library-Java | 24              | -        | int        | 1 - 8    |                                      |
+| flac   | FLAC                      | FLAC-library-Java | 32              | -        | int        | 1 - 8    |                                      |
