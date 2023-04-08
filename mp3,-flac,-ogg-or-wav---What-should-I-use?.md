@@ -12,12 +12,13 @@ You can run this benchmark on your hardware with `.\gradlew jmh`, it's included 
 | Format | Quality            | Load Time / CPU Usage | File Size |
 |--------|--------------------|-----------------------|-----------|
 | wav    | perfect (lossless) | 4 ms/op               | 41.4 MB   |
+| aiff   | perfect (losless)  | 7 ms/op               | 41.4 MB   |
 | flac   | perfect (lossless) | 37.876 ms/op          | 26.9 MB   |
 | ogg    | good (lossy)       | 58.868 ms/op          | 5 MB      |
 | mp3    | good (lossy)       | 73.796 ms/op          | 5.49 MB   |
 
 Here you can easily see that Ogg outperforms Mp3 in all respects by a tiny bit, which basically makes it obsolete. Flac offers a nice compromise between file size and decoding speed with lossless compression.
-And wav is the undefeated king in terms of file size in the negative sense and loading time in the positive sense.
+And wav is the undefeated king in terms of file size in the negative sense and loading time in the positive sense. aiff is almost on par with wav but due to Apples decision to write audio samples in little-endian byte order, the decoder needs to convert it to big-endian for OpenAL, so that's where the difference comes from.
 
 ![benchmark graph](https://github.com/Hangman/TuningFork/blob/master/pageBin/benchmark_comparison.png)
 
