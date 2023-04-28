@@ -12,7 +12,7 @@ You can run this benchmark on your hardware with `.\gradlew jmh`, it's included 
 | Format | Quality            | Load Time / CPU Usage | File Size |
 |--------|--------------------|-----------------------|-----------|
 | wav    | perfect (lossless) | 4 ms/op               | 41.4 MB   |
-| aiff   | perfect (losless)  | 7 ms/op               | 41.4 MB   |
+| aiff   | perfect (lossless) | 7 ms/op               | 41.4 MB   |
 | flac   | perfect (lossless) | 37.876 ms/op          | 26.9 MB   |
 | ogg    | good (lossy)       | 58.868 ms/op          | 5 MB      |
 | mp3    | good (lossy)       | 73.796 ms/op          | 5.49 MB   |
