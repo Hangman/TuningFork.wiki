@@ -1,12 +1,32 @@
-# 3.4.0 (not released yet)
+# 4.0.0 (not released yet)
 
 <details>
 <summary>Click to expand!</summary>
 
+This version needs libgdx 1.11.1!
+
+### New audio file format
 TuningFork can now load and play aiff files. The file format is more common in the Apple world, but basically the counterpart to a wav.
 
+### Audio Device Rerouters
+This version introduces a new concept: Device Rerouters.  
+In previous versions, you had to either restart the app or manually shut down and reinitialize TuningFork, including reloading all assets, if you lost the connection to the audio device and wanted to resume playback on a new device. Thanks to a new OpenAL [extension](https://openal-soft.org/openal-extensions/SOFT_reopen_device.txt), you can now seamlessly and effortlessly switch to another device. Rerouters do the job automatically and run in a background thread.
+
+### API changes
+According to semantic versioning, breaking changes should be displayed with an increase of the major version. Since the major version had to be increased this time anyway due to the change to a new libgdx version, I take this as an opportunity to also do some minor changes to the api of TuningFork, which have accumulated for a few versions.
+
+### Filters
+As a result of the above API changes, we can get rid of the Filter object completely. The functionality is the same, but you only need to provide two floats instead of managing the lifetime of a Filter object.
+
+## Breaking changes
+* New filter API
+* `AudioDeviceConfig` setters/getters instead of public fields
+* Moved static method `availableDevices()` from `Audio` to `AudioDevice`
+* Removed all methods marked @Deprecated
 ## Non-breaking changes
 * Added support for aiff files
+* Added `AudioDevice.switchToDevice()`
+* Added auto switching devices when the connection gets lost
 
 </details>
 
