@@ -6,7 +6,8 @@
 This version needs libgdx 1.11.1!
 
 ### New audio file format
-TuningFork can now load and play aiff files. The file format is more common in the Apple world, but basically the counterpart to a wav.
+TuningFork can now load and play aiff files. The file format is more common in the Apple world, but basically the counterpart to a wav.  
+Additionally, both the wav decoder and the aiff decoder do support u-law and a-law encoded files now.
 
 ### Audio Device Rerouters
 This version introduces a new concept: Device Rerouters.  
@@ -25,6 +26,7 @@ As a result of the above API changes, we can get rid of the Filter object comple
 * Removed all methods marked @Deprecated
 ## Non-breaking changes
 * Added support for aiff files
+* Added the LawDecoder which is able to decode u-law and a-law encoded wav/aiff files
 * Added `AudioDevice.switchToDevice()`
 * Added auto switching devices when the connection gets lost
 
