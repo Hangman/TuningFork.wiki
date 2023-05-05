@@ -3,7 +3,7 @@
 <details>
 <summary>Click to expand!</summary>
 
-This version needs libgdx 1.11.1!
+This version of TuningFork requires at least libGDX version 1.11.1!
 
 ### New audio file format
 TuningFork can now load and play aiff files. The file format is more common in the Apple world, but basically the counterpart to a wav.  
