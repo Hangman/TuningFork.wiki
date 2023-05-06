@@ -5,9 +5,9 @@
 
 This version of TuningFork requires at least libGDX version 1.11.1!
 
-### New audio file format
+### New audio file formats
 TuningFork can now load and play aiff files. The file format is more common in the Apple world, but basically the counterpart to a wav.  
-Additionally, both the wav decoder and the aiff decoder do support u-law and a-law encoded files now.  
+Additionally, both the wav decoder and the aiff decoder do support u-law and a-law encoded files now. New but limited to the wav decoder is the MS-ADPCM codec.  
 See [Supported-audio-formats-and-codecs](https://github.com/Hangman/TuningFork/wiki/Supported-audio-formats-and-codecs) for a detailed list of supported formats.
 
 ### Audio Device Rerouters
@@ -25,11 +25,14 @@ As a result of the above API changes, we can get rid of the Filter object comple
 * `AudioDeviceConfig` setters/getters instead of public fields
 * Moved static method `availableDevices()` from `Audio` to `AudioDevice`
 * Removed all methods marked @Deprecated
+* The `WavDecoder` interface requires one additional method to be implemented
 ## Non-breaking changes
 * Added support for aiff files
-* Added the LawDecoder which is able to decode u-law and a-law encoded wav/aiff files
+* Added support for MS-ADPCM encoded wav files
+* Added support for u-law and a-law encoded wav and aiff files
 * Added `AudioDevice.switchToDevice()`
 * Added auto switching devices when the connection gets lost
+* Added `SmartDeviceRerouter` as an alternative to the default `KeepAliveDeviceRerouter`
 
 </details>
 
