@@ -8,7 +8,7 @@ This version of TuningFork requires at least libGDX version 1.11.1!
 ### New audio file formats
 TuningFork can now load and play aiff files. The file format is more common in the Apple world, but basically the counterpart to a wav.  
 Additionally, both the wav decoder and the aiff decoder do support u-law and a-law encoded files now. New but limited to the wav decoder is the MS-ADPCM codec.  
-See [Supported-audio-formats-and-codecs](https://github.com/Hangman/TuningFork/wiki/Supported-audio-formats-and-codecs) for a detailed list of supported formats.
+See [Supported-audio-formats-and-codecs](https://github.com/Hangman/TuningFork/wiki/Supported-audio-formats-and-codecs) for a detailed list.
 
 ### Audio Device Rerouters
 This version introduces a new concept: Device Rerouters.  
