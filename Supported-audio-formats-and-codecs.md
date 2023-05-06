@@ -8,10 +8,13 @@ A full list of supported audio formats:
 | wav       | PCM          | TuningFork        | 32              | -        | float      | 1 - 2    | 3.0.0 |                                      |
 | wav       | PCM          | TuningFork        | 64              | -        | float      | 1 - 2    | 3.0.0 |                                      |
 | wav       | IMA ADPCM    | TuningFork        | 4               | -        | nibble     | 1 - 2    | 3.0.0 |                                      |
+| wav       | MS ADPCM     | TuningFork        | 4               | -        | nibble     | 1 - 2    | 4.0.0 |                                      |
 | wav       | a-law        | javax.sound       | 8               | -        | byte       | 1 - 8    | 4.0.0 | Is upsampled to 16 bits per sample   |
 | wav       | u-law        | javax.sound       | 8               | -        | byte       | 1 - 8    | 4.0.0 | Is upsampled to 16 bits per sample   |
 | aiff      | PCM          | TuningFork        | 8 - 16          | -        | int        | 1 - 8    | 4.0.0 |                                      |
 | aiff      | PCM          | TuningFork        | 17 - 32         | -        | int        | 1 - 8    | 4.0.0 | Is downsampled to 16 bits per sample |
+| aiff/aifc | PCM          | TuningFork        | 32              | -        | float      | 1 - 8    | 4.0.0 |                                      |
+| aiff/aifc | PCM          | TuningFork        | 64              | -        | float      | 1 - 8    | 4.0.0 |                                      |
 | aiff/aifc | a-law        | javax.sound       | 8               | -        | byte       | 1 - 8    | 4.0.0 | Is upsampled to 16 bits per sample   |
 | aiff/aifc | u-law        | javax.sound       | 8               | -        | byte       | 1 - 8    | 4.0.0 | Is upsampled to 16 bits per sample   |
 | ogg       | Vorbis       | jorbis            | -               | all      | int        | 1 - 8    | 1.0.0 |                                      |
