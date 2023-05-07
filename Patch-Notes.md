@@ -6,7 +6,7 @@
 This version of TuningFork requires at least libGDX version 1.11.1!
 
 ### OGG loading speeeeeeeeeeed
-I replaced the ogg decoder with a new one, which means that loading an ogg is now ~40% faster.
+I replaced the ogg decoder with a new one, which means that loading an ogg is now 40% - 60% faster.
 
 ### New audio file formats
 TuningFork can now load and play aiff files. The file format is more common in the Apple world, but basically the counterpart to a wav.  
