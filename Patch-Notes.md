@@ -5,7 +5,7 @@
 
 This version of TuningFork requires at least libGDX version 1.11.1!
 
-### Ogg loading speeeeeeeeeeed
+### OGG loading speeeeeeeeeeed
 I replaced the ogg decoder with a new one, which means that loading an ogg is now ~40% faster.
 
 ### New audio file formats
