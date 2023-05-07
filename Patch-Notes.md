@@ -6,7 +6,7 @@
 This version of TuningFork requires at least libGDX version 1.11.1!
 
 ### Ogg loading speeeeeeeeeeed
-I have added a new method to the OggLoader that uses a different decoder, which is much faster (around 40% faster). Though I couldn't replace the old decoder completely, because the new one can only load files that are not packed into a jar. Since packing everything in the jar is libgdx's default behavior, this would be really bad. If you want to profit from the new decoder, just exclude your ogg's from packing and you're good to go.
+I replaced the ogg decoder with a new one, which means that loading an ogg is now ~40% faster.
 
 ### New audio file formats
 TuningFork can now load and play aiff files. The file format is more common in the Apple world, but basically the counterpart to a wav.  
@@ -30,7 +30,7 @@ As a result of the above API changes, we can get rid of the Filter object comple
 * Removed all methods marked @Deprecated
 * The `WavDecoder` interface requires one additional method to be implemented
 ## Non-breaking changes
-* Added `OggLoader.loadFast()` methods
+* `OggLoader` is much faster now
 * Added support for aiff files
 * Added support for MS-ADPCM encoded wav files
 * Added support for u-law and a-law encoded wav and aiff files
