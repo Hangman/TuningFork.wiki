@@ -5,23 +5,34 @@ I advise everyone not to use mp3 if you can avoid it. It's still a great format,
 Ogg for example is smaller than mp3 at the same quality and faster to decode. Or the other way around, ogg has a higher quality at the same file size and is faster to decode. Note that we're talking about the decoders included in TuningFork here, so this is not a statement that is true in general.
 
 ## Benchmark
-Let's take a look at a few benchmark values of the different formats and decoders to then decide which format is particularly well suited for what.
+Let's take a look at a few benchmark numbers of the different formats and decoders to then decide which format is particularly well suited for what.
 The benchmark sound file includes both noise and a single tone to have a potentially easy and a hard to compress part. The sound is 4 min long and I use a NVMe SSD to load it from, therefore results may differ completely on slower disks. It may not be the most scientific approach, but it should suffice for this test.  
 You can run this benchmark on your hardware with `.\gradlew jmh`, it's included in this repository and the results will show up in `core\build\reports\jmh`.
 
-| Format | Quality            | Load Time / CPU Usage | File Size |
-|--------|--------------------|-----------------------|-----------|
-| wav    | perfect (lossless) | 4 ms/op               | 41.4 MB   |
-| aiff   | perfect (lossless) | 7 ms/op               | 41.4 MB   |
-| flac   | perfect (lossless) | 37.876 ms/op          | 26.9 MB   |
-| ogg    | good (lossy)       | 58.868 ms/op          | 5 MB      |
-| mp3    | good (lossy)       | 73.796 ms/op          | 5.49 MB   |
+| Format   | Codec        | Bit Rate        | Load Time             | File Size |
+| :------- | :----------- | --------------: | --------------------: | --------: |
+| wav/aiff | PCM          | 8 per sample    | 2 ms                  | 20.7 MB   |
+| wav/aiff | PCM          | 16 per sample   | 4 ms                  | 41.4 MB   |
+| wav/aiff | u-Law/a-Law  | 8 per sample    | 5 ms                  | 20.7 MB   |
+| flac     | FLAC         | 8 per sample    | 23 ms                 | 11.9 MB   |
+| wav      | IMA ADPCM    | 4 per sample    | 26 ms                 | 10.4 MB   |
+| ogg      | Vorbis       | 187k per second | 33 ms                 | 5.0 MB    |
+| flac     | FLAC         | 16 per sample   | 34 ms                 | 26.9 MB   |
+| mp3      | MPEG-Layer-3 | 187k per second | 71 ms                 | 5.5 MB    |
 
-Here you can easily see that Ogg outperforms Mp3 in all respects by a tiny bit, which basically makes it obsolete. Flac offers a nice compromise between file size and decoding speed with lossless compression.
-And wav is the undefeated king in terms of file size in the negative sense and loading time in the positive sense. aiff is almost on par with wav but due to Apples decision to write audio samples in little-endian byte order, the decoder needs to convert it to big-endian for OpenAL, so that's where the difference comes from.
+Here you can easily see that Ogg outperforms Mp3 in all respects, which basically makes mp3 obsolete. Flac offers a nice compromise between file size and decoding speed with lossless compression.
+And wav or aiff is the undefeated king in terms of file size in the negative sense and loading time in the positive sense.
 
-![benchmark graph](https://github.com/Hangman/TuningFork/blob/master/pageBin/benchmark_comparison.png)
+<img src="https://github.com/Hangman/TuningFork/blob/master/pageBin/benchmark_comparison.png" alt="graph" width="450" height="450">
 
 ## Conclusion
-A good rule of thumb from my point of view is to take ogg for long sounds like music that is streamed. If the focus is more on quality and file size is less important, flac is a perfect alternative.<br><br>
-For everything else, go wav. And again Flac is a good alternative if the focus is more on file size and loading time is less of an issue.
+Which format is the right one depends on the intended use and whether the focus is on short loading times or low memory consumption.  
+If you want to be on the safe side, choose a common combination like:
+- buffered sounds: 16 bit PCM wav or aiff
+- streamed sounds/music: ogg 
+
+If you want to save both memory and loading time, with a little effort in mastering you can get almost indistinguishable quality out of
+- 8-bit PCM
+- 8-bit FLAC
+
+I wouldn't recommend it for music though.
