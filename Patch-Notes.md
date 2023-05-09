@@ -9,13 +9,21 @@ This version of TuningFork requires at least libGDX version 1.11.1!
 I replaced the ogg decoder with a new one, which means that loading an ogg is now 40% - 60% faster.
 
 ### New audio file formats
-TuningFork can now load and play aiff files. The file format is more common in the Apple world, but basically the counterpart to a wav.  
-Additionally, both the wav decoder and the aiff decoder do support u-law and a-law encoded files now. New but limited to the wav decoder is the MS-ADPCM codec.  
+TuningFork can now load and play aiff files. The file format is more common in the Apple world, but basically the counterpart to a wav. Additionally, both the wav decoder and the aiff decoder do support u-law and a-law encoded files now. New but limited to wav is the MS-ADPCM codec.  
 See [Supported-audio-formats-and-codecs](https://github.com/Hangman/TuningFork/wiki/Supported-audio-formats-and-codecs) for a detailed list.
 
 ### Audio Device Rerouters
 This version introduces a new concept: Device Rerouters.  
-In previous versions, you had to either restart the app or manually shut down and reinitialize TuningFork, including reloading all assets, if you lost the connection to the audio device and wanted to resume playback on a new device. Thanks to a new OpenAL [extension](https://openal-soft.org/openal-extensions/SOFT_reopen_device.txt), you can now seamlessly and effortlessly switch to another device. Rerouters do the job automatically and run in a background thread.
+In previous versions, you had to either restart the app or manually shut down and reinitialize TuningFork, including reloading all assets, if you lost the connection to the audio device and wanted to resume playback on a new device. Thanks to a new OpenAL [extension](https://openal-soft.org/openal-extensions/SOFT_reopen_device.txt), you can now seamlessly and effortlessly switch to another device. Rerouters do the job automatically and run in a background thread. You're free to provide your own implementation or use one of the two rerouters included:
+- KeepAliveDeviceRerouter
+- SmartDeviceRerouter [ExperimentalFeature]
+
+The first one just makes sure that you are always connected to a device.  
+The latter tries to be a bit smarter as the name suggests. It checks in a configurable interval whether the connection to the audio device still exists and if it is the preferred connection. If not, it tries to establish a connection with the following prioritization:
+1. desired device (chosen by you)
+2. current default device
+
+It is also able to restore a previously lost connection to the desired device when it becomes available again. When not connected to the desired device, the router will establish a connection to the default device and also keep track of it, so when the user selects a new default device in the OS, the router will do the same accordingly.
 
 ### API changes
 According to semantic versioning, breaking changes should be displayed with an increase of the major version. Since the major version had to be increased this time anyway due to the change to a new libgdx version, I take this as an opportunity to also do some minor changes to the api of TuningFork, which have accumulated for a few versions.
