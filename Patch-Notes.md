@@ -31,12 +31,20 @@ According to semantic versioning, breaking changes should be displayed with an i
 ### Filters
 As a result of the above API changes, we can get rid of the Filter object completely. The functionality is the same, but you only need to provide two floats instead of managing the lifetime of a Filter object.
 
+### Virtualization
+Instead of two options (on / off) for channel virtualization, there's a third option now: OFF_REMIX_CHANNELS. Input channels are routed to output channels as-is (not virtualized) but instead of dropping non-matching input channels, they're  mixed into the closest output channel.  
+An example: You're playing a 4-channel sound file on a stereo system. With this setting, channel 1 and 3 are mapped to the left speaker, channel 2 and 4 to the right speaker. Applies only when playing non-mono audio.
+
 ## Breaking changes
 * New filter API
 * `AudioDeviceConfig` setters/getters instead of public fields
 * Moved static method `availableDevices()` from `Audio` to `AudioDevice`
 * Removed all methods marked @Deprecated
 * The `WavDecoder` interface requires one additional method to be implemented
+* Replaced `Audio.isVirtualizationEnabled()` by `Audio.getDefaultVirtualization()`
+* Replaced `SoundSource.enableVirtualization(boolean)` by `SoundSource.setVirtualization(Virtualization)`
+* Replaced `SoundSource.isVirtualized()` by `SoundSource.getVirtualization()`
+* All places in `AudioConfig `that required a boolean for the virtualization setting expect an enum value from `Virtualization` now
 ## Non-breaking changes
 * `OggLoader` is much faster now
 * Added support for aiff files
@@ -45,6 +53,8 @@ As a result of the above API changes, we can get rid of the Filter object comple
 * Added `AudioDevice.switchToDevice()`
 * Added auto switching devices when the connection gets lost
 * Added `SmartDeviceRerouter` as an alternative to the default `KeepAliveDeviceRerouter`
+* Added `Audio.setDefaultVirtualization(Virtualization)`
+* Added constructor `AudioConfig(AudioDeviceConfig)`
 
 </details>
 
