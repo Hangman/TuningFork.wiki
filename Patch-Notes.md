@@ -18,7 +18,7 @@ See [Supported-audio-formats-and-codecs](https://github.com/Hangman/TuningFork/w
 This version introduces a new concept: Device Rerouters.  
 In previous versions, you had to either restart the app or manually shut down and reinitialize TuningFork, including reloading all assets, if you lost the connection to the audio device and wanted to resume playback on a new device. Thanks to a new OpenAL [extension](https://openal-soft.org/openal-extensions/SOFT_reopen_device.txt), you can now seamlessly and effortlessly switch to another device. Rerouters do the job automatically and run in a background thread. You're free to provide your own implementation or use one of the two rerouters included:
 - KeepAliveDeviceRerouter
-- SmartDeviceRerouter [ExperimentalFeature]
+- SmartDeviceRerouter
 
 The first one just makes sure that you are always connected to a device.  
 The latter tries to be a bit smarter as the name suggests. It checks in a configurable interval whether the connection to the audio device still exists and if it is the preferred connection. If not, it tries to establish a connection with the following prioritization:
