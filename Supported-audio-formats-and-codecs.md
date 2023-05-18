@@ -8,7 +8,7 @@ A full list of supported audio formats:
 | wav       | PCM          | TuningFork        | 32              | -        | float      | 1 - 2    | 3.0.0 |                                      |
 | wav       | PCM          | TuningFork        | 64              | -        | float      | 1 - 2    | 3.0.0 |                                      |
 | wav       | IMA ADPCM    | TuningFork        | 4               | -        | nibble     | 1 - 2    | 3.0.0 |                                      |
-| wav       | MS ADPCM     | OpenAL            | 4               | -        | nibble     | 1 - 2    | 4.0.0 |                                      |
+| wav       | MS ADPCM     | OpenAL Soft       | 4               | -        | nibble     | 1 - 2    | 4.0.0 |                                      |
 | wav       | a-law        | javax.sound       | 8               | -        | byte       | 1 - 8    | 4.0.0 | Is upsampled to 16 bits per sample   |
 | wav       | u-law        | javax.sound       | 8               | -        | byte       | 1 - 8    | 4.0.0 | Is upsampled to 16 bits per sample   |
 | aiff      | PCM          | TuningFork        | 8 - 16          | -        | int        | 1 - 8    | 4.0.0 |                                      |
