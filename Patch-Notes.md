@@ -57,6 +57,7 @@ An example: You're playing a 4-channel sound file on a stereo system. With this 
 * Added `SmartDeviceRerouter` as an alternative to the default `KeepAliveDeviceRerouter`
 * Added `Audio.setDefaultVirtualization(Virtualization)`
 * Added constructor `AudioConfig(AudioDeviceConfig)`
+* Added `WaveLoader.loadFastImaAdpcm(String)`
 
 </details>
 
