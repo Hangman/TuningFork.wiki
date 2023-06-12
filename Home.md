@@ -36,4 +36,3 @@ Read it when you need it!
 
 ## Additional Reads
 * [[Supported audio formats and codecs]]
-* [[mp3, flac, ogg, aiff or wav - What should I use?]]
