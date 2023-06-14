@@ -5,6 +5,18 @@
 
 This version of TuningFork requires at least libGDX version 1.11.1!
 
+### Loop points
+There is now support for loop points. You can specify a range by supplying the start and end time of the loop. When the `end` is reached, the source will start over at `start`.
+```java
+StreamedSoundSource source = ...
+source.setLoopPoints(1f, 10f); // loop starts at 1 sec and ends at 10 sec
+source.setLooping(true);
+source.play();
+
+// and for sound buffer it's just
+soundBuffer.setLoopPoints(1f, 10f);
+```
+
 ### Loading speeeeeeeeeeed
 I replaced the ogg and IMA ADPCM decoder with native ones, which means that loading is much faster now:
 * ogg about 40% - 60% faster
@@ -58,6 +70,8 @@ An example: You're playing a 4-channel sound file on a stereo system. With this 
 * Added `Audio.setDefaultVirtualization(Virtualization)`
 * Added constructor `AudioConfig(AudioDeviceConfig)`
 * Added `WaveLoader.loadFastImaAdpcm(String)`
+* Added `SoundBuffer.setLoopPoints(float start, float end)`
+* Added `StreamedSoundSource.setLoopPoints(float start, float end)`
 
 </details>
 
