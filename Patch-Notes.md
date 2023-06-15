@@ -14,7 +14,7 @@ source.setLooping(true);
 source.play();
 
 // and for sound buffer it's just
-soundBuffer.setLoopPoints(1f, 10f);
+sound.setLoopPoints(1f, 10f);
 ```
 
 ### Loading speeeeeeeeeeed
