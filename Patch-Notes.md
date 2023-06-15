@@ -49,6 +49,14 @@ As a result of the above API changes, we can get rid of the Filter object comple
 Instead of two options (on / off) for channel virtualization, there's a third option now: OFF_REMIX_CHANNELS. Input channels are routed to output channels as-is (not virtualized) but instead of dropping non-matching input channels, they're  mixed into the closest output channel. Applies only when playing non-mono audio.  
 An example: You're playing a 4-channel sound file on a stereo system. With this setting, channel 1 and 3 are mapped to the left speaker, channel 2 and 4 to the right speaker.
 
+### Spatialization
+This property was set to AUTO by default in earlier versions and wasn't configurable. The new default is ON, which could be a breaking change for you, but shouldn't be. Now you can configure it in `AudioConfig`or at runtime in `Audio`, or on a per-source-basis on any `SoundSource`. Here's what the different modes do:
+* ON - spatialization is always available
+* AUTO - spatialization is available for mono sounds but not for stereo or multi-channel sounds
+* OFF - nothing's spatialized
+
+I recommend setting this to AUTO if you care about your software, or OFF if you don't need spatialization at all. It'll remind you to only use mono sources for spatialized sounds, which saves memory, bandwith and cpu usage as multi-channel sounds would get down-mixed to mono anyway. Though, I decided to set ON as the default as that is what people expect. It should just work out of the box.
+
 ## Breaking changes
 * New filter API
 * `AudioDeviceConfig` setters/getters instead of public fields
@@ -59,6 +67,7 @@ An example: You're playing a 4-channel sound file on a stereo system. With this 
 * Replaced `SoundSource.enableVirtualization(boolean)` by `SoundSource.setVirtualization(Virtualization)`
 * Replaced `SoundSource.isVirtualized()` by `SoundSource.getVirtualization()`
 * All places in `AudioConfig `that required a boolean for the virtualization setting expect an enum value from `Virtualization` now
+* The spatialization mode changed from AUTO to ON
 ## Non-breaking changes
 * `OggLoader` is much faster now
 * Added support for aiff files
@@ -67,7 +76,10 @@ An example: You're playing a 4-channel sound file on a stereo system. With this 
 * Added `AudioDevice.switchToDevice()`
 * Added auto switching devices when the connection gets lost
 * Added `SmartDeviceRerouter` as an alternative to the default `KeepAliveDeviceRerouter`
+* Added `AudioConfig.setVirtualization(Virtualization)`
 * Added `Audio.setDefaultVirtualization(Virtualization)`
+* Added `AudioConfig.setSpatilization(Spatialization)`
+* Added `Audio.setDefaultSpatialization(Spatialization)`
 * Added constructor `AudioConfig(AudioDeviceConfig)`
 * Added `WaveLoader.loadFastImaAdpcm(String)`
 * Added `SoundBuffer.setLoopPoints(float start, float end)`
