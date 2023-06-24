@@ -84,6 +84,7 @@ I recommend setting this to AUTO if you care about your software, or OFF if you 
 * Added `WaveLoader.loadFastImaAdpcm(String)`
 * Added `SoundBuffer.setLoopPoints(float start, float end)`
 * Added `StreamedSoundSource.setLoopPoints(float start, float end)`
+* Added methods to access the audio device clock and latency in `AudioDevice`
 
 </details>
 
