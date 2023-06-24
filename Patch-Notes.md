@@ -13,8 +13,12 @@ source.setLoopPoints(1f, 10f); // loop starts at 1 sec and ends at 10 sec
 source.setLooping(true);
 source.play();
 
-// and for sound buffer it's just
+// and for sound buffers it's almost the same
+SoundBuffer sound = ...
 sound.setLoopPoints(1f, 10f);
+source = audio.obtainSource(sound);
+source.setLooping(true);
+source.play();
 ```
 
 ### Loading speeeeeeeeeeed
