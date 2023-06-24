@@ -16,7 +16,7 @@ source.play();
 // and for sound buffers it's almost the same
 SoundBuffer sound = ...
 sound.setLoopPoints(1f, 10f);
-source = audio.obtainSource(sound);
+BufferedSoundSource source = audio.obtainSource(sound);
 source.setLooping(true);
 source.play();
 ```
