@@ -1,7 +1,4 @@
-# 4.0.0 (not released yet)
-
-<details>
-<summary>Click to expand!</summary>
+# 4.0.0
 
 This version of TuningFork requires at least libGDX version 1.12.0!
 
@@ -91,9 +88,10 @@ I recommend setting this to AUTO if you care about your software, or OFF if you 
 * Added methods to access the audio device clock and latency in `AudioDevice`
 * Added `SoundSource.setRadius(float)`
 
-</details>
-
 # 3.3.0
+
+<details>
+<summary>Click to expand!</summary>
 
 This version brings some minor improvements and fixes to the music player as well as let's you attach as many effects to a sound source as you want and your audio device allows. Also, I added a few presets for sound effects.<br>
 <br>
@@ -108,6 +106,8 @@ Mp3 is now fully supported by TuningFork, including duration resolution. This do
 * `SoundBufferLoader` accepts mp3
 * `StreamedSoundSource` accepts mp3
 * `Mp3InputStream` supports actual duration resolution
+
+</details>
 
 # 3.2.0
 
