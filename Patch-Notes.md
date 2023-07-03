@@ -3,7 +3,7 @@
 <details>
 <summary>Click to expand!</summary>
 
-This version of TuningFork requires at least libGDX version 1.11.1!
+This version of TuningFork requires at least libGDX version 1.12.0!
 
 ### Loop points
 There is now support for loop points. You can specify a range by supplying the start and end time of the loop. When the `end` is reached, the source will start over at `start`.
