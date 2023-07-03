@@ -14,5 +14,4 @@ TuningFork tries to be a thin wrapper around OpenAL Soft while providing some hi
 | FlacLoader          | Used to load flac files. |
 | Mp3Loader           | Used to load mp3 files. |
 | SoundEffect         | Can be attached to a SoundSource (either BufferedSoundSource or StreamedSound) to change the sound output of the source based on one of the various effects available. |
-| Filter              | Provides a simple band-pass filter that can be applied to sound sources. |
 | CaptureDevice       | Used to record audio from capture devices like microphones. |
