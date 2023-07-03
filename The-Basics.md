@@ -42,13 +42,12 @@ Fire & Forget sounds are sounds you want to play but not modify while they play.
 ```java
 // available 2D sound playback methods
 sound.play();
-sound.play(filter);
 sound.play(effect);
 sound.play(volume);
 sound.play(volume, filter);
 sound.play(volume, effect);
 sound.play(volume, pitch);
-sound.play(volume, pitch, filter);
+sound.play(volume, pitch, filterLow, filterHigh);
 sound.play(volume, pitch, pan);
 sound.play(volume, pitch, pan, effect);
 
@@ -58,7 +57,7 @@ sound.play3D(position, filter);
 sound.play3D(position, effect);
 sound.play3D(position, filter, effect);
 sound.play3D(volume, position);
-sound.play3D(volume, position, filter);
+sound.play3D(volume, position, filterLow, filterHigh);
 sound.play3D(volume, position, effect);
 sound.play3D(volume, pitch, position);
 sound.play3D(volume, pitch, position, effect);
@@ -79,6 +78,7 @@ Here is an excerpt of the methods that sound sources provide:
 * pause
 * stop
 * setVolume
+* setFilter
 * setPitch
 * setLooping
 * setPosition
@@ -136,8 +136,7 @@ More information here: [[Sound Effects]]
 ## Applying Filters
 Filters provide a simple way to filter out high or low frequencies.
 ```java
-Filter filter = new Filter(1f, 0f);
-soundSource.setFilter(filter);
+soundSource.setFilter(1f, 0f); // lets low frequencies pass, fully blocks high frequencies
 ```
 More information here: [[Filters]]
 ## Unloading and shutdown
@@ -147,7 +146,6 @@ You need to dispose these classes manually:
 * StreamedSoundSource
 * PcmSoundSource
 * SoundEffect
-* Filter
 * Audio
 * CaptureDevice
 
@@ -155,7 +153,6 @@ You need to dispose these classes manually:
 
 Example code:
 ```java
-filter1.dispose();
 effect1.dispose();
 effect2.dispose();
 soundBuffer1.dispose();
