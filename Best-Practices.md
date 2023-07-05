@@ -3,10 +3,10 @@ When using `StreamedSoundSource` to stream an ogg, you may have run into the pro
 The good news is, we can fix it. wav, flac, mp3 and aiff don't suffer from this issue by the way.
 
 ### Why does this happen?
-It is in the nature of a data stream that we do not know how long it is until we have fully processed it. Obviously, processing it completely isn't an option. To our advantage, the Vorbis decoder has a solution for this, but it must be able to seek the stream to do so. A normal `InputStream` as it is provided by `FileHandle.read()` isn't seekable.
+It is in the nature of a data stream that we do not know how long it is until it's fully processed. Obviously, processing it completely isn't an option. To our advantage, the Vorbis decoder has a solution for this, but it must be able to seek the stream to do so. A normal `InputStream` as it is provided by `FileHandle.read()` isn't seekable.
 
 ### Solution
-Instead we need a `FileHandle.file()`, which is only valid when using `Gdx.files.absolute()` and `Gdx.files.external()`. Files identified by those `FileType`s on the other hand are only valid when **not** packed into a jar. Unfortunately, packing all assets into the jar is libgdx's standard behavior when running the `desktop:dist` gradle task.  
+Instead we need a `FileHandle.file()`, which is only valid when using `Gdx.files.absolute()` and `Gdx.files.external()`. Files identified by those `FileType`s on the other hand are only valid when **not** packed into a jar. Unfortunately, packing all assets into the jar is libGDX's standard behavior when running the `desktop:dist` gradle task.  
 First step to fix the issue: Change all your ogg paths to use Gdx.files.absolute.
 ```java
 StreamedSoundSource source = new StreamedSoundSource(Gdx.files.absolute("myOgg.ogg"));
