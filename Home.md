@@ -4,7 +4,6 @@ Patch notes and update instructions can be found here: [[Patch Notes]]
 ## Start Here
 * [[Hello World]]
 * [[The Basics]]
-* [[Best Practices]]
 
 ## API Reference
 Read it when you need it!
@@ -35,4 +34,5 @@ Read it when you need it!
 * [JukeBox Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/JukeBoxTest.java)
 
 ## Additional Reads
+* [[Best Practices]]
 * [[Supported audio formats and codecs]]
