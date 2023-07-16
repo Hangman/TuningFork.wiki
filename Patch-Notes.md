@@ -1,3 +1,15 @@
+# 4.0.1 (not released yet)
+
+<details>
+<summary>Click to expand!</summary>
+
+A small bugfix release.
+
+## Non-breaking changes
+* Fix default audio settings not being applied correctly on new sources (`PcmSoundSource`, `StreamedSoundSource`)
+
+</details>
+
 # 4.0.0
 
 This version of TuningFork requires at least libGDX version 1.12.0!
