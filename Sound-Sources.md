@@ -26,7 +26,8 @@ This is just to provide an overview. All methods are well documented in javadoc.
 * set speed
 * make directional, make omni directional, is directional
 * set direction
-* enable/disable virtualization
+* set virtualization mode
+* set spatialization mode
 * enable/disable attenuation
 * set/get attenuation factor
 * set/get attenuation min distance, set/get attenuation max distance
