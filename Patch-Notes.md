@@ -3,11 +3,12 @@
 <details>
 <summary>Click to expand!</summary>
 
+This version adds support for reversed playback of SoundBuffers.  
+Here's a [runnable example](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/PlayReverseExample.java) that demonstrates sync and async "reverse loading".
+
 ## Non-breaking changes
-* Added loadReverse(FileHandle) to WaveLoader
-* Added loadReverse(FileHandle) to WaveLoader
-* Added loadReverse(FileHandle) to WaveLoader
-* Added loadReverse(FileHandle) to WaveLoader
+* Added function `loadReverse(FileHandle)` in `WaveLoader`, `OggLoader`, `Mp3Loader`, `FlacLoader`, `AiffLoader`
+* Added attribute `SoundBufferLoaderParameter.reverse`
 
 </details>
 
