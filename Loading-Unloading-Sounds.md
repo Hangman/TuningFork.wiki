@@ -1,4 +1,4 @@
-The following file formats are supported: **wav**, **flac**, **ogg**, **mp3**.  
+The following file formats are supported: **wav**, **flac**, **ogg**, **mp3**, **aiff** (see the [full list](https://github.com/Hangman/TuningFork/wiki/Supported-audio-formats-and-codecs)).  
 There is a loader for each format and a SoundBufferLoader that works with libGDX's AssetManager.
 
 # Direct Loading
