@@ -4,7 +4,7 @@ There is a loader for each format and a SoundBufferLoader that works with libGDX
 # Direct Loading
 This loading mode will block the main thread until it's done.
 ## BufferedSoundSources
-There's three loaders you can use, one for ogg files, one for wav files and one for flac files.
+There's 5 loaders you can use, one for each supported file type.
 ```java
 SoundBuffer wavSound = WaveLoader.load(Gdx.files.internal("sound.wav"));
 SoundBuffer aiffSound = AiffLoader.load(Gdx.files.internal("sound.aiff"));
