@@ -3,12 +3,36 @@
 <details>
 <summary>Click to expand!</summary>
 
-This version adds support for reversed playback of SoundBuffers.  
-Here's a [runnable example](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/PlayReverseExample.java) that demonstrates sync and async "reverse loading".
+This version adds some user requested features.
+
+### Convenient Loader
+If you're loading audio files directly via a loader (e.g. not using the AssetManager), it used to work like this:
+```java
+SoundBuffer sound = WaveLoader.load(Gdx.files.internal("sound.wav"));
+SoundBuffer sound = FlacLoader.load(Gdx.files.internal("sound.flac"));
+SoundBuffer sound = OggLoader.load(Gdx.files.internal("sound.ogg"));
+SoundBuffer sound = Mp3Loader.load(Gdx.files.internal("sound.mp3"));
+SoundBuffer sound = AiffLoader.load(Gdx.files.internal("sound.aiff"));
+```
+All these different loaders will remain the same. However, there is now a new loader that can handle all formats and forwards them to the respective loader implementations:
+```java
+SoundBuffer sound = SoundLoader.load(Gdx.files.internal("sound.wav"));
+SoundBuffer sound = SoundLoader.load(Gdx.files.internal("sound.flac"));
+// etc.
+```
+So, you can make your life easier and forget about all the different loaders and just use the new universal `SoundLoader`. The specific loader implementations are still not redundant since many of them contain special functions to enable loading from other sources or with different decoders that are not accessible through the universal SoundLoader.
+
+### Reversed playback
+I have added support for reversed playback of `SoundBuffer`s.
+Here's a [runnable example](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/PlayReverseExample.java) that demonstrates sync and async "reverse loading".  
+If you're using the AssetManager, there's a problem in its design when loading the same file twice but in different modes (normally and in reverse mode). In order to make that work, see [this example](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/SoundBufferLoaderParameterTest.java).  
 
 ## Non-breaking changes
 * Added function `loadReverse(FileHandle)` in `WaveLoader`, `OggLoader`, `Mp3Loader`, `FlacLoader`, `AiffLoader`
 * Added attribute `SoundBufferLoaderParameter.reverse`
+* Added attribute `SoundBufferLoaderParameter.file`
+* Changed visibility of `BufferedSoundSource.getBuffer()` to public
+* Added the `SoundLoader` class
 
 </details>
 
