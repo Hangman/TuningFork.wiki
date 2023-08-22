@@ -1,3 +1,16 @@
+# 4.1.0 (not released yet)
+
+<details>
+<summary>Click to expand!</summary>
+
+## Non-breaking changes
+* Added loadReverse(FileHandle) to WaveLoader
+* Added loadReverse(FileHandle) to WaveLoader
+* Added loadReverse(FileHandle) to WaveLoader
+* Added loadReverse(FileHandle) to WaveLoader
+
+</details>
+
 # 4.0.0
 
 This version of TuningFork requires at least libGDX version 1.12.0!
