@@ -33,6 +33,7 @@ If you're using the AssetManager, there's a problem in its design when loading t
 * Added attribute `SoundBufferLoaderParameter.file`
 * Changed visibility of `BufferedSoundSource.getBuffer()` to public
 * Added the `SoundLoader` class
+* If the file extension (like .ogg) is missing, TuningFork now makes an attempt to identify a file by its header
 
 </details>
 
