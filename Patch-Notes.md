@@ -29,10 +29,11 @@ If you're using the AssetManager, there's a problem in its design when loading t
 
 ## Non-breaking changes
 * Added function `loadReverse(FileHandle)` in `WaveLoader`, `OggLoader`, `Mp3Loader`, `FlacLoader`, `AiffLoader`
+* Added function `Mp3Loader.load(InputStream)`
 * Added attribute `SoundBufferLoaderParameter.reverse`
 * Added attribute `SoundBufferLoaderParameter.file`
-* Changed visibility of `BufferedSoundSource.getBuffer()` to public
 * Added the `SoundLoader` class
+* Changed visibility of `BufferedSoundSource.getBuffer()` to public
 * If the file extension (like .ogg) is missing, TuningFork now attempts to identify a file by its header
 
 </details>
