@@ -36,6 +36,7 @@ If you're using the AssetManager, there's a problem in its design when loading t
 * Changed visibility of `BufferedSoundSource.getBuffer()` to public
 * If the file extension (like .ogg) is missing, TuningFork now attempts to identify a file by its header
 * Changed `SoundEffectData` class visibility to public (caused [issues](https://youtrack.jetbrains.com/issue/KT-11700/IllegalAccessError-for-package-private-interface-of-public-class-when-called-via-a-public-class) before when using Kotlin)
+* Increased the limits for setPitch(pitch) on any SoundSource to 0.0 - unlimited (up from 0.5 - 2.0)
 
 </details>
 
