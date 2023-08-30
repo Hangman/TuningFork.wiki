@@ -39,9 +39,11 @@ effect.setEnvironmental(true);
 ```
 This is set to false by default. Enabling this leads to a more realistic impression of the environment by dynamical adjustment of effect properties. Usually this is only used for reverb effects that should simulate the environment surrounding the listener or a source. It makes a difference, you should definitely check it out.
 ## Using presets
-There are static factory methods to create effects based on a preset. At the time of writing, there are only presets for EaxReverb.
+There are static factory methods to create effects based on a preset.
 ```java
-SoundEffect effect = new SoundEffect(EaxReverb.domeSaintPauls());
+SoundEffect effect1 = new SoundEffect(EaxReverb.domeSaintPauls());
+SoundEffect effect2 = new SoundEffect(Chorus.chore());
+// etc.
 ```
 ## Mixing
 One thing that you might not expect is that the original sound is playing in parallel to the output of the effect. Surprisingly, in most cases this is what you want, hence it is the default. If you want to use only the effect path and mute the direct path, you can apply a direct filter to the sound source, like so:
