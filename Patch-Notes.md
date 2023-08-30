@@ -34,6 +34,8 @@ Previously, you had to create a new effect, attach it and dispose the old effect
 * Added function `loadReverse(FileHandle)` in `WaveLoader`, `OggLoader`, `Mp3Loader`, `FlacLoader`, `AiffLoader`
 * Added function `Mp3Loader.load(InputStream)`
 * Added method `SoundEffect.updateEffect(SoundEffectData)`
+* Added method `SoundEffect.isAttached()`
+* Added method `SoundEffect.getAttachedSources(Array<SoundSource>)`
 * Added attribute `SoundBufferLoaderParameter.reverse`
 * Added attribute `SoundBufferLoaderParameter.file`
 * Added the `SoundLoader` class
