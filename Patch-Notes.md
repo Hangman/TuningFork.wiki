@@ -25,11 +25,15 @@ So, you can make your life easier and forget about all the different loaders and
 ### Reversed playback
 I have added support for reversed playback of `SoundBuffer`s.
 Here's a [runnable example](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/PlayReverseExample.java) that demonstrates sync and async "reverse loading".  
-If you're using the AssetManager, there's a problem in its design when loading the same file twice but in different modes (normally and in reverse mode). In order to make that work, see [this example](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/SoundBufferLoaderParameterTest.java).  
+If you're using the AssetManager, there's a problem in its design when loading the same file twice but in different modes (normally and in reverse mode). In order to make that work, see [this example](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/SoundBufferLoaderParameterTest.java).
+
+### Change sound effects at runtime
+Previously, you had to create a new effect, attach it and dispose the old effect, if you wanted to change an effect slightly. With this change, it is now possible to keep the old effect and alter it at runtime, even when sources are actively using the effect. That's great for reverberation effects in general (psssht secret knowledge, check out `SoundEffect.setEnvironmental()`). But there's another use-case: effective `SoundEffect` pooling and re-usage.
 
 ## Non-breaking changes
 * Added function `loadReverse(FileHandle)` in `WaveLoader`, `OggLoader`, `Mp3Loader`, `FlacLoader`, `AiffLoader`
 * Added function `Mp3Loader.load(InputStream)`
+* Added method `SoundEffect.updateEffect(SoundEffectData)`
 * Added attribute `SoundBufferLoaderParameter.reverse`
 * Added attribute `SoundBufferLoaderParameter.file`
 * Added the `SoundLoader` class
