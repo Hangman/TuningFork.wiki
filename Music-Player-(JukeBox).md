@@ -18,6 +18,9 @@ So let's start with creating a `Song` we can put in a `PlayList` later on. `Song
 SongMeta meta = new SongMeta().setTitle("Learning To Fly").setArtist("Tom Petty");
 SongSettings settings = SongSettings.linear(volume, fadeInDuration, fadeOutDuration);
 Song song = new Song(soundSource, settings, meta);
+
+// optional: If you want to play the Song globally, don't forget to make the SoundSource relative.
+soundSource.setRelative(true);
 ```
 In case you are wondering how this system prevents the `SoundSource` from being modified while in use by the `JukeBox`...  
 It is **not** prevented.  
