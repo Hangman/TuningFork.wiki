@@ -35,6 +35,7 @@ Previously, you had to create a new effect, attach it and dispose the old effect
 * Added function `Mp3Loader.load(InputStream)`
 * Added method `SoundEffect.updateEffect(SoundEffectData)`
 * Added method `SoundEffect.isAttached()`
+* Added method `SoundEffect.getAttachedSources(Array<SoundSource>)`
 * Added attribute `SoundBufferLoaderParameter.reverse`
 * Added attribute `SoundBufferLoaderParameter.file`
 * Added the `SoundLoader` class
