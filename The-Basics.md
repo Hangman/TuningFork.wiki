@@ -27,13 +27,13 @@ public void create() {
 This will initialize TuningFork with default settings.
 More information on different initialization methods and settings here: [[The Audio Class]]
 ## Loading Sounds
-For sounds that should be loaded completely into memory, there's two loaders you can use. One for ogg files and one for wav files.
+For sounds that should be loaded completely into memory:
 ```java
-SoundBuffer wavSound = WaveLoader.load(Gdx.files.internal("sound.wav"));
-SoundBuffer oggSound = OggLoader.load(Gdx.files.internal("sound.ogg"));
-SoundBuffer flacSound = FlacLoader.load(Gdx.files.internal("sound.flac"));
-SoundBuffer mp3Sound = Mp3Loader.load(Gdx.files.internal("sound.mp3"));
-SoundBuffer aiffSound = AiffLoader.load(Gdx.files.internal("sound.aiff"));
+SoundBuffer wavSound = SoundLoader.load(Gdx.files.internal("sound.wav"));
+SoundBuffer oggSound = SoundLoader.load(Gdx.files.internal("sound.ogg"));
+SoundBuffer flacSound = SoundLoader.load(Gdx.files.internal("sound.flac"));
+SoundBuffer mp3Sound = SoundLoader.load(Gdx.files.internal("sound.mp3"));
+SoundBuffer aiffSound = SoundLoader.load(Gdx.files.internal("sound.aiff"));
 ```
 We won't cover asynchronous loading in this article. More information here: [[Loading/Unloading Sounds]]
 ## Playing via Fire & Forget
@@ -106,7 +106,7 @@ source.setVolume(0.5f);
 source.setLooping(true);
 source.play();
 ```
-Because this source loads ressources, you need to release these ressources when you no longer need the sound source:
+Because this source loads resources, you need to release these resources when no longer needed:
 ```java
 source.dispose();
 ```
@@ -122,7 +122,7 @@ listener.setPosition(position);
 listener.setOrientation(at, up);
 listener.setSpeed(speed);
 
-// you can also method-chain it:
+// or just:
 listener.setPosition(position).setOrientation(at, up).setSpeed(speed);
 ```
 More information here: [[Sound Listener]]
