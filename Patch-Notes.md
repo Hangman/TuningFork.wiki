@@ -1,7 +1,4 @@
-# 4.1.0 (not released yet)
-
-<details>
-<summary>Click to expand!</summary>
+# 4.1.0
 
 This version adds some user requested features.
 
@@ -44,9 +41,10 @@ Previously, you had to create a new effect, attach it and dispose the old effect
 * Changed `SoundEffectData` class visibility to public (caused [issues](https://youtrack.jetbrains.com/issue/KT-11700/IllegalAccessError-for-package-private-interface-of-public-class-when-called-via-a-public-class) before when using Kotlin)
 * Increased the limits for setPitch(pitch) on any SoundSource to 0.0 - unlimited (up from 0.5 - 2.0)
 
-</details>
-
 # 4.0.0
+
+<details>
+<summary>Click to expand!</summary>
 
 This version of TuningFork requires at least libGDX version 1.12.0!
 
@@ -135,6 +133,8 @@ I recommend setting this to AUTO if you care about your software, or OFF if you 
 * Added `StreamedSoundSource.setLoopPoints(float start, float end)`
 * Added methods to access the audio device clock and latency in `AudioDevice`
 * Added `SoundSource.setRadius(float)`
+
+</details>
 
 # 3.3.0
 
