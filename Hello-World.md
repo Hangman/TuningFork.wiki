@@ -31,7 +31,7 @@ public class MyGdxGame extends ApplicationAdapter {
         audio = Audio.init();
 
         // load a sound
-        sound = WaveLoader.load(Gdx.files.internal("src/test/resources/numbers.wav"));
+        sound = SoundLoader.load(Gdx.files.internal("sound.wav"));
 
         // play the sound
         sound.play();
@@ -40,7 +40,7 @@ public class MyGdxGame extends ApplicationAdapter {
 
     @Override
     public void render() {
-        // we chill in a black window
+        // nothing to render or update
     }
 
 
