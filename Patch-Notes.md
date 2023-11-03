@@ -1,3 +1,15 @@
+# 4.1.1 (not released yet)
+
+<details>
+<summary>Click to expand!</summary>
+
+**This version of TuningFork requires at least libGDX version 1.12.1!**
+
+## Non-breaking changes
+* Fixed inaccuracy in MS ADPCM duration resolution
+
+</details>
+
 # 4.1.0
 
 This version adds some user requested features.
