@@ -1,3 +1,18 @@
+# 4.3.0 (not released yet)
+
+<details>
+<summary>Click to expand!</summary>
+
+### Delayed Playback
+Since the OpenAL extension AL_SOFT_source_start_delay made it into libGDXs lwjgl version, we can finally support it.  
+This allows `SoundBuffer`s and `BufferedSoundSource`s to delay playback, or in other words start playback at a specific point in time. The internal clock of the audio device will be used, so this will allow to sync multiple sounds perfectly.
+
+## Non-breaking changes
+* Added `SoundBuffer.playAtTime(long)`
+* Added `BufferedSoundSource.playAtTime(long)`
+
+</details>
+
 # 4.2.0
 
 **This version of TuningFork requires at least libGDX version 1.12.1!**  
