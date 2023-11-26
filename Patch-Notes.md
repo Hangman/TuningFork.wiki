@@ -1,4 +1,4 @@
-# 4.1.1 (not released yet)
+# 4.2.0 (not released yet)
 
 <details>
 <summary>Click to expand!</summary>
@@ -7,6 +7,8 @@
 
 ## Non-breaking changes
 * Fixed inaccuracy in MS ADPCM duration resolution
+* Fixed `PcmSoundSource.queuedBuffers()` possibly returning outdated results
+* Added float versions of the queue samples methods in `PcmSoundSource`
 
 </details>
 
