@@ -20,7 +20,7 @@ streamedSoundSource.dispose();
 This is just to provide an overview. All methods are well documented in javadoc.
 * set volume
 * set pitch
-* play, play delayed, stop, pause, is paused, is playing
+* play, stop, pause, is paused, is playing
 * set relative
 * set/get position
 * set speed
@@ -42,6 +42,7 @@ This is just to provide an overview. All methods are well documented in javadoc.
 
 **BufferedSoundSources only:**
 * free
+* play at a specific time (delayed playback)
 
 <!-- end of the list -->
 
