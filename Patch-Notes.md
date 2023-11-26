@@ -1,6 +1,6 @@
 # 4.2.0
 
-**This version of TuningFork requires at least libGDX version 1.12.1!**
+**This version of TuningFork requires at least libGDX version 1.12.1!**  
 A small maintenance release.
 
 ## Non-breaking changes
