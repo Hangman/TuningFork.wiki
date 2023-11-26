@@ -1,18 +1,17 @@
-# 4.2.0 (not released yet)
-
-<details>
-<summary>Click to expand!</summary>
+# 4.2.0
 
 **This version of TuningFork requires at least libGDX version 1.12.1!**
+A small maintenance release.
 
 ## Non-breaking changes
 * Fixed inaccuracy in MS ADPCM duration resolution
 * Fixed `PcmSoundSource.queuedBuffers()` possibly returning outdated results
 * Added float versions of the queue samples methods in `PcmSoundSource`
 
-</details>
-
 # 4.1.0
+
+<details>
+<summary>Click to expand!</summary>
 
 This version adds some user requested features.
 
@@ -54,6 +53,8 @@ Previously, you had to create a new effect, attach it and dispose the old effect
 * If the file extension (like .ogg) is missing, TuningFork now attempts to identify a file by its header
 * Changed `SoundEffectData` class visibility to public (caused [issues](https://youtrack.jetbrains.com/issue/KT-11700/IllegalAccessError-for-package-private-interface-of-public-class-when-called-via-a-public-class) before when using Kotlin)
 * Increased the limits for setPitch(pitch) on any SoundSource to 0.0 - unlimited (up from 0.5 - 2.0)
+
+</details>
 
 # 4.0.0
 
