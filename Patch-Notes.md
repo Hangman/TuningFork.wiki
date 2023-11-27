@@ -10,6 +10,7 @@ This allows `SoundBuffer`s and `BufferedSoundSource`s to delay playback, or in o
 ## Non-breaking changes
 * Added `SoundBuffer.playAtTime(long)`
 * Added `BufferedSoundSource.playAtTime(long)`
+* Fixed timing inaccuracy when using loop points on MS ADPCM containing buffers
 
 </details>
 
