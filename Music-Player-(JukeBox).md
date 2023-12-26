@@ -13,7 +13,7 @@ The music player can play music from a playlist, fade in/out and switch between 
 Here's an example of how these classes play together: [JukeBoxTest](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/JukeBoxTest.java)
 
 ## Song
-So let's start with creating a `Song` we can put in a `PlayList` later on. `SongMeta` and `SongSettings` are optional but let's create both to see what's possible. The `SoundSource` might be a `BufferedSoundSource` or a `StreamedSoundSource`, that's up to you.
+So let's start with creating a `Song` we can put in a `PlayList` later on. `SongMeta` and `SongSettings` are **optional** but let's create both to see what's possible. The `SoundSource` might be a `BufferedSoundSource` or a `StreamedSoundSource`, that's up to you.
 ```java
 SongMeta meta = new SongMeta().setTitle("Learning To Fly").setArtist("Tom Petty");
 SongSettings settings = SongSettings.linear(volume, fadeInDuration, fadeOutDuration);
