@@ -14,7 +14,17 @@ This allows `SoundBuffer`s and `BufferedSoundSource`s to delay playback, or in o
 
 </details>
 
+# 4.2.1
+A small maintenance release with some bugfixes backported to 4.2 from the master branch.
+
+## Non-breaking changes
+* fixes a crash when calling AudioDevice.disableHrtf()
+* fixes AudioDeviceRerouter not being informed about new context attributes when calling AudioDevice.disableHrtf()
+
 # 4.2.0
+
+<details>
+<summary>Click to expand!</summary>
 
 **This version of TuningFork requires at least libGDX version 1.12.1!**  
 A small maintenance release.
@@ -23,6 +33,8 @@ A small maintenance release.
 * Fixed inaccuracy in MS ADPCM duration resolution
 * Fixed `PcmSoundSource.queuedBuffers()` possibly returning outdated results
 * Added float versions of the queue samples methods in `PcmSoundSource`
+
+</details>
 
 # 4.1.0
 
