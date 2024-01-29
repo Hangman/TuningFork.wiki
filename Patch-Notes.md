@@ -3,6 +3,8 @@
 <details>
 <summary>Click to expand!</summary>
 
+A new audio format and a new OpenAL extension made it into this release.
+
 ### Delayed Playback
 Since the OpenAL extension AL_SOFT_source_start_delay made it into libGDXs lwjgl version, we can finally support it.  
 This allows `SoundBuffer`s and `BufferedSoundSource`s to delay playback, or in other words start playback at a specific point in time. The internal clock of the audio device will be used, so this will allow to sync multiple sounds perfectly.
@@ -11,6 +13,7 @@ This allows `SoundBuffer`s and `BufferedSoundSource`s to delay playback, or in o
 * Added `SoundBuffer.playAtTime(long)`
 * Added `BufferedSoundSource.playAtTime(long)`
 * Fixed timing inaccuracy when using loop points on MS ADPCM containing buffers
+* Added support for the Quite Ok Audio (QOA) format [https://qoaformat.org/](https://qoaformat.org/)
 
 </details>
 
