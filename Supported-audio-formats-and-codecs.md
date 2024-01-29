@@ -17,7 +17,7 @@ A full list of supported audio formats:
 | aiff/aifc | PCM          | TuningFork        | 64              | float      | 1 - 8    | 4.0.0 |                                                  |
 | aiff/aifc | a-law        | javax.sound       | 8               | byte       | 1 - 8    | 4.0.0 | Is up-sampled to 16 bits per sample              |
 | aiff/aifc | u-law        | javax.sound       | 8               | byte       | 1 - 8    | 4.0.0 | Is up-sampled to 16 bits per sample              |
-| qoa       | QOA          | TuningFork        | 3.2             | short      | 1 - 8    | 4.3.0 | [https://qoaformat.org/](https://qoaformat.org/) |
+| qoa       | QOA          | TuningFork        | 3.2             | short      | 1 - 8    | 4.3.0 | [https://qoaformat.org/](https://qoaformat.org/) Recommended encoder: [goqoa](https://github.com/braheezy/goqoa) |
 | ogg       | Vorbis       | jorbis/stb_vorbis | -               | int        | 1 - 8    | 1.0.0 |                                                  |
 | mp3       | MPEG-Layer-3 | javazoom.jlayer   | -               | int        | 1 - 2    | 3.1.0 | Full support since 3.3.0                         |
 | flac      | FLAC         | FLAC-library-Java | 8               | int        | 1 - 8    | 2.0.1 |                                                  |
