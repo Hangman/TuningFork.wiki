@@ -5,6 +5,9 @@
 
 A new audio format and a new OpenAL extension made it into this release.
 
+### QOA - Quite Ok Audio Format
+[QOA](https://qoaformat.org/) is a lossy audio compression format. It decodes audio 3x faster than Ogg-Vorbis, while offering better quality and compression than ADPCM. TuningFork got its own decoder and fully supports the format.
+
 ### Delayed Playback
 Since the OpenAL extension AL_SOFT_source_start_delay made it into libGDXs lwjgl version, we can finally support it.  
 This allows `SoundBuffer`s and `BufferedSoundSource`s to delay playback, or in other words start playback at a specific point in time. The internal clock of the audio device will be used, so this will allow to sync multiple sounds perfectly.
