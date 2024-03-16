@@ -17,6 +17,7 @@ This allows `SoundBuffer`s and `BufferedSoundSource`s to delay playback, or in o
 * Added `BufferedSoundSource.playAtTime(long)`
 * Fixed timing inaccuracy when using loop points on MS ADPCM containing buffers
 * Added support for the Quite Ok Audio (QOA) format [https://qoaformat.org/](https://qoaformat.org/)
+* Improved panning quality
 
 </details>
 
