@@ -15,11 +15,11 @@ This allows `SoundBuffer`s and `BufferedSoundSource`s to delay playback, or in o
 ## Non-breaking changes
 * Added `SoundBuffer.playAtTime(long)`
 * Added `BufferedSoundSource.playAtTime(long)`
-* Fixed timing inaccuracy when using loop points on MS ADPCM containing buffers
 * Added support for the Quite Ok Audio (QOA) format [https://qoaformat.org/](https://qoaformat.org/)
+* Fixed timing inaccuracy when using loop points on MS ADPCM containing buffers
 * Improved panning quality
-* When using `JukeBoxObserver`, events will now be emitted in proper order
 * Improved JavaDocs
+* When using `JukeBoxObserver`, events will now be emitted in proper order
 
 </details>
 
