@@ -1,7 +1,4 @@
-# 4.3.0 (not released yet)
-
-<details>
-<summary>Click to expand!</summary>
+# 4.3.0
 
 A new audio format and a new OpenAL extension made it into this release.
 
@@ -21,14 +18,18 @@ This allows `SoundBuffer`s and `BufferedSoundSource`s to delay playback, or in o
 * Improved JavaDocs
 * When using `JukeBoxObserver`, events will now be emitted in proper order
 
-</details>
-
 # 4.2.1
+
+<details>
+<summary>Click to expand!</summary>
+
 A small maintenance release with some bugfixes backported to 4.2 from the master branch.
 
 ## Non-breaking changes
 * fixes a crash when calling AudioDevice.disableHrtf()
 * fixes AudioDeviceRerouter not being informed about new context attributes when calling AudioDevice.disableHrtf()
+
+</details>
 
 # 4.2.0
 
