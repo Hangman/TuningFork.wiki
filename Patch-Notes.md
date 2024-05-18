@@ -11,6 +11,9 @@ An example is available here: [WaveFormTest](https://github.com/Hangman/TuningFo
 
 ## Non-breaking changes
 * Added `PcmUtil.averageSample()`
+* Added `PcmFormat.getChannels()`
+* Added `PcmFormat.getBitsPerSample()`
+* Added `PcmFormat.getDataType()`
 
 </details>
 
