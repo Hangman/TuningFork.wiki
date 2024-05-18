@@ -34,6 +34,7 @@ Read it when you need it!
 * [Pitch Correction Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/SpeedOnlyChangeTest.java)
 * [JukeBox Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/JukeBoxTest.java)
 * [Reverse Playback Example](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/PlayReverseExample.java)
+* [Render WaveForm Test](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/WaveFormTest.java)
 
 ## Additional Reads
 * [[Best Practices]]
