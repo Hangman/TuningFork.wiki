@@ -1,3 +1,19 @@
+# 4.4.0 (not released yet)
+
+<details>
+<summary>Click to expand!</summary>
+
+This version is still in development.
+
+### Rendering wave forms
+Rendering the waveform of an audio file is not really the task of this library, but this feature was requested. You still need to do the rendering yourself, but I have integrated the necessary low-level stuff required for this into the library. This should greatly simplify the entire process.  
+An example is available here: [WaveFormTest](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/WaveFormTest.java).
+
+## Non-breaking changes
+* Added `PcmUtil.averageSample()`
+
+</details>
+
 # 4.3.0
 
 A new audio format and a new OpenAL extension made it into this release.
