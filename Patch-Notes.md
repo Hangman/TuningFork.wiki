@@ -27,6 +27,7 @@ An example is available here: [WaveFormTest](https://github.com/Hangman/TuningFo
 * Added `ReadableSoundBuffer`
 * Added `ReadableSoundBufferLoader`
 * Added `ReadableSoundBuffer` load methods to all loaders
+* Added `SoundLoader.load(AudioStream)`
 
 </details>
 
