@@ -1,30 +1,41 @@
 TuningFork tries to be a thin wrapper around OpenAL Soft while providing some high-level and convenience features that reduce developer effort. Here is a rough overview of its components.
 
 ## Core
-| TuningFork Class    |          Description          |
+|            Class    |          Description          |
 |      :----:         | :---                          |
-| Audio               | The main class needed for initialization. It provides general settings like setting the attenuation model, master volume and provides access to the used AudioDevice and the SoundListener. Additionally there are all methods for playing fire & forget sounds. |
+| Audio               | The main class needed for initialization. It provides general settings like setting the attenuation model, master volume and provides access to the used AudioDevice and the SoundListener. |
 | AudioDevice         | Provides access to hardware specific settings like HRTF. |
 | SoundListener       | Represents the listener in the audio world (there's only one at a time). You can set the position, orientation and some more attributes to adjust the audio output. |
-| SoundBuffer         | Holds a buffer with audio data that can be used by BufferedSoundSource to play a sound. |
+| SoundBuffer         | Holds a buffer with audio data that can be played directly or used by a BufferedSoundSource. |
+| ReadableSoundBuffer | A SoundBuffer that keeps a read-only copy of the internal audio data. Useful if you need to analyze the decoded data. |
 | BufferedSoundSource | An audio source that can play fully loaded audio (not streaming). |
-| StreamedSoundSource | An audio source that uses audio data that is streamed from disk. |
-| PcmSoundSource      | An audio source that can be fed with raw pcm data. |
-| OggLoader           | Used to load ogg files. |
-| WaveLoader          | Used to load wav files. |
-| FlacLoader          | Used to load flac files. |
-| Mp3Loader           | Used to load mp3 files. |
-| AiffLoader          | Used to load aiff/aifc files. |
-| SoundEffect         | Can be attached to a SoundSource (either BufferedSoundSource or StreamedSound) to change the sound output of the source based on one of the various effects available. |
+| StreamedSoundSource | An audio source that streams audio data from disk. |
+| SoundLoader         | Used to load sound files. Returns a SoundBuffer or a ReadableSoundBuffer. |
+| SoundEffect         | Can be attached to a SoundSource to change the sound output of the source based on one of the various effects available. |
 
 ## Music Player
-| TuningFork Class    |          Description          |
+|            Class    |          Description          |
 |      :----:         | :---                          |
 | JukeBox             | This is the music player, it needs to be updated every frame and offers methods to play Songs from PlayLists. |
 | PlayList            | A PlayList is a collection of any number of Songs that should be grouped together. The JukeBox plays them in order. |
-| Song                | A Song groups a SoundSource, SoundSettings and SongMeta. |
+| Song                | A Song groups a SoundSource, SongSettings and SongMeta. |
+| SongSettings        | Defines volume and fading settings for a Song. |
+| SongMeta            | An optional data class to provide custom meta-data for a Song (like title, artist, etc.). |
 
 ## Audio Capture
-| TuningFork Class    |          Description          |
+|            Class    |          Description          |
 |      :----:         | :---                          |
 | CaptureDevice       | Used to record audio from capture devices like microphones. |
+
+## Low-level API
+| Class               | Description                   |
+|      :----:         | :---                          |
+| AudioStream         | An interface you can implement to plug-in custom decoders or other sources of audio. SoundLoader and StreamedSoundSources accept AudioStreams as sources. You can also extend one of the built-in implementations below. |
+| WavInputStream      | An AudioStream that decodes wav files. |
+| AiffInputStream     | An AudioStream that decodes aiff files. |
+| FlacInputStream     | An AudioStream that decodes flac files. |
+| Mp3InputStream      | An AudioStream that decodes mp3 files. |
+| OggInputStream      | An AudioStream that decodes ogg vorbis files. |
+| QoaInputStream      | An AudioStream that decodes qoa files. |
+| PcmSoundSource      | An audio source that can be fed with raw pcm data. |
+| PcmUtil             | Provides utility functions to analyze or modify PCM samples. |
