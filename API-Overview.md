@@ -7,7 +7,6 @@ TuningFork tries to be a thin wrapper around OpenAL Soft while providing some hi
 | AudioDevice         | Provides access to hardware specific settings like HRTF. |
 | SoundListener       | Represents the listener in the audio world (there's only one at a time). You can set the position, orientation and some more attributes to adjust the audio output. |
 | SoundBuffer         | Holds a buffer with audio data that can be played directly or used by a BufferedSoundSource. |
-| ReadableSoundBuffer | A SoundBuffer that keeps a read-only copy of the internal audio data. Useful if you need to analyze the decoded data. |
 | BufferedSoundSource | An audio source that can play fully loaded audio (not streaming). |
 | StreamedSoundSource | An audio source that streams audio data from disk. |
 | SoundLoader         | Used to load sound files. Returns a SoundBuffer or a ReadableSoundBuffer. |
