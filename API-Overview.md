@@ -17,6 +17,7 @@ TuningFork tries to be a thin wrapper around OpenAL Soft while providing some hi
 |      :----:         | :---                          |
 | JukeBox             | This is the music player, it needs to be updated every frame and offers methods to play Songs from PlayLists. |
 | PlayList            | A PlayList is a collection of any number of Songs that should be grouped together. The JukeBox plays them in order. |
+| PlayListProvider    | Provides the JukeBox with PlayLists. This is just an interface, available implementation are listed on the Music Player wiki page. |
 | Song                | A Song groups a SoundSource, SongSettings and SongMeta. |
 | SongSettings        | Defines volume and fading settings for a Song. |
 | SongMeta            | An optional data class to provide custom meta-data for a Song (like title, artist, etc.). |
