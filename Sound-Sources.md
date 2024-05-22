@@ -57,24 +57,10 @@ To create a PcmSoundSource:
 ```java
 PcmSoundSource source = new PcmSoundSource(sampleRate, PcmFormat.STEREO_16_BIT);
 ```
-Supported pcm formats are:
-* 7.1 16 Bit
-* 7.1 8 Bit
-* 6.1 16 Bit
-* 6.1 8 Bit
-* 5.1 16 Bit
-* 5.1 8 Bit
-* Quad 16 Bit
-* Quad 8 Bit
-* Stereo 16 Bit
-* Stereo 8 Bit
-* Mono 16 Bit
-* Mono 8 Bit
-
-<!-- end of the list -->
 
 8-bit data is expressed as an unsigned value over the range 0 to 255, 128 being an audio output level of zero.<br>
 16-bit data is expressed as a signed value over the range -32768 to 32767, 0 being an audio output level of zero.<br>
+32 and 64 bit Float data is expressed over the range -1 to 1 with 0 being an audio output level of zero.<br>
 Stereo data is expressed in an interleaved format, left channel sample followed by the right channel sample.<br>
 All the surround sound formats are also in an interleaved format.<br>
 <br>
