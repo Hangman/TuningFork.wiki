@@ -5,7 +5,7 @@
 
 This version is still in development.
 
-### Auto AssetManager registration
+### AssetManager auto-registration
 Previously, you had to register the TuningFork specific loader on libGDX's AssetManager like this:
 ```java
 assetManager.setLoader(SoundBuffer.class, new SoundBufferLoader(new InternalFileHandleResolver()));
