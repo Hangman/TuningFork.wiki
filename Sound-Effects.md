@@ -1,5 +1,5 @@
 TuningFork allows to enable powerful real time special effects on sound sources. Once an effect is active on a sound source, the output signal of the effect is mixed with the original output signal of the sound source. In most cases that is exactly what you want but in case you just want the effect output, you can mute the original output via a filter. You can find a simple self-contained and runnable example [here](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/EffectTest.java).
-## Attaching an effect to a sound source
+## Attaching an Effect to a SoundSource
 First you need to create an effect (we use the reverb effect in this example) and then you can attach it to a source:
 ```java
 SoundEffect effect = new SoundEffect(new Reverb());
@@ -14,12 +14,12 @@ soundSource.detachEffect(effect);
 // or to detach all effects
 soundSource.detachAllEffects();
 ```
-### Disposing effects
+### Disposing Effects
 SoundEffects must be disposed when they are no longer needed. You don't have to detach them before disposing, TuningFork takes care of that.
 ```java
 effect.dispose();
 ```
-## Configuring effects
+## Configuring Effects
 All effects have different properties you can change to your needs. For the reverb effect it could look like this:
 ```java
 Reverb reverb = new Reverb(); // initializes the reverb with default values
@@ -59,7 +59,7 @@ The sound path will look like this:
 
 ***
 
-## An overview of available effects
+## An Overview of available Effects
 | Effect           | Description |
 |      :---      | :--- |
 | AutoWah          | The Auto-wah effect emulates the sound of a wah-wah pedal used with an electric guitar, or a mute on a brass instrument. Such effects allow a musician to control the tone of their instrument by varying the point at which high frequencies are cut off. |
