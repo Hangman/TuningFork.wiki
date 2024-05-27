@@ -34,11 +34,11 @@ SoundBuffer oggSound = SoundLoader.load(Gdx.files.internal("sound.ogg"));
 SoundBuffer flacSound = SoundLoader.load(Gdx.files.internal("sound.flac"));
 SoundBuffer mp3Sound = SoundLoader.load(Gdx.files.internal("sound.mp3"));
 SoundBuffer aiffSound = SoundLoader.load(Gdx.files.internal("sound.aiff"));
+SoundBuffer qoaSound = SoundLoader.load(Gdx.files.internal("sound.qoa"));
 ```
 We won't cover asynchronous loading in this article. More information here: [[Loading/Unloading Sounds]]
 ## Playing via Fire & Forget
-Fire & Forget sounds are sounds you want to play but not modify while they play.<br>
-**Reminder:** Stereo sounds ignore spatiality. Use Mono sounds to call play3D methods.
+Fire & Forget sounds are sounds you want to play but not modify while they play.
 ```java
 // available 2D sound playback methods
 sound.play();
@@ -71,6 +71,7 @@ BufferedSoundSource soundSource = audio.obtainSource(wavSound);
 // now you can call whatever you need on the sound source
 soundSource.setRelative(true);
 soundSource.setVolume(0.5f);
+soundSource.setPitch(0.7f);
 soundSource.play();
 ```
 Here is an excerpt of the methods that sound sources provide:
@@ -101,12 +102,12 @@ Streaming is especially useful for long sounds like music that you don't want to
 // load
 StreamedSoundSource source = new StreamedSoundSource(Gdx.files.internal("music.ogg"));
 
-// a StreamedSoundSource is an implementation of a SoundSource, so you got all the features available you already know from the BufferedSoundSource
+// a StreamedSoundSource is an implementation of a SoundSource, so you get all the features you already know from the BufferedSoundSource
 source.setVolume(0.5f);
 source.setLooping(true);
 source.play();
 ```
-Because this source loads resources, you need to release these resources when no longer needed:
+Because this source loads resources, you need to dispose it when no longer needed:
 ```java
 source.dispose();
 ```
@@ -116,13 +117,13 @@ Get The Listener:
 ```java
 SoundListener listener = audio.getListener();
 ```
-Then you can update its position, orientation and speed. The speed is only used to simulate a Doppler effect, if you don't want Doppler, you don't need to set the speed.
+You can update its position, orientation and speed. The speed is only used to simulate a Doppler-effect.
 ```java
 listener.setPosition(position);
 listener.setOrientation(at, up);
 listener.setSpeed(speed);
 
-// or just:
+// or for simplicity:
 listener.setPosition(position).setOrientation(at, up).setSpeed(speed);
 ```
 More information here: [[Sound Listener]]
@@ -136,11 +137,11 @@ More information here: [[Sound Effects]]
 ## Applying Filters
 Filters provide a simple way to filter out high or low frequencies.
 ```java
-soundSource.setFilter(1f, 0f); // lets low frequencies pass, fully blocks high frequencies
+soundSource.setFilter(1f, 0f); // lets low frequencies pass, fully blocks high frequencies in this example
 ```
 More information here: [[Filters]]
 ## Unloading and shutdown
-Like other resources in libGDX, TuningFork resources need to be disposed when no longer needed.
+Like other resources in libGDX, some TuningFork resources need to be disposed when no longer needed.
 You need to dispose these classes manually:
 * SoundBuffer
 * StreamedSoundSource
