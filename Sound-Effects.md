@@ -87,7 +87,6 @@ effect = new SoundEffect(new PitchShifter().correctPitch(pitch));
 source.attachEffect(effect);
 
 // in order to only hear the pitch corrected sound, we must silence the original sound with a filter
-Filter filter = new Filter(0f, 0f);
-source.setFilter(filter);
+source.setFilter(0f, 0f);
 ```
 There's also a runnable example in the repository here: [SpeedOnlyChangeTest](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/SpeedOnlyChangeTest.java)
