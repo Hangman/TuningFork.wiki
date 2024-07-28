@@ -1,4 +1,4 @@
-# 5.0.0 (not released yet)
+# 4.4.0 (not released yet)
 
 <details>
 <summary>Click to expand!</summary>
@@ -6,8 +6,7 @@
 This version is still in development.
 
 ### JukeBox master volume
-The JukeBox was missing a global volume setting that has been added now. For completeness, I also made changes to this setting visible to JukeBoxObservers. Unfortunately this required adding an entry to a public enum to implement this properly, which is a breaking change.
-If you're not working with JukeBoxEventType specifically, you're not affected.
+The JukeBox was missing a global volume setting that has been added now.
 
 ### AssetManager auto-registration
 Previously, you had to register the TuningFork specific loader on libGDX's AssetManager like this:
