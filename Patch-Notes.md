@@ -1,9 +1,13 @@
-# 4.4.0 (not released yet)
+# 5.0.0 (not released yet)
 
 <details>
 <summary>Click to expand!</summary>
 
 This version is still in development.
+
+### JukeBox master volume
+The JukeBox was missing a global volume setting that has been added now. For completeness, I also made changes to this setting visible to JukeBoxObservers. Unfortunately this required adding an entry to a public enum to implement this properly, which is a breaking change.
+If you're not working with JukeBoxEventType specifically, you're not affected.
 
 ### AssetManager auto-registration
 Previously, you had to register the TuningFork specific loader on libGDX's AssetManager like this:
@@ -16,7 +20,8 @@ The reason for this change is that a second loader now exists. Yeah I know it's 
 ### Rendering waveforms
 I received a feature request to provide an API for rendering the waveform of an audio file. Rendering isn't really the job of this library, and API-wise, nothing was preventing users from doing it themselves. Raw audio samples could already be fetched from the low-level decoder InputStreams. However, there's always room for improvement, and that's what I'm aiming for with this addition to the API. In short: you still need to handle the rendering yourself, but I have integrated the necessary low-level components into the library. This should greatly simplify the entire process.
 An example is available here: [WaveFormTest](https://github.com/Hangman/TuningFork/blob/master/core/src/test/java/de/pottgames/tuningfork/test/WaveFormTest.java).
-
+## Breaking changes
+* Added a new entry to the `JukeBoxEventType` enum: `MASTER_VOLUME_CHANGE`
 ## Non-breaking changes
 * Added `PcmUtil.averageSample()`
 * Added `PcmFormat.getChannels()`
@@ -28,6 +33,8 @@ An example is available here: [WaveFormTest](https://github.com/Hangman/TuningFo
 * Added `ReadableSoundBufferLoader`
 * Added `ReadableSoundBuffer` load methods to all loaders
 * Added `SoundLoader.load(AudioStream)`
+* Added `JukeBox.setVolume()` and `JukeBox.getVolume()`
+* Added a default method `onMasterVolumeChanged(oldVolume, newVolume)` to the JukeBoxObserver interface
 
 </details>
 
