@@ -43,9 +43,9 @@ qoaSoundSource.dispose();
 # Loading via AssetManager
 In case you don't know how to use the libGDX AssetManager, please read this wiki entry first: [AssetManager](https://libgdx.com/wiki/managing-your-assets)\
 Asynchronous loading is supported only for SoundBuffer as the other sources are async by nature.\
-First, you need to tell the AssetManager about the loader:
+First, you need to tell the AssetManager about the loader (you can skip this step if you provided the AssetManager in `AudioConfig`):
 ```java
-assetManager.setLoader(SoundBuffer.class, new SoundBufferLoader(new InternalFileHandleResolver()));
+audio.registerAssetManagerLoaders(assetManager);
 ```
 Afterwards, you can queue sound files for loading and retrieve SoundBuffers when the AssetManager finished loading:
 ```java
