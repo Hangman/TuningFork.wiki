@@ -11,15 +11,16 @@ SoundBuffer oggSound = SoundLoader.load(Gdx.files.internal("sound.ogg"));
 SoundBuffer flacSound = SoundLoader.load(Gdx.files.internal("sound.flac"));
 SoundBuffer mp3Sound = SoundLoader.load(Gdx.files.internal("sound.mp3"));
 SoundBuffer qoaSound = SoundLoader.load(Gdx.files.internal("sound.qoa"));
+
+// if you want to read the samples in code
+ReadableSoundBuffer readableSound = SoundLoader.load(Gdx.files.internal("sound.wav"));
+
+// or if you want a reversed version of the sound
+SoundBuffer reversedSound = SoundLoader.loadReverse(Gdx.files.internal("sound.wav"));
 ```
 Make sure to dispose sounds when you're done using them.
 ```java
-wavSound.dispose();
-aiffSound.dispose();
-oggSound.dispose();
-flacSound.dispose();
-mp3Sound.dispose();
-qoaSound.dispose();
+sound.dispose();
 ```
 ## StreamedSoundSources
 It's a bit different for streamed sounds. There's no SoundBuffer you can put into a StreamedSoundSource like it's done with SoundBuffer and BufferedSoundSources. Instead you create a StreamedSoundSource with a FileHandle directly, so the source comes bundled with it's audio data.
@@ -33,12 +34,7 @@ StreamedSoundSource qoaSoundSource = new StreamedSoundSource(Gdx.files.internal(
 ```
 A StreamedSoundSource must be disposed as well, if you don't need it anymore:
 ```java
-wavSoundSource.dispose();
-aiffSoundSource.dispose();
-oggSoundSource.dispose();
-flacSoundSource.dispose();
-mp3SoundSource.dispose();
-qoaSoundSource.dispose();
+source.dispose();
 ```
 # Loading via AssetManager
 In case you don't know how to use the libGDX AssetManager, please read this wiki entry first: [AssetManager](https://libgdx.com/wiki/managing-your-assets)\
