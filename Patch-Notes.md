@@ -1,9 +1,6 @@
-# 4.4.0 (not released yet)
+# 4.4.0
 
-<details>
-<summary>Click to expand!</summary>
-
-This version is still in development.
+Two user-requested features were added in this release.
 
 ### JukeBox master volume
 The JukeBox was missing a global volume setting that has been added now.
@@ -33,9 +30,10 @@ An example is available here: [WaveFormTest](https://github.com/Hangman/TuningFo
 * Added `SoundLoader.load(AudioStream)`
 * Added `JukeBox.setVolume()` and `JukeBox.getVolume()`
 
-</details>
-
 # 4.3.0
+
+<details>
+<summary>Click to expand!</summary>
 
 A new audio format and a new OpenAL extension made it into this release.
 
@@ -54,6 +52,8 @@ This allows `SoundBuffer`s and `BufferedSoundSource`s to delay playback, or in o
 * Improved panning quality
 * Improved JavaDocs
 * When using `JukeBoxObserver`, events will now be emitted in proper order
+
+</details>
 
 # 4.2.1
 
