@@ -1,4 +1,4 @@
-The wiki always represents the latest release version of TuningFork, while the runnable examples reflect the latest SNAPSHOT state of the library. In case of problems, I recommend to read the patch notes and if necessary to browse the repository or wiki on the state of your version. I'll also help on the libgdx [Discord server](https://libgdx.com/community/discord/) if you have more specific questions.  
+The wiki always represents the latest release version of TuningFork, while the runnable examples reflect the latest SNAPSHOT state of the library.  
 Patch notes and update instructions can be found here: [[Patch Notes]]
 
 ## Start Here
