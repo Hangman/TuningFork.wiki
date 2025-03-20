@@ -1,3 +1,13 @@
+# 4.4.1
+
+<details>
+<summary>Click to expand!</summary>
+
+## Non-breaking changes
+* Audio prevents multi-initialization of itself by the user
+
+</details>
+
 # 4.4.0
 
 Two user-requested features were added in this release.
