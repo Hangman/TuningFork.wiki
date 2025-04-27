@@ -5,7 +5,8 @@ SoundListener listener = audio.getListener();
 ```
 ### Update The Listener
 These values can, but do not have to be set.\
-In a 3D game in first person view, the listener should always contain the values of the camera, so there are separate convenience methods for this.
+In a 3D game in first person view, you probably want the listener to always contain the values of the camera, so make sure to update the listener every frame.  
+There are separate convenience methods for this.
 ```java
 listener.setPosition(position);
 listener.setOrientation(at, up);
