@@ -1,5 +1,6 @@
 The wiki always represents the latest release version of TuningFork, while the runnable examples reflect the latest SNAPSHOT state of the library.  
-Patch notes and update instructions can be found here: [[Patch Notes]]
+Patch notes and update instructions can be found here: [[Patch Notes]]  
+For further support, we have a channel on the libGDX Discord Server, feel free to reach out: [TuningFork Channel](https://discord.com/channels/348229412858101762/1169355693854306355)
 
 ## Start Here
 * [[Hello World]]
