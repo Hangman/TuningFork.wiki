@@ -5,6 +5,7 @@
 
 ## Non-breaking changes
 * Audio prevents multi-initialization of itself by the user
+* Fixed SoundSource.getPosition() returning outdated values
 
 </details>
 
