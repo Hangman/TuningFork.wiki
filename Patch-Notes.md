@@ -1,15 +1,13 @@
-# 4.4.1 (in development, not released yet)
-
-<details>
-<summary>Click to expand!</summary>
+# 4.4.1
 
 ## Non-breaking changes
 * Audio prevents multi-initialization of itself by the user
 * Fixed SoundSource.getPosition() returning outdated values
 
-</details>
-
 # 4.4.0
+
+<details>
+<summary>Click to expand!</summary>
 
 Two user-requested features were added in this release.
 
@@ -40,6 +38,8 @@ An example is available here: [WaveFormTest](https://github.com/Hangman/TuningFo
 * Added `ReadableSoundBuffer` load methods to all loaders
 * Added `SoundLoader.load(AudioStream)`
 * Added `JukeBox.setVolume()` and `JukeBox.getVolume()`
+
+</details>
 
 # 4.3.0
 
