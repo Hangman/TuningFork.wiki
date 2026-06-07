@@ -1,8 +1,18 @@
+# 4.4.2
+
+## Non-breaking changes
+* Fixed a memory leak in OggLoader
+
 # 4.4.1
+
+<details>
+<summary>Click to expand!</summary>
 
 ## Non-breaking changes
 * Audio prevents multi-initialization of itself by the user
 * Fixed SoundSource.getPosition() returning outdated values
+
+</details>
 
 # 4.4.0
 
