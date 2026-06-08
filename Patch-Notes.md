@@ -1,4 +1,4 @@
-# 4.4.2
+# 4.4.3
 
 ## Non-breaking changes
 * Fixed a memory leak in OggLoader
