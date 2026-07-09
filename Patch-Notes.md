@@ -1,7 +1,19 @@
+# 4.4.4
+
+libGDX's setup tool gdx-liftoff temporarily shipped LWJGL 3.4.1, which broke TuningFork. This hotfix release addresses this issue.
+
+## Non-breaking changes
+* Fixed a compatibility issue with LWJGL versions higher than 3.3.4
+
 # 4.4.3
+
+<details>
+<summary>Click to expand!</summary>
 
 ## Non-breaking changes
 * Fixed a memory leak in OggLoader
+
+</details>
 
 # 4.4.1
 
